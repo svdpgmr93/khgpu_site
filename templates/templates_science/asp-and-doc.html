@@ -1,0 +1,257 @@
+{% extends 'base.html' %} 
+{% load static %} 
+{% block title %}Аспирантура и докторантура{%endblock %} 
+{% block content %}
+<main class="main">
+  <div class="container mb-3">
+    <div class="py-4">
+      <nav style="--bs-breadcrumb-divider: '>>';" aria-label="breadcrumb">
+        <ol class="breadcrumb fw-medium">
+          <li class="breadcrumb-item">
+            <a href="{% url 'main' %}">Главная</a>
+          </li>
+          <li class="breadcrumb-item" aria-current="page">
+            <a href="{% url 'main' %}">Наука</a>
+          </li>
+          <li class="breadcrumb-item active" aria-current="page">
+            <a href="{% url 'asp_doc' %}">Аспирантура и докторантура</a>
+          </li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+  <div class="py-4">
+    <div class="container text-black">
+        <h1 class="fw-bold">Аспирантура и докторантура</h1>
+        <p class="fs-5">Подготовка научно-педагогических кадров высшей квалификации через докторантуру и аспирантуру является одним из приоритетных направлений 
+            научно-технической политики Херсонского государственного педагогического университета, поскольку от наличия высокого научного потенциала 
+            профессорско-преподавательского состава зависит и уровень подготовки специалистов с высшим образованием.
+            Кроме того, университет намерен обеспечивать кадрами высшей квалификации организации образования Херсонской области и регионов Российской Федерации.
+        </p>
+    </div>
+  </div>
+  <div class="bg-gray py-4">
+    <div class="container py-4">
+        <h6 class="fw-bold text-uppercase pt-2 pb-3">научная подготовка</h6>
+        <h2 class="fw-bold">Подготовка кадров высшей квалификации в ХГПУ</h2>
+        <p class="text-black fs-5">
+            Подготовка научных и научно-педагогических кадров высшей квалификации в ХГПУ организована по трем траекториям: от освоения программ аспирантуры 
+            и докторантуры до прикрепления для написания диссертации (соискательство). Цель - сформировать специалистов, готовых к самостоятельной научной 
+            и педагогической работе и защите диссертации. ХГПУ предоставляет соискателям ученых степеней возможность защитить результаты своих исследований 
+            и получить учёную степень кандидата и доктора наук по двум научным специальностям (5.8.1 и 5.8.7).
+        </p>
+    </div>
+    <div class="container py-4">
+        <div class="d-flex gap-5 justify-content-evenly mb-3">
+            <div class="p-5 d-flex flex-column flex-grow-1 align-items-center justify-content-center position-relative overflow-hidden" style="
+            background-image: url('/static/bootstrap/img/practice/2.png');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position-y: 30%;
+            border-radius: 15px;
+            border-top: 10px solid #123f4c;">
+            <h3 class="fw-bold text-dark">Аспирантура</h3>
+            <p class="text-dark">Подготовка научных и научно‑педагогических кадров по шести программам</p>
+                <a href="{% url 'asp' %}">
+                  <div class="px-3 py-2 d-inline-block dark-blue-bg rounded-3 fs-6 position-relative overflow-hidden glare align-self-end">
+                    <span>Перейти &rarr;</span>
+                  </div>
+                </a>
+            </div>
+            <div class="p-5 d-flex flex-column flex-grow-1 align-items-center justify-content-center position-relative overflow-hidden" style="
+            background-image: url('/static/bootstrap/img/practice/2.png');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position-y: 30%;
+            border-radius: 15px;
+            border-top: 10px solid #123f4c;">
+            <h3 class="fw-bold text-dark">Докторантура</h3>
+            <p class="text-dark">Подготовка к защите докторской диссертации по двум научным специальностям</p>
+                <div class="px-3 py-2 d-inline-block dark-blue-bg rounded-3 fs-6 position-relative overflow-hidden glare align-self-end">
+                    <span>Перейти &rarr;</span>
+                </div>
+            </div>
+            <div class="p-5 d-flex flex-column flex-grow-1 align-items-center justify-content-center position-relative overflow-hidden" style="
+            background-image: url('/static/bootstrap/img/practice/2-gray.png');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position-y: 30%;
+            border-radius: 15px;
+            border-top: 10px solid #123f4c;">
+            <h3 class="fw-bold text-dark">Соискательство</h3>
+            <p class="text-dark">Прикрепление для подготовки кандидатской диссертации без обучения в аспирантуре</p>
+                <div class="px-3 py-2 d-inline-block dark-blue-bg rounded-3 fs-6 position-relative overflow-hidden glare align-self-end">
+                    <span>Перейти &rarr;</span>
+                </div>
+            </div>
+        </div>
+        <div class="p-5 d-flex flex-column flex-grow-1 align-items-start justify-content-center position-relative overflow-hidden dark-blue-bg" style="
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position-y: 30%;
+            border-radius: 15px;
+            border-left: 10px solid #ffbf31;">
+            <h6 class="fw-bold text-uppercase pt-2 pb-3">Защита диссертаций на соискание учёной степени кандидата и доктора наук</h6>
+            <h4 class="fw-bold text-uppercase pt-2 pb-3">Диссертационный совет 33.2.033.01</h4>
+            <div class="d-flex justify-content-between w-100">
+              <div class="d-flex flex-column">
+                <p>5.8.1 Общая педагогика, история педагогики и образования (педагогические науки)</p>
+                <p>5.8.7 Методология и технология профессионального образования (педагогические науки)</p>
+              </div>
+              <div class="d-flex flex-column">
+                <div class="d-inline-flex align-items-center justify-content-center w-100">
+                  <div class="px-5 py-3 fw-semibold d-inline-block orange-bg rounded-3 fs-6 overflow-hidden align-self-end align-self-stretch">
+                    <span>Перейти  &rarr;</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+        </div>
+    </div>
+  </div>
+  <div class="py-4">
+    <div class="container">
+      <p class="fw-bold text-uppercase" style="color:#123f4c">организация и поддержка</p>
+      <h2 class="fw-bold">Отдел аспирантуры и докторантуры</h2>
+      <p class="fs-5">Целью деятельности отдела является организация подготовки научных и научно-педагогических кадров высшей квалификации в 
+        системе образования университета. Отдел осуществляет организацию и учёт работы докторантов, аспирантов и соискателей, 
+        а также контроль её выполнения.</p>
+      <div class="d-flex gap-5">
+            <div class="w-100 d-flex grey-bg rounded-4 overflow-hidden">
+                <div style="height: 100%; width: 10px;" class="bg-ylw"></div>
+                <div class="d-flex flex-column flex-fill">
+                  <div class="px-4 py-4 d-flex align-items-center gap-4">
+                    <img src="{% static 'bootstrap\img\asp_and_doc\KotTA.png' %}"
+                        style="width: 130px; height: 130px;"
+                        class="mb-2 border border-3 border-warning rounded-circle object-fit-cover" alt="...">
+                    <div>
+                        <div class="mb-2 text-uppercase fw-bold" style="color:#123f4c">Заведующий отделом</div>
+                        <div class="mb-2 fw-bold fs-4">КОТ<br>Тамара Алексеевна</div>
+                        <div class="mb-2">Кандидат педагогических наук, доцент</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-3 d-flex align-items-between gap-4">
+                    <div class="d-flex align-items-center flex-fill gap-3">
+                      <img style="width: 25px;" src="{% static 'bootstrap/img/icons/envelope.svg' %}" alt="">
+                      <span>otdel_asp_doc@hgpurf.ru</span>
+                    </div>
+                    <div class="d-flex align-items-center flex-fill gap-3">
+                      <img style="width: 25px;" src="{% static 'bootstrap/img/icons/phone-call.svg' %}" alt="">
+                      <span>+7 (978) 888-72-86</span>
+                    </div>
+                  </div>
+                </div>
+            </div>
+            <div class="w-100 d-flex grey-bg rounded-4 overflow-hidden">
+                <div style="height: 100%; width: 10px;" class="bg-ylw"></div>
+                <div class="d-flex flex-column flex-fill">
+                  <div class="px-4 py-4 d-flex align-items-center gap-4">
+                    <img src="{% static 'bootstrap\img\asp_and_doc\SuzevaNV.png' %}"
+                        style="width: 130px; height: 130px;"
+                        class="mb-2 border border-3 border-warning rounded-circle object-fit-cover" alt="...">
+                    <div>
+                        <div class="mb-2 text-uppercase fw-bold" style="color:#123f4c">Специалист отдела</div>
+                        <div class="mb-2 fw-bold fs-4">СЮЗЕВА<br>Наталья Валериевна</div>
+                        <div class="mb-2">Кандидат педагогических наук, доцент</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-3 d-flex align-items-between gap-4">
+                    <div class="d-flex align-items-center flex-fill gap-3">
+                      <img style="width: 25px;" src="{% static 'bootstrap/img/icons/envelope.svg' %}" alt="">
+                      <span>syuzevanv@hgpurf.ru</span>
+                    </div>
+                  </div>
+                </div>
+            </div>
+        </div>
+    </div>
+  </div>
+  <div class="py-4 bg-beige">
+    <div class="container">
+      <p class="fw-bold text-uppercase" style="color:#123f4c">Всероссийский форум молодых ученых</p>
+      <h2 class="fw-bold">Школа аспирантов ХГПУ</h2>
+      <p class="fs-5">Начиная с 2025 года отдел аспирантуры и докторантуры выступает в качестве инициатора проведения 
+        на базе Херсонского государственного педагогического университета ежегодного <strong>
+          Всероссийского форума молодых ученых "Школа аспирантов".</strong></p>  
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col col-md-6">
+          <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4" aria-label="Slide 5"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5" aria-label="Slide 6"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="6" aria-label="Slide 7"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active ">
+                <img src="{% static 'bootstrap\img\asp_and_doc\s1.png' %}" class="d-block w-100 rounded-4" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="{% static 'bootstrap\img\asp_and_doc\s2.png' %}" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="{% static 'bootstrap\img\asp_and_doc\s3.png' %}" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="{% static 'bootstrap\img\asp_and_doc\s4.png' %}" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="{% static 'bootstrap\img\asp_and_doc\s5.png' %}" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="{% static 'bootstrap\img\asp_and_doc\s6.png' %}" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="{% static 'bootstrap\img\asp_and_doc\s7.png' %}" class="d-block w-100" alt="...">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+        <div class="col col-md-6">
+          <h5>О ПРОЕКТЕ</h5>
+          <p class="fs-5">Школа аспирантов представляет собой специализированную научно-образовательную площадку, функционал которой ориентирован на 
+            формирование целостной модели исследовательской деятельности на этапе подготовки диссертационного исследования. 
+            В мероприятиях Школы аспирантов принимают участие ведущие ученые в области педагогики, экономики, психологии, которые 
+            поделятся опытом подготовки кандидатов наук, работы в ВАК, диссертационных советах.
+          </p>
+          <ul class="fs-5">
+            <li>
+              Периодичность проведения: 2 раз в год
+            </li>
+            <li>
+              Формат: гибридный/смешанный
+            </li>
+            <li>
+              Более 300 участников из различных регионов РФ
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container py-5">
+    <h5 class="strong" style="color:#123f4c">
+      ДОКУМЕНТЫ
+    </h5>
+    <ul>
+      <li>
+        <a href="https://cloud.hgpurf.ru/index.php/s/cQTdYFEr2RGW6Ne" class="text-decoration-none text-black fs-5">Положение об отделе аспирантуры и докторантуры ФГБОУ ВО "Херсонский государственный педагогический университет" (утв.приказом ректора №74-О от 29.11.2024)</a>
+      </li>
+    </ul>
+  </div>
+  
+</main>
+{% endblock %}

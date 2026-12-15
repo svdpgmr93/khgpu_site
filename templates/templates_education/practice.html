@@ -1,0 +1,503 @@
+{% extends 'base.html' %} 
+{% load static %} 
+{% block title %}Практика{%endblock %} 
+{% block content %}
+<main class="main">
+  <div class="container mb-3">
+    <div class="py-4">
+      <nav style="--bs-breadcrumb-divider: '>>';" aria-label="breadcrumb">
+        <ol class="breadcrumb fw-medium">
+          <li class="breadcrumb-item">
+            <a href="{% url 'main' %}">Главная</a>
+          </li>
+          <li class="breadcrumb-item" aria-current="page">
+            <a href="{% url 'main' %}">Образование</a>
+          </li>
+          <li class="breadcrumb-item active" aria-current="page">
+            <a href="{% url 'contacts' %}">Практика</a>
+          </li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+  <div class="container text-black">
+    <h1 class="fw-bold">Практика</h1>
+    <p class="fs-5">Практическая подготовка в Херсонском государственном педагогическом университете - это комплексная система профессионального развития студентов, которая обеспечивает тесную связь теории и практики.</p>
+    <div class="row">
+      <div class="col-12 col-md-3">
+        <img src="{% static 'bootstrap/img/practice/first.jpg' %}" class="rounded-4 object-fit-cover" alt="" style="width: 300px; height: 300px;">
+      </div>
+      <div class="col-12 col-md-9 text-black">
+        <h4 class="fw-bold">Ниже Вы найдете необходимую информацию по вопросам практики:</h4>
+        <hr class="border-warning border-2 mt-3">
+        <ul class="fs-5">
+          <li>как организована практическая подготовка в университете</li>
+          <li>ознакомитесь с основными ЛНА, регулирующими прохождение практики</li>
+          <li>какие виды практик существуют и чем они отличаются</li>
+          <li>сможете скачать форму договора для прохождения практики</li>
+          <li>получите ответы на самые распространенные вопросы по практике</li>
+          <li>к кому можно обратиться по вопросам практики: контакты ответственных за практику в университете</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container py-3 px-3 my-5 rounded-3 light-yellow-bg border border-2 border-warning">
+            <p class="fs-5 fw-medium">
+                <strong>Практическая подготовка</strong> - форма организации учебного процесса, в рамках которой студенты выполняют виды работ, 
+                соответствующие их будущей профессиональной деятельности. Данная деятельность направлена на формирование, закрепление и 
+                развитие практических навыков и компетенций, предусмотренных профилем образовательной программы.
+            </p>
+    </div>
+    <p class="fs-5">Реализация практической подготовки осуществляется через включение в образовательный процесс соответствующих элементов. 
+        В ФГБОУ ВО "Херсонский государственный педагогический университет" практическая подготовка интегрирована в модуль учебного плана "Практика".
+    </p>
+    <hr class="border-warning border-2 mt-3">
+    <div class="row">
+      <div class="col-12 col-md-6">
+        <h3 class="fw-bold">Организация практики в ХГПУ:</h3>
+        <h3 class="fw-bold text-yellow">путь к профессиональному успеху</h3>
+        <p class="fs-5">В ХГПУ создана современная модель организации практики, где каждый студент получает возможность:</p>
+        <div class="d-flex flex-column gap-5">
+          <div class="d-flex align-items-center gap-3 fs-5">
+            <div><img style="width: 50px;" src="/static/bootstrap/img/practice/potential.svg" alt=""></div>
+            <div><strong>Реализовать потенциал</strong> через работу в профильных организациях региона и России</div>
+          </div>
+          <div class="d-flex align-items-center gap-4 fs-5">
+            <div><img style="width: 50px;" src="/static/bootstrap/img/practice/expirience.svg" alt="">
+            </div>
+            <div><strong>Получить реальный опыт</strong> профессиональной деятельности под руководством опытных наставников</div>
+          </div>
+          <div class="d-flex align-items-center gap-4 fs-5">
+            <div><img style="width: 50px;" src="/static/bootstrap/img/practice/competitives.svg" alt=""></div>
+            <div><strong>Сформировать компетенции,</strong> необходимые для успешной карьеры</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4" aria-label="Slide 5"></button>
+          </div>
+          <div class="carousel-inner rounded-4">
+            <div class="carousel-item active">
+              <img src="/static/bootstrap/img/practice/first-slider-1.jpg" class="d-block w-100 img-fluid object-fit-cover" alt="..." style="width: 580px; height: 500px;">
+            </div>
+            <div class="carousel-item">
+              <img src="/static/bootstrap/img/practice/first-slider-2.jpg" class="d-block w-100 img-fluid object-fit-cover" alt="..." style="width: 580px; height: 500px;">
+            </div>
+            <div class="carousel-item">
+              <img src="/static/bootstrap/img/practice/first-slider-3.jpg" class="d-block w-100 img-fluid object-fit-cover" alt="..." style="width: 580px; height: 500px;">
+            </div>
+            <div class="carousel-item">
+              <img src="/static/bootstrap/img/practice/first-slider-4.jpg" class="d-block w-100 img-fluid object-fit-cover" alt="..." style="width: 580px; height: 500px;">
+            </div>
+            <div class="carousel-item">
+              <img src="/static/bootstrap/img/practice/first-slider-5.jpg" class="d-block w-100 img-fluid object-fit-cover" alt="..." style="width: 580px; height: 500px;">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <details class="details yelow-divider mt-3" name="basic-info-accordion" open="">
+      <summary class="details-title">
+        <p class="fw-bold fs-5">Локальные нормативные акты, регулирующие организацию и проведение практической подготовки обучающихся ФГБОУ ВО "Херсонский государственный педагогический университет"</p>
+        <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon"></i>
+      </summary>
+        <div class="details-content">
+          <ul>
+            <li>
+              <a href="https://hgpurf.ru/wp-content/uploads/2026/04/Положение-о-практ.подготовке_Приказ-175-О.pdf" target="_blank" class="text-decoration-none fs-6 link-dark link-opacity-75-hover">
+                Положение о практической подготовке обучающихся по основным профессиональным программам высшего образования — программам бакалавриата и магистратуры в ФГБОУ ВО "ХГПУ" (приказ №175-О от 03.04.2026 г.)
+              </a>
+            </li>
+            <li>
+              <a href="https://cloud.hgpurf.ru/index.php/apps/files/files/17027?dir=/Основной%20сайт%20ХГПУ/Сведения%20об%20ОО/Документы/д%29%20ЛНА/д.2%29%20ЛНА_Режим%20занятий%20обучающихся&openfile=true" target="_blank" class="text-decoration-none link-dark link-opacity-75-hover fs-6">
+                Об особенностях организации и осуществления образовательного процесса в ФГБОУ ВО "ХГПУ" в осеннем семестре 2025-2026 учебного года с применением электронного обучения и дистанционных образовательных технологий (приказ №265-О от 27.08.2025 г.)
+              </a>
+            </li>
+            <li>
+              <a href="https://cloud.hgpurf.ru/index.php/s/aYEGeXno9y7rPNi" target="_blank" class="text-decoration-none link-dark link-opacity-75-hover fs-6">
+                Положение об организации и осуществлении образовательной деятельности по образовательным программам высшего образования - программам бакалавриата, программам специалитета, программам магистратуры в ФГБОУ ВО "ХГПУ" (приказ №232/5-Э от 29.09.2023 г.)</a>
+            </li>
+          </ul>
+        </div>
+    </details>
+    <hr class="border-warning border-2 mt-3">
+    <div class="container text-black fs-5">
+      <h2 class="fw-semibold">Базы практики</h2>
+      <p>Практическая подготовка студентов реализуется в <strong>двух форматах:</strong></p>
+      <ul>
+        <li>на базе ФГБОУ ВО "Херсонский государственный педагогический университет",</li>
+        <li>в профильных организациях, которые располагают материально-технической базой, позволяющей выполнять профессионально ориентированные виды работ в объеме, 
+          предусмотренном образовательной программой. Взаимодействие с профильными организациями регулируется договором, заключенным между ФГБОУ ВО "Херсонский государственный педагогический университет" и принимающей стороной.
+        </li>
+      </ul>
+      <p>В ХГПУ система практики выстроена таким образом, чтобы каждый студент получил востребованный опыт в профильных организациях и уверенно чувствовал себя на рынке труда. 
+        Этому способствует широкая сеть партнеров по всей стране.
+      </p>
+      <div class="d-flex gap-5 justify-content-evenly mb-3">
+        <div class="p-5 d-flex flex-column flex-grow-1 align-items-center justify-content-center position-relative overflow-hidden" style="
+          background-image: url('/static/bootstrap/img/practice/2.png');
+          background-repeat: no-repeat;
+          background-size: cover;
+          background-position-y: 30%;
+          border-radius: 20px;">
+          <h1 class="fw-bold text-center">800+</h1>
+          <p class="text-center">договоров <br> с базами практики</p>
+        </div>
+        <div class="p-5 d-flex flex-column align-items-center justify-content-center position-relative overflow-hidden" style="
+          background-image: url('/static/bootstrap/img/practice/2.png');
+          background-repeat: no-repeat;
+          background-size: cover;
+          background-position-y: 30%;
+          border-radius: 20px;">
+          <h1 class="fw-bold text-center">5+</h1>
+          <p class="text-center">регионов, в которых<br> размещаются базы практики</p>
+        </div>
+        <div class="p-5 d-flex flex-column flex-grow-1 align-items-center justify-content-center position-relative overflow-hidden" style="
+          background-image: url('/static/bootstrap/img/practice/2.png');
+          background-repeat: no-repeat;
+          background-size: cover;
+          background-position-y: 30%;
+          border-radius: 20px;">
+          <h1 class="fw-bold text-center">100%</h1>
+          <p class="text-center">студентов успешно<br>проходят практику</p>
+        </div>
+      </div>
+      <h2 class="fw-semibold">Виды практики</h2>
+      <p>Виды, типы и объёмы практик устанавливаются ФГОС ВО и учебным планом образовательной программы. Сроки определяются календарным учебным графиком. <br>
+        В университете предусмотрены следующие <strong>обязательные виды практики:</strong>
+      </p>
+      <div class="py-4 row gap-4">
+        <div class="col">
+          <a href="" target="_blank" class="text-decoration-none">
+            <div class="card mb-3 h-100 dark-grey-bg border-0 rounded-4">
+              <div class="row g-0 h-100">
+                <div class="col-md-5">
+                  <img src="/static/bootstrap/img/practice/practice-type-1.jpg" class="img-fluid object-fit-cover rounded-start-4 h-100" alt="...">
+                </div>
+                <div class="col">
+                  <div class="card-body px-4 py-4">
+                    <h5 class="card-title fw-bold">Учебная практика</h5>
+                    <p class="fw-medium lh-sm">Знакомство с основами профессиональной деятельности (для получения первичных профессиональных навыков)</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col">
+          <a href="" target="_blank" class="text-decoration-none">
+            <div class="card mb-3 h-100 dark-grey-bg border-0 rounded-4">
+              <div class="row g-0 h-100">
+                <div class="col-md-5">
+                  <img src="/static/bootstrap/img/practice/practice-type-2.jpg" class="img-fluid object-fit-cover rounded-start-4 h-100" alt="...">
+                </div>
+                <div class="col">
+                  <div class="card-body px-4 py-4">
+                    <h5 class="card-title fw-bold">Производственная практика</h5>
+                    <p class="fw-medium lh-sm">Непосредственное участие в профессиональной деятельности (для получения опыта профессиональной деятельности)</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <p>
+          Также обязательной может являться <strong>преддипломная практика:</strong> в случае, когда ее наличие предусмотрено ФГОС ВО. 
+          Преддипломная практика проводится при наличии в составе государственной итоговой аттестации (ГИА) 
+          подготовки и защиты выпускной квалификационной работы (ВКР), и проводится на завершающем этапе обучения.
+        </p>
+        <h2 class="fw-semibold">Организация практики</h2>
+        <p>Организация практики в университете осуществляется в соответствии с современными требованиями высшего образования и потребностями рынка труда, 
+          что позволяет нашим выпускникам быть конкурентоспособными специалистами. <br><br>
+          Общее руководство осуществляет дирекция развития образовательных программ, ответственные за организацию - институт и кафедра.
+          Процесс организации любого вида выстроен по единому порядку - от информирования студентов до промежуточной аттестации, и включает в себя четыре этапа:
+        </p>
+      </div>
+      <div class="container">
+        <div class="instruction-section">
+            <div class="row steps-wrapper">
+                <!-- Шаг 1 -->
+                <div class="col-md-3 col-12 step-item">
+                    <div class="step-number">1</div>
+                    <div class="step-title">Информационный этап</div>
+                    <p>
+                      <ul>
+                        <li class="fs-6">
+                          Формируется график организационных собраний по вопросам практики.
+                        </li>
+                        <li class="fs-6">
+                          Студентов информируют о распределении по базам практики, сроках, целях и задачах практики, инструктаже и порядке отчётности (оргсобрание, консультация).
+                        </li>
+                      </ul>
+                    </p>
+                    <p class="text-yellow fs-6 fw-semibold">Кафедра · Институт</p>
+                </div>
+
+                <!-- Шаг 2 -->
+                <div class="col-md-3 col-12 step-item">
+                    <div class="step-number">2</div>
+                    <div class="step-title">Подготовительный этап</div>
+                    <p>
+                      <ul>
+                        <li class="fs-6">
+                          Определяется место прохождения практики в соответствии с Положением о практической подготовке по ОПОП ФГБОУ ВО "ХГПУ" и рабочей программой практики (РПП).
+                        </li>
+                        <li class="fs-6">
+                          Заключается договор о практической подготовке с профильной организацией (при необходимости)
+                        </li>
+                      </ul>
+                    </p>
+                    <p class="text-yellow fs-6 fw-semibold">Кафедра · Институт</p>
+                </div>
+
+                <!-- Шаг 3 -->
+                <div class="col-md-3 col-12 step-item">
+                    <div class="step-number">3</div>
+                    <div class="step-title">Организационный этап</div>
+                    <p>
+                      <ul>
+                        <li class="fs-6">
+                          Кафедра распределяет обучающихся по местам практик; назначается руководитель практики от Университета (оформляется приказ).
+                        </li>
+                        <li class="fs-6">
+                          Выдаётся индивидуальное задание и направление на практику.
+                        </li>
+                        <li class="fs-6">
+                          Проводятся инструктажи.
+                        </li>
+                        <li class="fs-6">
+                          На практике: студент выполняет индивидуальное задание, ведёт индивидуальную книжку и соблюдает ПВТР и ОТ.
+                        </li>
+                      </ul>
+                    </p>
+                    <p class="text-yellow fs-6 fw-semibold">Университет · Кафедра · Профильная организация</p>
+                </div>
+
+                <!-- Шаг 4 -->
+                <div class="col-md-3 col-12 step-item">
+                    <div class="step-number">4</div>
+                    <div class="step-title">Контрольно-отчетный этап</div>
+                    <p>
+                      <ul>
+                        <li class="fs-6">
+                          Сдача студентом комплекта отчетной документации и защита отчёта (индивидуальная книжка, отзыв (характеристика), отчет).
+                        </li>
+                        <li class="fs-6">
+                          Подведение итогов, промежуточная аттестация (дифзачёт). Итоговую оценку выставляет руководитель практики от университета.
+                      </ul>
+                    </p>
+                    <p class="text-yellow fs-6 fw-semibold">Руководитель практики от Университета</p>
+                </div>
+            </div>
+        </div>
+      </div>
+      <hr class="border-gray border-2 mt-3">
+      <h2 class="fw-semibold">Документы и шаблоны</h2>
+      <p>
+        Скачайте типовые формы и образцы заполнения: это сэкономит время и поможет избежать ошибок при оформлении. 
+        Типовые формы - приложения к Положению ФГБОУ ВО "ХГПУ" о практической подготовке (приказ № 175-О).
+      </p>
+      <table class="table-second-var table-responsive w-100 my-5">
+        <thead>
+          <tr>
+            <td class="p-3">Документ</td>
+            <td class="p-3">Назначение</td>
+            <td class="p-3">Ссылка</td>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="p-3">Договор о практической подготовке</td>
+            <td class="p-3" >Заключается университетом и профильной организацией</td>
+            <td class="p-3">
+              <a class="text-decoration-none text-black text-center" href="https://cloud.hgpurf.ru/index.php/s/Bjj5KEQZ5mBCFb2"><div class="rounded-1 ylw-bg p-2">Скачать</div></a>
+            </td>
+          </tr>
+          <tr class="tr-dark">
+            <td class="p-3">Направление на практику</td>
+            <td class="p-3" >Выдаётся обучающемуся по запросу</td>
+            <td class="p-3">
+              <a class="text-decoration-none text-black text-center" href="https://cloud.hgpurf.ru/index.php/s/HcKSjdjc8ec5HZf"><div class="rounded-1 ylw-bg p-2">Скачать</div></a>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-3">Индивидуальная книжка обучающегося</td>
+            <td class="p-3">План-график, задание, отчёт и результаты защиты</td>
+            <td class="p-3">
+              <a class="text-decoration-none text-black text-center" href="https://cloud.hgpurf.ru/index.php/s/QdqiKry3rpQP8bM"><div class="rounded-1 ylw-bg p-2">Скачать</div></a>
+            </td>
+          </tr>
+          <tr class="tr-dark">
+            <td class="p-3">Отзыв (характеристика)</td>
+            <td class="p-3">Оценка руководителя практики от профильной организации</td>
+            <td class="p-3">
+              <a class="text-decoration-none text-black text-center" href="https://cloud.hgpurf.ru/index.php/s/xNb957FigjSZ2Ly"><div class="rounded-1 ylw-bg p-2">Скачать</div></a>
+            </td>
+          </tr>
+          <tr>
+            <td class="p-3">Отчёт о прохождении практики</td>
+            <td class="p-3">Титульный лист итогового письменного отчёта обучающегося</td>
+            <td class="p-3">
+              <a class="text-decoration-none text-black text-center" href="https://cloud.hgpurf.ru/index.php/s/xZMNitYCs2iNcLK"><div class="rounded-1 ylw-bg p-2">Скачать</div></a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <h2 class="fw-semibold">Контактная информация</h2>
+      <p>
+        Ниже можете ознакомиться с контактными данными ответственных за практику от институтов
+      </p>
+      <table class="table-second-var table-responsive w-100 my-5">
+        <thead>
+          <tr>
+            <td class="p-2">Институт</td>
+            <td class="p-2">Ф.И.О. ответственного лица</td>
+            <td class="p-2">Контактный телефон</td>
+            <td class="p-2">МАХ</td>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="p-3 fw-bold">Институт культуры и искусств</td>
+            <td class="p-3" >ЗАБЕЛИНА Маргарита Владимировна</td>
+            <td class="p-3" >+7 (960) 818-99-91</td>
+            <td class="p-3" ><a class="text-decoration-none text-black" href="https://max.ru/u/f9LHodD0cOJyslSx3kG7tMwsFoyg1-zP5zmhoWpmdM1g9A1yOJmAiXgEf6g">Связаться по ссылке</a></td>
+          </tr>
+          <tr>
+            <td class="p-3 fw-bold">Институт психологии</td>
+            <td class="p-3" >КИРИЛЮК Людмила Леонидовна</td>
+            <td class="p-3" >+7 (910) 128-62-36</td>
+            <td class="p-3" >+7 (910) 128-62-36</td>
+          </tr>
+          <tr>
+            <td class="p-3 fw-bold">Институт управления и права</td>
+            <td class="p-3" >ВИШНЕВСКАЯ Елена Евгеньевна</td>
+            <td class="p-3" >+7 (978) 805-94-62</td>
+            <td class="p-3" ><a class="text-decoration-none text-black" href="https://max.ru/u/f9LHodD0cOJbGDL4t2YH1FGcxfrR2QyAB8ukR9xKreVCfffR8HJNK7c9_ts">Связаться по ссылке</a></td>
+          </tr>
+          <tr>
+            <td class="p-3 fw-bold">Институт естествознания, физической культуры и спорта</td>
+            <td class="p-3" >МИШИНЕВА Элла Сергеевна</td>
+            <td class="p-3" >+7 (963) 383-70-56</td>
+            <td class="p-3" >+7 (963) 383-70-56</td>
+          </tr>
+          <tr>
+            <td class="p-3 fw-bold">Институт информационных технологий</td>
+            <td class="p-3" >ПОЗДНЯК Надежда Владимировна</td>
+            <td class="p-3" >+7 (989) 704-07-48</td>
+            <td class="p-3" >+7 (989) 704-07-48</td>
+          </tr>
+          <tr>
+            <td class="p-3 fw-bold">Институт педагогического и специального образования</td>
+            <td class="p-3" >МАРКОВА Наталия Александровна</td>
+            <td class="p-3" >+7 (978) 340-84-76</td>
+            <td class="p-3" ><a class="text-decoration-none text-black" href="https://max.ru/u/f9LHodD0cOLA9QRMS4viJtNBtutcYDpAOmAFUb2vlSVcNyyVpkZKR1ik84E">Связаться по ссылке</a></td>
+          </tr>
+          <tr>
+            <td class="p-3 fw-bold">Институт филологии и социальных коммуникаций</td>
+            <td class="p-3" >МАТВИЕНКО Анна Игоревна</td>
+            <td class="p-3" >+7 (978) 782-45-66</td>
+            <td class="p-3" ><a class="text-decoration-none text-black" href="https://max.ru/u/f9LHodD0cOISg3U1ze8OAPEJo_GkN2hGD4AoKhpjPT2dHQzpWO3V_VmSACE">Связаться по ссылке</a></td>
+          </tr>
+        </tbody>
+      </table>
+      
+    </div>
+    <div class="container py-5">
+      <div class="row">
+        <div class="col-3">
+        <h2 class="text-yellow fw-bold">Вопрос - Ответ</h2>
+        <p>Ответы на часто задаваемые вопросы по вопросам прохождения практики</p>
+      </div>
+      <div class="col-9 px-4">
+        <div class="my-accordion">
+                <details class="details rounded-4 grey-bg px-4 mb-2" name="basic-info-accordion">
+                  <summary class="details-title">
+                    <p class="fw-semibold">
+                      Можно ли пройти практику по месту своей основной работы?
+                    </p>
+                    <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon"></i>
+                  </summary>
+                  <div class="details-content">
+                    <p>Да, можно - при соблюдении двух условий: <br><br>1. если профиль деятельности организации соответствует образовательной программе, 
+                      а также целям и задачам практики (необходимо предоставить подтверждающие документы (трудовой договор, должностную инструкцию)) <br>
+                      2. если предварительно организовать заключение договора между университетом и организацией на прохождение практической подготовки</p>
+                  </div>
+                </details>
+        </div>
+        <div class="my-accordion">
+                <details class="details rounded-4 grey-bg px-4 mb-2" name="basic-info-accordion">
+                  <summary class="details-title">
+                    <p class="fw-semibold">
+                      К кому можно обратиться по вопросам организации практики?
+                    </p>
+                    <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon"></i>
+                  </summary>
+                  <div class="details-content">
+                    <p>Ответственным за организацию практики являются кафедра и институт.
+                      <ol>
+                        <li>
+                          <strong>Кафедра.</strong> Для прохождения каждого вида практики кафедрой определяется руководитель, 
+                          который организует проведение консультаций, оформление документации для направления на практику, 
+                          сбор и проверку отчетной документации от студентов, а также подведение итогов. С ним непосредственно 
+                          взаимодействуют студенты при прохождении практики и, соответственно, к нему следует обратиться в первую очередь. 
+                          Контакты - в МАХ-чате академической группы, в которой обучаетесь.
+                        </li>
+                        <li>
+                          <strong>Институт.</strong> Кроме этого, по общим вопросам организации практики в институте можно обратиться к Ответственному по практике в институте. 
+                          Контакты приведены на данной странице.
+                        </li>
+                      </ol>
+                    </p>
+                  </div>
+                </details>
+        </div>
+        <div class="my-accordion">
+                <details class="details rounded-4 grey-bg px-4 mb-2" name="basic-info-accordion">
+                  <summary class="details-title">
+                    <p class="fw-semibold">
+                      Где можно взять форму договора, если я собираюсь проходить практику в организации, 
+                      с которой не заключен договор у университета?
+                    </p>
+                    <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon"></i>
+                  </summary>
+                  <div class="details-content">
+                    <p>Можете скачать файл с формой договора на данной странице. 
+                      Или можете обратиться к руководителю практики на кафедре или ответственному за практику в институте.</p>
+                  </div>
+                </details>
+        </div>
+        <div class="my-accordion">
+                <details class="details rounded-4 grey-bg px-4 mb-2" name="basic-info-accordion">
+                  <summary class="details-title">
+                    <p class="fw-semibold">
+                      Где можно ознакомиться с видами практики, которые мне предстоит пройти?
+                    </p>
+                    <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon"></i>
+                  </summary>
+                  <div class="details-content">
+                    <p>Полный перечень всех видов и типов практики по конкретной образовательной программой (далее ОП) фиксируется в учебном плане. 
+                      Ознакомиться можно на 
+                      <a class="text-decoration-none text-black" href="#"><strong>странице с информацией о реализуемых ОП,</strong></a> 
+                      выбрав свой уровень образования (бакалавриат, магистратура, аспирантура) и образовательную программу - с учетом года поступления.</p>
+                  </div>
+                </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+{% endblock %}
