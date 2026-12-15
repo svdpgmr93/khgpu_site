@@ -1,0 +1,191 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}
+Результаты НИР - 2026 (тема 4)
+{% endblock %}
+{% block content %}
+<main class="main">
+    <div class="py-4">
+        <div class="container">
+            <div class="py-4">
+                <nav style="--bs-breadcrumb-divider: '»'" aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="/">Главная</a></li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="#">Наука</a>
+                        </li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="{% url 'gos_zadanija' %}">Госзадания по науке ХГПУ</a>
+                        </li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="#">Результаты НИР - 2026 (тема 4)</a>
+                        </li>
+                    </ol>
+                </nav>
+            </div>
+            <div class="mb-5 px-5 py-5 bg-dark-green rounded-4 shadow">
+                <div class="row">
+                    <div class="col">
+                        <div class="mb-2 text-uppercase text-ylw fw-bold">Государственное задание · 2026 · Тема 04</div>
+                        <div class="mb-3 fw-bold text-white fw-bold fs-3">Разработка модели комплексного методического
+                            сопровождения будущих педагогов по формированию гражданской идентичности обучающихся новых
+                            регионов РФ</div>
+                        <div class="d-flex gap-3">
+                            <div class="px-3 py-1 d-inline-flex bg-ylw rounded-3 fw-medium">Заказчик: Минпросвещения
+                                России</div>
+                            <div class="px-3 py-1 d-inline-flex border border-warning rounded-3 fw-medium text-white">
+                                Гражданская идентичность и патриотизм</div>
+                        </div>
+                    </div>
+                    <div style="background-image: url('{% static 'bootstrap\img\gos_zadanija/gos-zadanie-4-bnr.png' %}');
+                        background-repeat: no-repeat;
+                        background-size: cover;
+                        overflow: hidden;
+                        border-radius: 15px" class="col-4">
+                    </div>
+                </div>
+            </div>
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">О теме</div>
+            <div class="mb-5 text-black fw-bold fs-2 lh-1">Цель и задачи</div>
+            <div class="mb-4 px-4 py-4 bg-ylw rounded-4 border-start border-5 border-dark-green">
+                <div class="mb-2 text-uppercase text-dark-green fw-bold">Цель исследования</div>
+                <div class="text-black">Обоснование концептуальных основ разработки модели комплексного методического
+                    сопровождения будущих педагогов по формированию гражданской идентичности обучающихся новых регионов
+                    Российской Федерации.</div>
+            </div>
+            <div class="mb-5 row row-cols-lg-2 g-4">
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            1</div>
+                        <div>Определить сущность и структуру понятия "формирование гражданской идентичности обучающихся
+                            новых регионов Российской Федерации".</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            2</div>
+                        <div>Обосновать концептуальные подходы к разработке модели комплексного методического
+                            сопровождения будущих педагогов по формированию гражданской идентичности обучающихся новых
+                            регионов Российской Федерации.</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            3</div>
+                        <div>Осуществить комплексную оценку существующих процессов формирования гражданской идентичности
+                            обучающихся новых регионов Российской Федерации.</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            4</div>
+                        <div>Разработать организационно-функциональную модель комплексного методического сопровождения
+                            будущих педагогов по формированию гражданской идентичности обучающихся новых регионов
+                            Российской Федерации.</div>
+                    </div>
+                </div>
+                <div class="col w-100">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            5</div>
+                        <div>Подготовить методические рекомендации сопровождения будущих педагогов по формированию
+                            гражданской идентичности обучающихся новых регионов Российской Федерации.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="py-5 bg-beige">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Научно-исследовательская работа</div>
+            <div class="mb-5 text-black fw-bold fs-2 lh-1">Руководство исследовательской группой</div>
+            <div class="mb-5 w-100 d-flex bg-dark-green rounded-4 overflow-hidden">
+                <div style="width: 10px;" class="bg-ylw"></div>
+                <div class="px-5 py-4 w-100">
+                    <div class="d-flex align-items-center justify-content-between gap-4 text-white">
+                        <div class="d-flex align-items-center gap-4">
+                            <img src="{% static 'bootstrap\img\gos_zadanija\shushara.png' %}"
+                                style="width: 130px; height: 130px;"
+                                class="border border-3 border-warning rounded-circle object-fit-cover" alt="...">
+                            <div>
+                                <div class="mb-2 text-uppercase text-ylw fw-bold">Руководитель темы</div>
+                                <div class="mb-2 fw-bold fs-4 lh-1">ШУШАРА Татьяна Викторовна</div>
+                                <div class="mb-1">Доктор педагогических наук, доцент</div>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-column gap-2">
+                            <div class="px-4 py-3 d-inline-flex gap-2 bg-ylw rounded-3">
+                                <img style="width: 18px;" src="{% static 'bootstrap/img/icons/envelope.svg' %}" alt="">
+                                <div class="fw-medium text-black lh-1">
+                                    shusharatv@hgpurf.ru
+                                </div>
+                            </div>
+                            <div class="px-4 py-3 d-inline-flex gap-2 bg-ylw rounded-3">
+                                <img style="width: 18px;" src="{% static 'bootstrap/img/icons/phone-call.svg' %}"
+                                    alt="">
+                                <div class="fw-medium text-black lh-1">
+                                    +7 (978) 887-69-45
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="py-5">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">РЕЗУЛЬТАТЫ</div>
+            <div class="mb-3 text-black fw-bold fs-2 lh-1">Практико-ориентированные результаты по теме НИР</div>
+            <div class="fs-5">Результаты будут опубликованы по итогам выполнения темы.</div>
+        </div>
+    </div>
+    <div class="py-5 bg-gray">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Госзадание 2026</div>
+            <div class="mb-4 text-black fw-bold fs-2 lh-1">Другие темы года</div>
+            <div class="mb-4 row row-cols-lg-3">
+                <div class="col">
+                    <a href="{% url 'gos_zadanija' 'gos_zadanie_1' %}"
+                        class="h-100 px-4 py-4 d-flex flex-column gap-2 bg-dark-green rounded-4 text-decoration-none">
+                        <div class="fw-bold text-ylw">2026 · 01</div>
+                        <div class="fw-medium text-white">Организационно-методическая подготовка студентов
+                            педагогических вузов к наставничеству и просветительской деятельности в контексте
+                            духовно-нравственного развития молодежи</div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="{% url 'gos_zadanija' 'gos_zadanie_2' %}"
+                        class="h-100 px-4 py-4 d-flex flex-column gap-2 bg-dark-green rounded-4 text-decoration-none">
+                        <div class="fw-bold text-ylw">2026 · 02</div>
+                        <div class="fw-medium text-white">Научно-методическое обеспечение педагогов естественно-научного
+                            цикла к профориентационной работе с учётом социально-экономических условий Херсонской
+                            области</div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="{% url 'gos_zadanija' 'gos_zadanie_3' %}"
+                        class="h-100 px-4 py-4 d-flex flex-column gap-2 bg-dark-green rounded-4 text-decoration-none">
+                        <div class="fw-bold text-ylw">2026 · 03</div>
+                        <div class="fw-medium text-white">Разработка модели построения жизненной перспективы студентами
+                            педагогических университетов воссоединенных регионов РФ</div>
+                    </a>
+                </div>
+            </div>
+            <a href="{% url 'gos_zadanija' %}"
+                class="px-4 py-3 d-inline-flex text-decoration-none text-dark-green fw-bold border border-2 border-dark-green rounded-4">
+                ← Все темы госзаданий
+            </a>
+        </div>
+    </div>
+</main>
+{% endblock %}

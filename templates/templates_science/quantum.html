@@ -1,0 +1,1352 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}СНО "КвантУм"{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="py-4">
+        <nav style="--bs-breadcrumb-divider: '>>';" aria-label="breadcrumb">
+            <ol class="breadcrumb fw-medium">
+                <li class="breadcrumb-item">
+                    <a href="{% url 'main' %}">Главная</a>
+                </li>
+                <li class="breadcrumb-item" aria-current="page">
+                    <a href="{% url 'main' %}">Наука</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="#">Студенческое научное общество "КвантУм"</a>
+                </li>
+            </ol>
+        </nav>
+    </div>
+    <div class="py-4">
+        <div class="mb-5 d-flex align-items-center gap-3">
+            <div class="w-50">
+                <div class="mb-2 text-uppercase text-dark-green fw-bold">Студенческая наука ХГПУ</div>
+                <div class="mb-3 fw-bold fs-1 lh-1">Студенческое научное общество "КвантУм"</div>
+                <div class="mb-3 fs-5">Место, где студенты превращают интерес к науке в собственные исследования,
+                    публикации
+                    и победы на конкурсах. СНО объединяет более 20 научных кружков при профильных кафедрах всех
+                    институтов
+                    университета.</div>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                    <a href=""
+                        class="px-4 py-2 d-inline-flex text-decoration-none text-dark-green fw-semibold border border-dark-green rounded-3 dark-green-link-hov">Выбрать
+                        кружок</a>
+                </div>
+            </div>
+            <div class="w-50">
+                <div class="text-center position-relative">
+                    <img style="max-height: 288px;"
+                        class="object-fit-cover rounded-circle border border-warning border-4"
+                        src="{% static 'bootstrap/img/quantum/quantum-logo.png' %}" alt="">
+                    <div class="quantum-orbit o1"></div>
+                    <div class="quantum-orbit o2"></div>
+                    <div class="quantum-dot qd-1"></div>
+                    <div class="quantum-dot qd-2"></div>
+                    <div class="quantum-dot qd-3"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-gray">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">О Сообществе</div>
+        <div class="mb-4 fw-bold fs-1 lh-1">Что такое СНО "КвантУм"</div>
+        <div class="mb-5 fs-5">
+            <p class="mb-0">Студенческое научное общество (СНО) "КвантУм" - коллегиальный представительный
+                координирующий
+                орган, объединяющий на добровольных началах обучающихся ФГБОУ ВО "ХГПУ", имеющих активную жизненную
+                позицию,
+                занимающихся научно-исследовательской, инновационной, научно-просветительской деятельностью.</p>
+            <p>СНО координирует работу студенческих научных кружков, помогает с публикациями, участием в конференциях и
+                представляет интересы студентов по вопросам науки перед руководством университета.</p>
+        </div>
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">Принципы работы</div>
+        <div class="row">
+            <div class="col">
+                <div class="h-100 px-4 py-3 bg-white rounded-4 position-relative">
+                    <div style="position: absolute; top: 0; right: 8%;" class="fw-bold fs-1 opacity-25">01</div>
+                    <div
+                        class="mb-3 px-3 py-3 d-inline-flex align-items-center justify-content-center bg-ylw rounded-4">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" width="25px">
+                            <path
+                                d="M5 2.5a1 1 0 0 1 1 1V4h11.2a.8.8 0 0 1 .65 1.27L15.6 8.5l2.25 3.23A.8.8 0 0 1 17.2 13H6v7.5a1 1 0 1 1-2 0v-17a1 1 0 0 1 1-1z"
+                                fill="#123f4c">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="fw-bold">Самоуправление</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="h-100 px-4 py-3 bg-white rounded-4 position-relative">
+                    <div style="position: absolute; top: 0; right: 8%;" class="fw-bold fs-1 opacity-25">02</div>
+                    <div
+                        class="mb-3 px-3 py-3 d-inline-flex align-items-center justify-content-center bg-ylw rounded-4">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" width="25px">
+                            <path fill-rule="evenodd"
+                                d="M12 5C6.5 5 2.7 9.6 1.6 11.4a1.1 1.1 0 0 0 0 1.2C2.7 14.4 6.5 19 12 19s9.3-4.6 10.4-6.4a1.1 1.1 0 0 0 0-1.2C21.3 9.6 17.5 5 12 5zm0 11.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm0-2.3a2.2 2.2 0 1 0 0-4.4 2.2 2.2 0 0 0 0 4.4z"
+                                fill="#123f4c">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="fw-bold">Открытость</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="h-100 px-4 py-3 bg-white rounded-4 position-relative">
+                    <div style="position: absolute; top: 0; right: 8%;" class="fw-bold fs-1 opacity-25">03</div>
+                    <div
+                        class="mb-3 px-3 py-3 d-inline-flex align-items-center justify-content-center bg-ylw rounded-4">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" width="25px">
+                            <path
+                                d="M12 21.2l-1.4-1.3C5.6 15.4 2.3 12.4 2.3 8.6A5.3 5.3 0 0 1 7.6 3.3c1.7 0 3.4.8 4.4 2.1a5.8 5.8 0 0 1 4.4-2.1 5.3 5.3 0 0 1 5.3 5.3c0 3.8-3.3 6.8-8.3 11.3z"
+                                fill="#123f4c">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="fw-bold">Взаимное уважение</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="h-100 px-4 py-3 bg-white rounded-4 position-relative">
+                    <div style="position: absolute; top: 0; right: 8%;" class="fw-bold fs-1 opacity-25">04</div>
+                    <div
+                        class="mb-3 px-3 py-3 d-inline-flex align-items-center justify-content-center bg-ylw rounded-4">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" width="25px">
+                            <path
+                                d="M3 4.5A2.5 2.5 0 0 1 5.5 2h9A2.5 2.5 0 0 1 17 4.5v6a2.5 2.5 0 0 1-2.5 2.5H8l-3.6 2.9A.9.9 0 0 1 3 15.2z"
+                                fill="#123f4c">
+                            </path>
+                            <path
+                                d="M19 7.5h.5A2.5 2.5 0 0 1 22 10v10.2a.9.9 0 0 1-1.4.7L17 18h-5.5A2.5 2.5 0 0 1 9 15.5V15h5.5a4.5 4.5 0 0 0 4.5-4.5z"
+                                fill="#123f4c">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="w-75 fw-bold">Культура научного общения</div>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="h-100 d-flex flex-column justify-content-between px-4 py-3 bg-dark-green rounded-4">
+                    <div class="d-flex gap-2">
+                        <div style="width: 22px; height: 22px;" class="bg-ylw rounded-2"></div>
+                        <div style="width: 22px; height: 22px;" class="bg-white opacity-25 rounded-2"></div>
+                        <div style="width: 22px; height: 22px;" class="bg-ylw rounded-2"></div>
+                        <div style="width: 22px; height: 22px;" class="bg-white opacity-25 rounded-2"></div>
+                    </div>
+                    <div class="fw-bold fs-2 text-ylw lh-1">
+                        1-2 раза<br>в месяц
+                    </div>
+                    <div class="text-white opacity-75">проходят заседания кружков</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">ЕДИНАЯ ИССЛЕДОВАТЕЛЬСКАЯ ВЕРТИКАЛЬ</div>
+        <div class="mb-4 fw-bold fs-1 lh-1">Как устроена научная работа студентов</div>
+        <div class="mb-5 fs-5">
+            Кружок – первая ступень многоуровневой системы научной социализации студентов. Отсюда начинается путь к
+            конференциям, публикациям, магистратуре и аспирантуре.
+        </div>
+        <div class="mb-5 row g-4">
+            <div class="col">
+                <div class="h-100 d-flex flex-column gap-3">
+                    <div class="px-4 py-3 d-flex align-items-center gap-3 bg-gray rounded-4">
+                        <div style="width: 60px; height: 60px;" class="num-circle bg-ylw fs-4 fw-bold">1</div>
+                        <div>
+                            <div class="fw-bold fs-5">Студенческий научный кружок</div>
+                            <div class="fs-5">При профильной кафедре: первые исследования, методы научного поиска,
+                                работа в команде.</div>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 d-flex align-items-center gap-3 bg-gray rounded-4">
+                        <div style="width: 60px; height: 60px;" class="num-circle bg-ylw fs-4 fw-bold">2</div>
+                        <div>
+                            <div class="fw-bold fs-5">Внутривузовские мероприятия</div>
+                            <div class="fs-5">Фестиваль науки ХГПУ и ежегодная научно-практическая конференция
+                                аспирантов и молодых учёных ХГПУ.</div>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 d-flex align-items-center gap-3 bg-gray rounded-4">
+                        <div style="width: 60px; height: 60px;" class="num-circle bg-ylw fs-4 fw-bold">3</div>
+                        <div>
+                            <div class="fw-bold fs-5">Всероссийские и международные конференции</div>
+                            <div class="fs-5">Доклады и публикации за пределами университета.</div>
+                        </div>
+                    </div>
+                    <div class="px-4 py-3 d-flex align-items-center gap-3 bg-dark-green rounded-4">
+                        <div style="width: 60px; height: 60px;" class="num-circle bg-ylw fs-4 fw-bold">4</div>
+                        <div>
+                            <div class="fw-bold fs-5 text-white">Магистратура и аспирантура</div>
+                            <div class="fs-5 text-white">Кружки формируют кадровый резерв для следующих уровней научной
+                                подготовки.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-5">
+                <div class="h-100 px-5 py-4 d-flex flex-column gap-3 bg-ylw rounded-4">
+                    <div style="font-weight: 900;" class="text-uppercase fs-5">Чем занимаются кружки</div>
+                    <div style="background-color: rgba(254, 249, 240, 0.75);"
+                        class="px-3 py-2 d-flex align-items-center gap-3 rounded-3">
+                        <img style="width: 40px; height: 40px;" src="{% static 'bootstrap/img/quantum/q-icon1.svg' %}"
+                            alt="">
+                        <div>Пробуждают научный интерес студентов</div>
+                    </div>
+                    <div style="background-color: rgba(254, 249, 240, 0.75);"
+                        class="px-3 py-2 d-flex align-items-center gap-3 rounded-3">
+                        <img style="width: 40px; height: 40px;" src="{% static 'bootstrap/img/quantum/q-icon2.svg' %}"
+                            alt="">
+                        <div>Учат методам самостоятельного исследования</div>
+                    </div>
+                    <div style="background-color: rgba(254, 249, 240, 0.75);"
+                        class="px-3 py-2 d-flex align-items-center gap-3 rounded-3">
+                        <img style="width: 40px; height: 40px;" src="{% static 'bootstrap/img/quantum/q-icon3.svg' %}"
+                            alt="">
+                        <div>Помогают с публикациями и участием в научных мероприятиях</div>
+                    </div>
+                    <div style="background-color: rgba(254, 249, 240, 0.75);"
+                        class="px-3 py-2 d-flex align-items-center gap-3 rounded-3">
+                        <img style="width: 40px; height: 40px;" src="{% static 'bootstrap/img/quantum/q-icon4.svg' %}"
+                            alt="">
+                        <div>Развивают навыки научного поиска и коллективной работы</div>
+                    </div>
+                    <div class="text-uppercase text-dark-green fw-bold">Координация</div>
+                    <div class="d-flex align-items-center gap-3 rounded-3">
+                        <img style="width: 50px; height: 50px;" src="{% static 'bootstrap/img/quantum/q-icon5.svg' %}"
+                            alt="">
+                        <ul class="mb-0 fw-bold">
+                            <li>СНО "КвантУм"</li>
+                            <li>Совет молодых учёных ХГПУ</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-dark-green">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-ylw fw-bold">Возможности</div>
+        <div class="mb-4 fw-bold fs-1 lh-1 text-white">Что ты получишь в СНО</div>
+        <div class="mb-5 fs-5 text-white">
+            Наука – это не только лаборатории. Это команда, выступления, публикации и новые знакомства.
+        </div>
+        <div class="row row-cols-3 g-3">
+            <div class="col">
+                <div class="h-100 px-4 py-4 d-flex flex-column align-items-start gap-2 bg-ylw rounded-4">
+                    <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-3">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                            <path fill-rule="evenodd" fill="#ffbf31"
+                                d="M10.5 2.5a8 8 0 0 1 6.32 12.9l4.39 4.4a1.1 1.1 0 0 1-1.56 1.55l-4.39-4.39A8 8 0 1 1 10.5 2.5zm0 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10z">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="fw-bold">Своё исследование</div>
+                    <div>Выбери тему и проведи исследование под руководством преподавателя – или присоединись к научной
+                        группе университета.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div style="background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14);"
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start gap-2 rounded-4 text-white">
+                    <div class="px-3 py-3 d-inline-flex bg-ylw rounded-3">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                            <path fill-rule="evenodd" fill="#123F4C"
+                                d="M6 2h7.6L20 8.4V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm7 1.8V8a1 1 0 0 0 1 1h4.2zM8 12.2v1.7h8v-1.7zm0 3.8v1.7h5V16z">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="fw-bold">Первые публикации</div>
+                    <div class="opacity-75">Помощь в подготовке статей и тезисов – от РИНЦ до ВАК.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div style="background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14);"
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start gap-2 rounded-4 text-white">
+                    <div class="px-3 py-3 d-inline-flex bg-ylw rounded-3">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                            <path fill="#123F4C"
+                                d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-7v2h3a1 1 0 0 1 0 2H8a1 1 0 0 1 0-2h3v-2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="fw-bold">Сцена для доклада</div>
+                    <div class="opacity-75">Конференции от университетских до международных – вплоть до "Ломоносова" в
+                        МГУ.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div style="background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14);"
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start gap-2 rounded-4 text-white">
+                    <div class="px-3 py-3 d-inline-flex bg-ylw rounded-3">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                            <path fill="#123F4C"
+                                d="M12 2.5l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.35 6.2 20.4l1.1-6.45-4.7-4.6 6.5-.95z">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="fw-bold">Стипендии и награды</div>
+                    <div class="opacity-75">СНО рекомендует активных участников на стипендии и меры поддержки.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div style="background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14);"
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start gap-2 rounded-4 text-white">
+                    <div class="px-3 py-3 d-inline-flex bg-ylw rounded-3">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                            <path fill="#123F4C"
+                                d="M8 5.5a3.3 3.3 0 1 1 0 6.6 3.3 3.3 0 0 1 0-6.6zm8 0a3.3 3.3 0 1 1 0 6.6 3.3 3.3 0 0 1 0-6.6zM2.5 19.6C3 16.2 5.2 14 8 14s5 2.2 5.5 5.6a.8.8 0 0 1-.8.9H3.3a.8.8 0 0 1-.8-.9zm12.1.9c.15-.35.2-.75.15-1.1-.3-2-1-3.6-2.15-4.7A5 5 0 0 1 16 14c2.8 0 5 2.2 5.5 5.6a.8.8 0 0 1-.8.9z">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="fw-bold">Команда единомышленников</div>
+                    <div class="opacity-75">20+ кружков, общие проекты с другими вузами.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div style="background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14);"
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start gap-2 rounded-4 text-white">
+                    <div class="px-3 py-3 d-inline-flex bg-ylw rounded-3">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                            <path fill-rule="evenodd" fill="#123F4C"
+                                d="M5 3.5h14a2 2 0 0 1 2 2V15a2 2 0 0 1-2 2H9.2l-4.6 3.6A1 1 0 0 1 3 19.8V5.5a2 2 0 0 1 2-2zM7 8v1.7h10V8zm0 3.6v1.7h6v-1.7z">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="fw-bold">Голос в университете</div>
+                    <div class="opacity-75">Председатель СНО представляет студентов в Учёном совете.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-ylw fw-bold">Пространство студенческих исследований</div>
+        <div class="mb-4 fw-bold fs-1 lh-1">Студенческие научные кружки</div>
+        <div class="mb-5 fs-5">
+            СНО "КвантУм" выступает зонтичной организацией, в рамках которой в 2026–2027 учебном году осуществляют свою
+            деятельность 25 кружков.
+        </div>
+        <div class="row row-cols-3 g-4">
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт естествознания, физической
+                                культуры и спорта</div>
+                            <div>Кафедра теоретических основ физической культуры</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Образовательный процесс в сфере физической культуры и спорта: особенности практической
+                        реализации в мировой и отечественной образовательной среде
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>Каждую последнюю пятницу
+                            месяца</span>
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i><span>ГУНЧЕНКО Валерий
+                            Витальевич</span>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт информационных технологий</div>
+                            <div>Кафедра программной инженерии и информационных технологий, кафедра цифрового
+                                образования, математики и физики</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Формирование цифровых компетенций и подготовка к ИТ-олимпиадам
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>Четвёртая пятница
+                            месяца</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ГУНЧЕНКО Валерий Витальевич</span>, <span>КАЗАНЦЕВ Юрий Алексеевич</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт культуры и искусств</div>
+                            <div>Кафедра изобразительного искусства и дизайна</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Студенческий центр культурологических исследований
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ЗОЛОТУХИН Юрий Витальевич,</span>, <span>АВИЛОВ Владимир Николаевич,</span>
+                            <span>КУРОВСКАЯ Ирина Ростиславовна</span>
+                        </div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт психологии</div>
+                            <div>Кафедра прикладной психологии и развития личности</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        <span class="text-ylw">Школа молодого учёного-психолога</span> ПсихоЛаб
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>БЛИНОВА Елена Евгеньевна,</span>, <span>ЗАДОРОЖНЮК Надежда Владимировна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт естествознания, физической
+                                культуры и спорта</div>
+                            <div>Кафедра спорта и оздоровительных технологий</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Спорт, здоровье, инклюзия: студенческий научный поиск
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>Каждый последний четверг
+                            месяца</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ЕРИНА Инобат Аъзамкуловна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт педагогического и специального
+                                образования</div>
+                            <div>Кафедра педагогики и образовательных технологий</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Информационная безопасность в сфере образования
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ГОНЧАРОВА Оксана Николаевна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт педагогического и специального
+                                образования</div>
+                            <div>Кафедра педагогики и образовательных технологий</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Мастерская педагогического исследования
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>БЕЛЕНЦОВ Сергей Иванович</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт педагогического и специального
+                                образования</div>
+                            <div>Кафедра педагогики и образовательных технологий</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        <span class="text-ylw">Логопедический кружок<br></span> Перо Жар-птицы
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ОБРАЗЦОВА Елена Николаевна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт филологии и социальных
+                                коммуникаций</div>
+                            <div>Кафедра русского языка и литературы</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Современный русский язык и его история
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>2 раза в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ЛОБАЧЕВА Наталья Александровна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт управления и права</div>
+                            <div>Кафедра публичного управления и делового администрирования</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        GR-менеджер
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>МОРОЗОВА Ольга Григорьевна,</span> <span>ПИСКУН Елена Николаевна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт естествознания, физической
+                                культуры и спорта</div>
+                            <div>Кафедра естественных наук</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Химия жизни
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>Каждую третью среду
+                            месяца</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ЩЕРБИНА Елена Викторовна,</span> <span>ПАПАКИНА Наталья Сергеевна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт культуры и искусств</div>
+                            <div>Кафедра изобразительного искусства и дизайна</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        КИИД
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ГОРБУНОВА Галина Александровна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт культуры и искусств</div>
+                            <div>Кафедра изобразительного искусства и дизайна</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Золотая пропорция
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ШАЧКОВА Эльвира Вадимовна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт психологии</div>
+                            <div>Кафедра общей и социальной психологии</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Психологическая мастерская
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ЛЕВЧЕНКО Татьяна Васильевна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт естествознания, физической
+                                культуры и спорта</div>
+                            <div>Кафедра естественных наук</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Начни исследовать
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>Каждый последний четверг
+                            месяца</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>БОЙЧУК Инна Владимировна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт естествознания, физической
+                                культуры и спорта</div>
+                            <div>Кафедра естественных наук</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Экология – Жизнь
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>Каждую последнюю пятницу
+                            месяца</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>БЕРДНИКОВА Елена Геннадиевна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт культуры и искусств</div>
+                            <div>Кафедра изящных искусств</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Гаудеамус
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ЛАБА Анна Альбертовна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт культуры и искусств</div>
+                            <div>Кафедра изящных искусств</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Оберег
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ХАФИЗОВА Динара Мунировна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт культуры и искусств</div>
+                            <div>Кафедра хореографии</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Танцкласс
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в неделю</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ОЛЬХОВСКАЯ Елена Сергеевна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт филологии и социальных
+                                коммуникаций</div>
+                            <div>Кафедра иностранной филологии</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Вектор – Академический старт
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ЕРМОЛЕНКО Инесса Игоревна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт филологии и социальных
+                                коммуникаций</div>
+                            <div>Кафедра иностранной филологии</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Клуб народной дипломатии
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ФОМИНА Наталья Михайловна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт филологии и социальных
+                                коммуникаций</div>
+                            <div>Кафедра иностранной филологии</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        English Time
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ФОМИНА Наталья Михайловна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт филологии и социальных
+                                коммуникаций</div>
+                            <div>Кафедра русского языка и литературы</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Зеркало
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>МАТВИЕНКО Анна Игоревна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт филологии и социальных
+                                коммуникаций</div>
+                            <div>Кафедра русского языка и литературы</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Лингвопростор
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>БАНДУРКО Зинаида Валерьевна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 px-4 py-4 d-flex flex-column align-items-start justify-content-between gap-2 bg-gray rounded-4 border-left-green">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="px-3 py-3 d-inline-flex bg-dark-green rounded-circle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" width="24">
+                                <path d="M10 1h4v2.6h-4z" fill="#ffbf31"></path>
+                                <path d="M12 4a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM18.6 4.3l1.4-1.4 1.6 1.6-1.4 1.4z"
+                                    fill="#ffbf31"></path>
+                                <path class="c" d="M11 8h2v5.4l3.2 2-1 1.6L11 14.4z" fill="#123f4c"></path>
+                            </svg>
+                        </div>
+                        <div style="font-size: 13px;">
+                            <div class="text-uppercase text-dark-green fw-bold">Институт филологии и социальных
+                                коммуникаций</div>
+                            <div>Кафедра русского языка и литературы</div>
+                        </div>
+                    </div>
+                    <div class="fw-bold border-bottom pb-3">
+                        Клуб китайского языка
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-calendar" style="color: #e9a80f;"></i><span>1 раз в месяц</span>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-user" style="color: #e9a80f;"></i>
+                        <div><span>ШУРУПОВА Екатерина Сергеевна</span></div>
+                    </div>
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex align-items-center gap-3 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Присоединиться</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-gray">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">2026–2027 учебный год</div>
+        <div class="mb-4 fw-bold fs-1 lh-1">План научных мероприятий СНО "КвантУм"</div>
+        <div class="mb-5 fs-5">
+            Мероприятия СНО "КвантУм" реализуются в рамках научного наставничества и проводятся в онлайн-формате.
+            Ответственный: председатель СНО Щукина А.И.
+        </div>
+        <table style="width: 100%; margin-bottom: 40px;" class="rounded-top-4 overflow-hidden">
+            <thead>
+                <td class="p-3 bg-gray bg-dark-green text-white">№</td>
+                <td class="p-3 bg-gray bg-dark-green text-white">Название мероприятия</td>
+                <td class="p-3 bg-gray bg-dark-green text-white" colspan="4">Краткая информация о мероприятии</td>
+                <td class="p-3 bg-gray bg-dark-green text-white text-nowrap" colspan="2">Дата проведения</td>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="px-3 bg-white">1.</td>
+                    <td class="px-3 bg-white">Вебинар "Как написать статью"</td>
+                    <td class="px-3 bg-white" colspan="4">Студенты получат обзор написания научной работы, краткий
+                        анализ всех структур</td>
+                    <td class="px-3 bg-white">Сентябрь 2026</td>
+                </tr>
+                <tr>
+                    <td class="px-3">2.</td>
+                    <td class="px-3">Вебинар "Выбор темы статьи"</td>
+                    <td class="px-3" colspan="4">Студенты узнают о структуре написания введения. По результату
+                        мероприятия определятся с темой исследования.</td>
+                    <td class="px-3">Октябрь 2026</td>
+                </tr>
+                <tr>
+                    <td class="px-3 bg-white">3.</td>
+                    <td class="px-3 bg-white">Вебинар "Теоретическая и эмпирическая: свои сложности и плюсы"</td>
+                    <td class="px-3 bg-white" colspan="4">Студенты познакомятся с теоретическими и эмпирическими
+                        статьями, узнают различия и особенности. По результату студенты определятся с темой и способом
+                        подачи статьи, подберут перечень научной литературы для статьи.</td>
+                    <td class="px-3 bg-white">Ноябрь 2026</td>
+                </tr>
+                <tr>
+                    <td class="px-3">4.</td>
+                    <td class="px-3">Вебинар "Введение. Как экономить время подбирая статьи"</td>
+                    <td class="px-3" colspan="4">Студенты познакомятся детально со структурой введения. По результату
+                        мероприятия у студентов будет черновик написания введения.</td>
+                    <td class="px-3">Декабрь 2026</td>
+                </tr>
+                <tr>
+                    <td class="px-3 bg-white">5.</td>
+                    <td class="px-3 bg-white">Вебинар "Методы научного исследования". Мастер-класс "Создаем Яндекс
+                        форму"</td>
+                    <td class="px-3 bg-white" colspan="4">Студенты узнают методологию написания научной статьи. По
+                        результату мероприятия разработают структуру эмпирической части, подготовят надёжные и валидные
+                        методики. Разместят их в Яндекс-форме.</td>
+                    <td class="px-3 bg-white">Январь 2026</td>
+                </tr>
+                <tr>
+                    <td class="px-3">6.</td>
+                    <td class="px-3">Мастер-класс "Качественный и количественный анализ"</td>
+                    <td class="px-3" colspan="4">Студенты узнают о разновидностях обработки данных. По результату
+                        мероприятия студенты обработают полученные данные с Яндекс-форм.</td>
+                    <td class="px-3">Февраль 2026</td>
+                </tr>
+                <tr>
+                    <td class="px-3 bg-white">7.</td>
+                    <td class="px-3 bg-white">Мастер-класс "Сравнительный анализ"</td>
+                    <td class="px-3 bg-white" colspan="4">Студенты узнают, как проводить сравнительный анализ. По
+                        результату у них будет сформирован навык расчётов критерия Манна-Уитни.</td>
+                    <td class="px-3 bg-white">Март 2026</td>
+                </tr>
+                <tr>
+                    <td class="px-3">8.</td>
+                    <td class="px-3">Вебинар "Вывод, перспективы, сложности, дальнейшее применение"</td>
+                    <td class="px-3" colspan="4">Студенты узнают тонкости написания заключения. По результату
+                        мероприятия напишут заключительную часть, вычитают статью, исправят недочеты.</td>
+                    <td class="px-3">Апрель 2026</td>
+                </tr>
+                <tr>
+                    <td class="px-3 bg-white">9.</td>
+                    <td class="px-3 bg-white">Вебинар "Тезисы, доклад, презентация"</td>
+                    <td class="px-3 bg-white" colspan="4">Студенты узнают различия в статье, тезисах, докладе и
+                        познакомятся с особенностями построения презентации. По завершении мероприятия подготовят доклад
+                        и презентацию.</td>
+                    <td class="px-3 bg-white" colspan="2">Май 2026</td>
+                </tr>
+                <tr>
+                    <td class="px-3">10.</td>
+                    <td class="px-3">Круглый стол "Научное наставничество, выступление с докладом"</td>
+                    <td class="px-3" colspan="4">Студенты освоят навык защиты научных работ</td>
+                    <td class="px-3">Июнь 2026</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container" id="quantum-contacts">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">РУКОВОДСТВО</div>
+        <div class="mb-4 fw-bold fs-1 lh-1">Кто руководит СНО "КвантУм"</div>
+        <div class="mb-5 fs-5">Координаторы и ответственные за организацию научной работы студентов в рамках
+            студенческого научного общества.</div>
+        <div class="d-flex gap-5">
+            <div class="w-100 d-flex bg-dark-green rounded-4 overflow-hidden">
+                <div style="height: 100%; width: 10px;" class="bg-ylw"></div>
+                <div class="px-4 py-4">
+                    <div class="mb-1 d-flex gap-4 text-white">
+                        <img src="{% static 'bootstrap\img\quantum\shukina.png' %}" style="width: 130px; height: 130px;"
+                            class="mb-2 border border-3 border-warning rounded-circle object-fit-cover" alt="...">
+                        <div>
+                            <div class="mb-1 text-ylw text-uppercase fw-bold">Председатель</div>
+                            <div class="mb-1 fw-bold fs-4 lh-1">ЩУКИНА<br>Алена Ивановна</div>
+                            <div class="mb-1 w-75">Председатель Студенческого научного общества "КвунтУм"</div>
+                            <div class="mb-1 opacity-75">Студентка 4 курса бакалавриата</div>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-3 text-white">
+                        <div class="d-flex align-items-center gap-2">
+                            <img style="width: 25px;" src="{% static 'bootstrap/img/icons/envelope-w.svg' %}" alt="">
+                            <span>9266502699@mai.ru</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                            <img style="width: 25px;" src="{% static 'bootstrap/img/icons/phone-call-white.svg' %}"
+                                alt="">
+                            <span>+7(926)650-26-99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="w-100 d-flex bg-ylw rounded-4 overflow-hidden">
+                <div style="height: 100%; width: 10px;" class="bg-dark-green"></div>
+                <div class="px-4 py-4">
+                    <div class="mb-1 d-flex gap-4 text-black">
+                        <img src="{% static 'bootstrap\img\quantum\anisimova.png' %}"
+                            style="width: 130px; height: 130px;"
+                            class="mb-2 border border-3 border-white rounded-circle object-fit-cover" alt="...">
+                        <div>
+                            <div class="mb-1 text-uppercase fw-bold text-dark-green">Куратор</div>
+                            <div class="mb-1 fw-bold fs-4 lh-1">АНИСИМОВА<br>Людмила Васильевна</div>
+                            <div class="mb-1 w-75">Помощник проректора по научной и инновационной деятельности</div>
+                            <div class="mb-1 text-dark-green opacity-75">Кандидат педагогических наук, доцент</div>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-3 text-black">
+                        <div class="d-flex align-items-center gap-2">
+                            <img style="width: 25px;" src="{% static 'bootstrap/img/icons/envelope.svg' %}" alt="">
+                            <span>anisimovals@hgpurf.ru</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                            <img style="width: 25px;" src="{% static 'bootstrap/img/icons/phone-call.svg' %}" alt="">
+                            <span>+7 (978) 507-59-25</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-beige">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">ЧЛЕНСТВО</div>
+        <div class="mb-4 text-black fw-bold fs-2">Как вступить в СНО</div>
+        <div class="mb-4 fs-5">Членство добровольное. Вступить может любой обучающийся ХГПУ.</div>
+        <div class="mb-4 row row-sm-cols-1 g-4">
+            <div class="col">
+                <div class="d-flex flex-column gap-3 h-100">
+                    <div class="num-circle bg-dark-green fs-5 fw-bold text-white">1</div>
+                    <div class="fw-bold fs-5">Заполните анкету</div>
+                    <div>Сфера интересов, навыки и мотивация к научной работе.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="d-flex flex-column gap-3 h-100">
+                    <div class="num-circle bg-dark-green fs-5 fw-bold text-white">2</div>
+                    <div class="fw-bold fs-5">Пройдите собеседование</div>
+                    <div>С председателем и членами СНО.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="d-flex flex-column gap-3 h-100">
+                    <div class="num-circle bg-dark-green fs-5 fw-bold text-white">3</div>
+                    <div class="fw-bold fs-5">Решение собрания</div>
+                    <div>Кандидата принимают открытым голосованием членов СНО.</div>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+            <a href="https://upgrade2025.tilda.ws/nauka/sno-kvantum#contaky-sno"
+                class="px-5 py-3 d-inline-flex align-items-center gap-2 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">
+                <img style="width: 21px;" src="{% static 'bootstrap/img/icons/download-icon.svg' %}" alt=""><span>Анкета
+                    для вступления</span></a>
+            <a href="#quantum-contacts"
+                class="px-5 py-3 d-inline-flex text-decoration-none text-dark-green fw-semibold border border-dark-green rounded-3 dark-green-link-hov">Связаться
+                с председателем</a>
+        </div>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container">
+        <div class="py-5">
+            <div class="container">
+                <div class="mb-4 text-uppercase text-dark-green fw-bold fs-4">ДОКУМЕНТЫ</div>
+                <ul>
+                    <li><a href="https://hgpurf.ru/wp-content/uploads/2026/02/6_Положение_о_студенческом_научном_обществе.pdf"
+                            target="_blank" class="text-black text-decoration-none fs-5 text-ylw-hov">Положение о студенческом
+                            научном обществе "КвантУм" ФГБОУ ВО ХГПУ (приказ ректора ФГБОУ ВО "Херсонский
+                            государственный педагогический университет" №149/3-Э от 28.08.2023)</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

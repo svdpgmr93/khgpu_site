@@ -102,6 +102,9 @@ def antiterror(requests):
 def psycho_support(requests):
     return render(requests, 'templates_studlife/psycho_support.html')
 
+def teatr_grani(requests):
+    return render(requests, 'templates_studlife/teatr-grani.html')
+
 def rector_page(requests):
     return render(requests, 'rector-page.html')
 
@@ -111,8 +114,48 @@ def center_life(requests):
 def grants(requests):
     return render(requests, 'templates_science/grants.html')
 
+def centr_rao(requests):
+    return render(requests, 'templates_science/centr_rao.html')
+
+def sci_tech_consil(requests):
+    return render(requests, 'templates_science/sci_tech_consil.html')
+
+def dis_consil(requests, dis_consil_child_page=None):
+    if dis_consil_child_page:
+        return render(requests, f'templates_science/{dis_consil_child_page}.html')
+    return render(requests, 'templates_science/dis_consil.html')
+
+def sovet_molodyh_uchenyh(requests):
+    return render(requests, 'templates_science/sovet_molodyh_uchenyh.html')
+
+def stud_lab(requests):
+    return render(requests, 'templates_science/stud_lab.html')
+
+def quantum(requests):
+    return render(requests, 'templates_science/quantum.html')
+
+def man(requests):
+    return render(requests, 'templates_science/man.html')
+
+def sci_schools(requests):
+    return render(requests, 'templates_science/sci_schools.html')
+
+def uchsovet(requests):
+    return render(requests, 'templates_science/uchsovet.html')
+
+def ebs_library(requests):
+    return render(requests, 'templates_science/ebs_library.html')
+
+def vestnik(requests):
+    return render(requests, 'templates_science/vestnik.html')
+
 def contacts(requests):
     return render(requests, 'contacts.html')
+
+def gos_zadanija(requests, gos_zadanija_child_page=None):
+    if gos_zadanija_child_page:
+        return render(requests, f'templates_science/{gos_zadanija_child_page}.html')
+    return render(requests, 'templates_science/gos_zadanija.html')
 
 def practice(requests):
     return render(requests, 'templates_education/practice.html')

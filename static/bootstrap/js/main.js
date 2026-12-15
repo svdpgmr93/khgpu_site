@@ -210,82 +210,48 @@ $(document).ready(function(){
 })
 });
 
-// аудио-дорожка
-// const player = document.getElementById('player');
-//       const audio = document.getElementById('track');
-//       const timeDisplay = document.getElementById('time');
-//       const barsContainer = document.getElementById('bars');
-//       const progressOverlay = document.getElementById('progressOverlay');
+$(document).ready(function(){
+  $('#teatr_grani_carousel').owlCarousel({
+    items: 4,
+    loop:false,
+    margin:40,
+    nav:true,
+    dots: false,
+    autoplay:false,
+    navText: [
+      '<svg width="24" height="24"><path d="M15 3l-9 9 9 9" fill="none" stroke="#ffffff" stroke-width="2"/></svg>',
+      '<svg width="24" height="24"><path d="M9 3l9 9-9 9" fill="none" stroke="#ffffff" stroke-width="2"/></svg>'
+    ],
+})
+});
 
-//       // Создаем 64 колонки
-//       const barCount = 64;
-//       for (let i = 0; i < barCount; i++) {
-//         const bar = document.createElement('div');
-//         bar.className = 'bar';
-//         barsContainer.appendChild(bar);
-//       }
-//       const bars = barsContainer.querySelectorAll('.bar');
+$(document).ready(function(){
+  $('#man_carousel').owlCarousel({
+    items: 4,
+    loop:false,
+    margin:40,
+    nav:true,
+    dots: false,
+    autoplay:false,
+    navText: [
+      '<svg width="24" height="24"><path d="M15 3l-9 9 9 9" fill="none" stroke="#ffffff" stroke-width="2"/></svg>',
+      '<svg width="24" height="24"><path d="M9 3l9 9-9 9" fill="none" stroke="#ffffff" stroke-width="2"/></svg>'
+    ],
+})
+});
 
-//       let audioCtx = null;
-//       let analyser = null;
-//       let source = null;
-//       let dataArray = null;
+$(document).ready(function(){
+  $('#man_news_carousel').owlCarousel({
+    items: 4,
+    loop:false,
+    margin:40,
+    nav:true,
+    dots: false,
+    autoplay:false,
+    navText: [
+      '<svg width="24" height="24"><path d="M15 3l-9 9 9 9" fill="none" stroke="#ffffff" stroke-width="2"/></svg>',
+      '<svg width="24" height="24"><path d="M9 3l9 9-9 9" fill="none" stroke="#ffffff" stroke-width="2"/></svg>'
+    ],
+})
+});
 
-//       function initAudioAPI() {
-//         if (!audioCtx) {
-//           audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-//           analyser = audioCtx.createAnalyser();
-//           analyser.fftSize = 128;
-//           const bufferLength = analyser.frequencyBinCount;
-//           dataArray = new Uint8Array(bufferLength);
-//         }
-//       }
-
-//       function togglePlay() {
-//         if (audio.paused || audio.ended) {
-//           audio.play();
-//           player.classList.add('active');
-//           initAudioAPI();
-//           if (source) source.disconnect();
-//           source = audioCtx.createMediaElementSource(audio);
-//           source.connect(analyser);
-//           source.connect(audioCtx.destination);
-//           animateVisualizer();
-//         } else {
-//           audio.pause();
-//           player.classList.remove('active');
-//         }
-//       }
-
-//       function animateVisualizer() {
-//         if (!player.classList.contains('active')) return;
-
-//         analyser.getByteFrequencyData(dataArray);
-
-//         bars.forEach((bar, i) => {
-//           const height = (dataArray[i] / 255) * 100;
-//           bar.style.height = `${height}%`;
-//         });
-
-//         requestAnimationFrame(animateVisualizer);
-//       }
-
-//       audio.addEventListener('timeupdate', () => {
-//         const current = audio.currentTime;
-//         const duration = audio.duration;
-//         const percent = duration ? (current / duration) * 100 : 0;
-//         progressOverlay.style.width = `${percent}%`;
-
-//         const formatTime = (seconds) => {
-//           const mins = Math.floor(seconds / 60);
-//           const secs = Math.floor(seconds % 60);
-//           return `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
-//         };
-//         timeDisplay.textContent = formatTime(current);
-//       });
-
-//       audio.addEventListener('ended', () => {
-//         player.classList.remove('active');
-//         timeDisplay.textContent = '00:00';
-//         progressOverlay.style.width = '0%';
-//       });

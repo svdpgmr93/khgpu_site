@@ -1,0 +1,248 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Херсонский научный центр РАО{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="py-4">
+        <nav style="--bs-breadcrumb-divider: '>>';" aria-label="breadcrumb">
+            <ol class="breadcrumb fw-medium">
+                <li class="breadcrumb-item">
+                    <a href="{% url 'main' %}">Главная</a>
+                </li>
+                <li class="breadcrumb-item" aria-current="page">
+                    <a href="{% url 'main' %}">Наука</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="{% url 'partners' %}">Херсонский научный центр РАО</a>
+                </li>
+            </ol>
+        </nav>
+        <h1 class="mb-5 fw-bold text-black">Херсонский научный центр РАО</h1>
+        <div class="mb-5 d-flex align-items-center justify-content-between">
+            <div class="fs-5">13 марта 2025 года на базе ФГБОУ ВО «Херсонского государственного педагогического
+                университета» открыт Херсонский Научный центр Российской академии образования.</div>
+            <a href="https://rusacademedu.ru/herson-nc-rao/"
+                class="px-5 py-3 bg-ylw rounded-3 d-inline-block text-nowrap text-decoration-none text-black fw-semibold fs-5 position-relative glare dark-green-link-hov">ХГПУ
+                на сайте РАО</a>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-gray">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">о центре</div>
+        <div class="mb-3 text-black fw-bold fs-2">Миссия научного центра</div>
+        <div class="d-flex justify-content-between gap-3 align-items-stretch">
+            <div class="w-50">
+                <div class="fs-5 border-start border-5 border-warning px-3">
+                    <span class="fw-bold">Миссия НЦ РАО в Херсонской области</span> – интеграция
+                    научного потенциала Российской академии
+                    образования и НЦ РАО в Херсонской области в реализации совместных фундаментальных и поисковых
+                    научных исследований в сфере педагогики, психологии и других наук об образовании.
+                </div>
+            </div>
+            <div class="w-50">
+                <div class="bg-white rounded-4 border border-warning h-100 d-flex">
+                    <img class="w-100 h-100 object-fit-cover"
+                        src="{% static 'bootstrap/img/centr-rao/science-academy.png' %}" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">Руководитель центра</div>
+        <div class="mb-3 text-black fw-bold fs-2">Шушара Татьяна Викторовна</div>
+        <div class="fs-5 opacity-75">Доктор педагогических наук, доцент​</div>
+        <div class="mb-5 fs-5 opacity-75">Проректор по научной и инновационной деятельности ХГПУ</div>
+        <div class="mb-4 border-top"></div>
+        <div class="py-4 px-4 d-flex align-items-start gap-3">
+
+            <p class="mb-0 fs-5">
+                Научный центр РАО призван стать ключевой площадкой для консолидации учёных и практиков
+                региона, развития исследований и внедрения современных образовательных решений.
+            </p>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-gray">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">Направления работы</div>
+        <div class="mb-4 text-black fw-bold fs-2">Основные задачи центра</div>
+        <div class="row row-sm-cols-1 g-4">
+            <div class="col">
+                <div class="py-5 px-5 d-flex flex-column gap-3 bg-white rounded-4 h-100">
+                    <div>
+                        <img style="width: 65px;" src="{% static 'bootstrap/img/centr-rao/task-rao-icon1.svg' %}"
+                            alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Научные исследования</div>
+                    <div>Фундаментальные и прикладные исследования в в области педагогики и психологии.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="py-5 px-5 d-flex flex-column gap-3 bg-white rounded-4 h-100">
+                    <div>
+                        <img style="width: 65px;" src="{% static 'bootstrap/img/centr-rao/task-rao-icon2.svg' %}"
+                            alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Научное сотрудничество</div>
+                    <div>Конференции, семинары, мастер-классы, обмен опытом с организациями России.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="py-5 px-5 d-flex flex-column gap-3 bg-white rounded-4 h-100">
+                    <div>
+                        <img style="width: 65px;" src="{% static 'bootstrap/img/centr-rao/task-rao-icon3.svg' %}"
+                            alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Методическая поддержка</div>
+                    <div>Подготовка рекомендаций для педагогов и психологов региона.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">ПЛАН</div>
+        <div class="mb-3 text-black fw-bold fs-2">План работы Херсонского научного центра РАО на 2026 год</div>
+        <div class="mb-5 fs-5 opacity-75">Научные мероприятия, проводимые по инициативе и при участии Научного центра​
+        </div>
+        <table id="table-rao" class="my-5">
+            <thead>
+                <tr class="bg-ylw">
+                    <td class="p-3 fw-semibold border-end border-white">№</td>
+                    <td class="p-3 fw-semibold border-end border-white">Научное мероприятие</td>
+                    <td class="p-3 fw-semibold border-end border-white">Даты проведения</td>
+                    <td class="p-3 fw-semibold border-white">Формат</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="p-3 border-end border-white">1</td>
+                    <td class="p-3 border-end border-white">Всероссийская научно-практическая конференция "Современное
+                        педагогическое мастерство: опыт и перспективы"</td>
+                    <td class="p-3 border-end border-white">31.03.2026</td>
+                    <td class="p-3 border-white">Гибридный формат</td>
+                </tr>
+                <tr class="tr-dark">
+                    <td class="p-3 border-end border-white">2</td>
+                    <td class="p-3 border-end border-white">Панельная дискуссия "Трансформация дошкольного образования в
+                        новых регионах России" в рамках Всероссийской научно-практической конференции "Современное
+                        педагогическое мастерство: опыт и перспективы"</td>
+                    <td class="p-3 border-end border-white">31.03.2026</td>
+                    <td class="p-3 border-white">Гибридный формат</td>
+                </tr>
+                <tr>
+                    <td class="p-3 border-end border-white">3
+                    </td>
+                    <td class="p-3 border-end border-white"> V Международная Ассамблея Круглый стол "Лаборатория
+                        поколений "Подготовка педагогов-наставников: системные решения и перспективы"</td>
+                    <td class="p-3 border-end border-white">24.04.2026</td>
+                    <td class="p-3 border-white">Гибридный формат</td>
+                </tr>
+                <tr class="tr-dark">
+                    <td class="p-3 border-end border-white">4
+                    </td>
+                    <td class="p-3 border-end border-white">Всероссийская научно-практическая конференция "Физическая
+                        культура и спорт как основа формирования государственных ценностей"</td>
+                    <td class="p-3 border-end border-white">+7 (990) 001-45-31</td>
+                    <td class="p-3 border-white">Гибридный формат</td>
+                </tr>
+                <tr>
+                    <td class="p-3 border-end border-white">5
+                    </td>
+                    <td class="p-3 border-end border-white">II Ученический форум "Молодая наука Херсонщины"</td>
+                    <td class="p-3 border-end border-white">5 – 16.05.2026</td>
+                    <td class="p-3 border-white">Гибридный формат</td>
+                </tr>
+                <tr class="tr-dark">
+                    <td class="p-3 border-end border-white">6
+                    </td>
+                    <td class="p-3 border-end border-white">Образовательный интенсив "Территория диалога: гражданская
+                        идентичность, устойчивость и развитие молодежи"</td>
+                    <td class="p-3 border-end border-white">10.09 – 20.10.2026</td>
+                    <td class="p-3 border-white">Гибридный формат</td>
+                </tr>
+                <tr>
+                    <td class="p-3 border-end border-white">7
+                    </td>
+                    <td class="p-3 border-end border-white">Цикл научно-методических семинаров для учителей физики,
+                        химии, биологии и географии Херсонской области по профориентации "Формула профессии:
+                        естественно-научный вектор"</td>
+                    <td class="p-3 border-end border-white">01 – 30.10.2026</td>
+                    <td class="p-3 border-white">Гибридный формат</td>
+                </tr>
+                <tr class="tr-dark">
+                    <td class="p-3 border-end border-white">8
+                    </td>
+                    <td class="p-3 border-end border-white">Региональный научно-методический круглый стол "Миссия
+                        просветителя: парадигма наставничества в контексте духовно-нравственного развития молодёжи"</td>
+                    <td class="p-3 border-end border-white">02.10.2026</td>
+                    <td class="p-3 border-white">Дистанционный формат</td>
+                </tr>
+                <tr>
+                    <td class="p-3 border-end border-white">9
+                    </td>
+                    <td class="p-3 border-end border-white">Региональный научно-методический круглый стол "Педагогика
+                        диалога: стратегии речевого поведения в мировоззренческом поиске молодёжи"</td>
+                    <td class="p-3 border-end border-white">17.10.2026</td>
+                    <td class="p-3 border-white">Дистанционный формат</td>
+                </tr>
+                <tr class="tr-dark">
+                    <td class="p-3 border-end border-white">10
+                    </td>
+                    <td class="p-3 border-end border-white">Региональный научно-методический круглый стол
+                        "Кинопедагогика в действии: воспитательный потенциал студенческого кино"</td>
+                    <td class="p-3 border-end border-white">24.10.2026</td>
+                    <td class="p-3 border-white">Дистанционный формат</td>
+                </tr>
+                <tr>
+                    <td class="p-3 border-end border-white" itemprop="post">11
+                    </td>
+                    <td class="p-3 border-end border-white">Региональная научно-практическая конференция педагогов
+                        естественно-научного цикла "Наука и профессия: кадровый потенциал Херсонской области"</td>
+                    <td class="p-3 border-end border-white">30.10.2026</td>
+                    <td class="p-3 border-white">Гибридный формат</td>
+                </tr>
+                <tr class="tr-dark">
+                    <td class="p-3 border-end border-white">12
+                    </td>
+                    <td class="p-3 border-end border-white">Фестиваль педагогических идей и профориентационных практик
+                        "Формируем кадровый потенциал Херсонщины: от урока к профессии"</td>
+                    <td class="p-3 border-end border-white">30.10.2026</td>
+                    <td class="p-3 border-white">Гибридный формат</td>
+                </tr>
+                <tr>
+                    <td class="p-3 border-end border-white">13
+                    </td>
+                    <td class="p-3 border-end border-white">Региональный научно-методический круглый стол "Один в поле
+                        не воин: педагогическая солидарность как ресурс духовно-нравственного воспитания молодёжи"</td>
+                    <td class="p-3 border-end border-white">03.11.2026</td>
+                    <td class="p-3 border-white">Дистанционный формат</td>
+                </tr>
+                <tr class="tr-dark">
+                    <td class="p-3 border-end border-white">14
+                    </td>
+                    <td class="p-3 border-end border-white">Внутривузовский "Фестиваль науки ХГПУ 2025"</td>
+                    <td class="p-3 border-end border-white">01 ноября – 30 декабря 2026</td>
+                    <td class="p-3 border-white">Гибридный формат</td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="mb-5 border-top border-warning"></div>
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">документы</div>
+        <ul>
+            <li>
+                <a href="https://rusacademedu.ru/wp-content/uploads/2022/09/3.-prikaz-99-2.pdf?ysclid=mbkipgdagb432888164"
+                    class="text-decoration-none fs-5 text-black" target="_blank">Порядок взаимодействия Российской
+                    академии образования, региональных научных
+                    центров и научных центров Российской академии образования (приказ РАО РФ №99 от 25 июля 2022
+                    года)</a>
+            </li>
+        </ul>
+    </div>
+</div>
+</div>
+{% endblock %}

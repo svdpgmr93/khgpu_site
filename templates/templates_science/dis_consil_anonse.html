@@ -1,0 +1,206 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Объявления о защите диссертаций{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="py-4">
+        <nav style="--bs-breadcrumb-divider: '>>';" aria-label="breadcrumb" class="mb-5">
+            <ol class="breadcrumb fw-medium">
+                <li class="breadcrumb-item">
+                    <a href="{% url 'main' %}">Главная</a>
+                </li>
+                <li class="breadcrumb-item" aria-current="page">
+                    <a href="{% url 'main' %}">Наука</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="{% url 'dis_consil' %}">Диссертационный совет ХГПУ</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="#">Объявления о защите диссертаций</a>
+                </li>
+            </ol>
+        </nav>
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">ДИССЕРТАЦИОННЫЙ СОВЕТ 33.2.033.01</div>
+        <div class="mb-3 text-black fw-bold fs-2">Объявления о защите диссертаций</div>
+        <div class="mb-4 text-black fs-5">Объявления о защите диссертаций на соискание ученой степени кандидата наук,
+            доктора наук в диссертационном совете 33.2.033.01</div>
+    </div>
+    <div class="py-5">
+        <div
+            class="d-flex align-items-center align-items-stretch gap-3 rounded-4 overflow-hidden bg-gray overflow-hidden">
+            <div style="width: 15px;" class="bg-ylw"></div>
+            <div class="px-4 py-4 text-black">
+                <div
+                    class="mb-3 px-5 py-2 d-inline-flex align-items-center gap-2 bg-ylw rounded-3 text-uppercase fw-medium">
+                    <img style="width: 35px;" src="{% static 'bootstrap/img/dis-consil/hat-icon.svg' %}" alt="">
+                    <div>Объявление о защите</div>
+                </div>
+                <div class="mb-3 fw-bold fs-4">Тема: Развитие высшего образования в Херсонской области как историческом
+                    регионе России (ХХ –
+                    первая четверть ХХI вв.)</div>
+                <div class="mb-4 fw-bold fs-4">ПОГОРЕЛЬСКИЙ Андрей Николаевич</div>
+                <div class="d-flex align-items-start gap-3">
+                    <div class="w-100 d-flex align-items-start gap-2">
+                        <img style="width: 40px;" src="{% static 'bootstrap/img/dis-consil/book-icon.svg' %}" alt="">
+                        <div>
+                            <div class="fw-medium opacity-50">Специальность</div>
+                            <div class="fw-medium">5.8.1 Общая педагогика, история педагогики и образования</div>
+                        </div>
+                    </div>
+                    <div class="w-100 ps-3 d-flex align-items-start gap-2 border-start border-2">
+                        <img style="width: 40px;" src="{% static 'bootstrap/img/dis-consil/tribune-icon.svg' %}" alt="">
+                        <div>
+                            <div class="fw-medium opacity-50">Искомая степень</div>
+                            <div class="fw-medium">Кандидат педагогических наук</div>
+                        </div>
+                    </div>
+                    <div class="w-100 ps-3 d-flex align-items-start gap-2 border-start border-2">
+                        <img style="width: 40px;" src="{% static 'bootstrap/img/dis-consil/calendar-icon.svg' %}"
+                            alt="">
+                        <div>
+                            <div class="fw-medium opacity-50">Дата размещения текста диссертации</div>
+                            <div class="fw-bold">03.03.2026</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-end">
+                    <a href=""
+                        class="w-50 px-3 py-2 d-inline-flex align-items-center justify-content-center text-white text-decoration-none bg-dark-green rounded-3 fs-5 position-relative overflow-hidden glare">
+                        <span>Подробнее</span>
+                    </a>
+                </div>
+            </div>
+            <div class="px-5 py-4 col col-md-4 bg-dark-green">
+                <div class="mb-3 px-4 py-3 bg-ylw rounded-4 text-black">
+                    <div class="mb-2 d-flex align-items-center gap-3">
+                        <img style="width: 45px;" src="{% static 'bootstrap/img/dis-consil/translation-icon.svg' %}"
+                            alt="">
+                        <div class="text-uppercase fw-bold">Трансляция заседания</div>
+                    </div>
+                    <div class="mb-2">Трансляция заседания диссертационного совета 33.2.033.01 по защите кандидатской
+                        диссертации будет осуществляться на платформе DION c 12:00.</div>
+                    <div class="mb-2 border-bottom border-secondary"></div>
+                    <div class="mb-2 text-dark-green fw-bold">Ссылка для подключения:</div>
+                    <div class="px-3 py-2 bg-white rounded-3">https://dion.vc/event/shusharatv-hgpu-dissovet</div>
+                </div>
+                <a href="https://dion.vc/auth/login/guest?slug=shusharatv-hgpu-dissovet&eventId=1aa49287-8ee4-4259-98d1-174799121a5e&referrer=https%3A%2F%2Fdion.vc%2Fevent%2Fshusharatv-hgpu-dissovet%3FshowWeb%3Dtrue"
+                    class="py-2 px-4 d-flex justify-content-center text-decoration-none bg-transparrent border border-warning text-white fs-5 rounded-4 position-relative glare overflow-hidden red-link-hov">Подключиться</a>
+            </div>
+        </div>
+    </div>
+    <div class="py-5">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">Архив диссертационного совета</div>
+        <div class="mb-3 text-black fw-bold fs-2">Защищённые диссертации</div>
+        <div class="mb-4 text-black fs-5">База данных защищённых диссертаций: сведения об авторах, научных
+            руководителях, темах, специальностях и решениях совета.</div>
+        <div class="my-accordion">
+            <details class="details border border-start-0 border-end-0 border-warning" name="basic-info-accordion">
+                <summary class="details-title">
+                    <p class="fw-bold fs-4">
+                        2026 год
+                    </p>
+                    <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon"></i>
+                </summary>
+                <div class="details-content">
+                    <table class="accordion-table">
+                        <tbody>
+                            <tr>
+                                <td class="p-3 bg-dark-green text-white fw-bold">№</td>
+                                <td class="p-3 bg-dark-green text-white fw-bold">
+                                    Ф.И.О.
+                                </td>
+                                <td class="p-3 bg-dark-green text-white fw-bold">
+                                    Тема диссертации
+                                </td>
+                                <td class="p-3 bg-dark-green text-white fw-bold">
+                                    Научный руководитель/научный консультант
+                                </td>
+                                <td class="p-3 bg-dark-green text-white fw-bold">
+                                    Дата защиты
+                                </td>
+                                <td class="p-3 bg-dark-green text-white fw-bold">
+                                    Статус диссертации
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="p-3  bg-gray">1</td>
+                                <td class="p-3 bg-gray">
+                                    <a href="{% url 'dis_consil' 'dis_consil_pogorelskiy' %}" class="text-decoration-none fw-bold text-black text-ylw-hov">ПОГОРЕЛЬСКИЙ Андрей
+                                        Николаевич</a>
+                                </td>
+                                <td class="p-3 bg-gray">
+                                    Развитие высшего образования в Херсонской области как историческом регионе России
+                                    (ХХ – первая четверть ХХI вв.)
+                                </td>
+                                <td class="p-3 bg-gray">
+                                    ШУШАРА Татьяна Викторовна, доктор педагогических наук, доцент
+                                </td>
+                                <td class="p-3 bg-gray">
+                                    29.05.2026
+                                </td>
+                                <td class="p-3 bg-gray">
+                                    Приказ №___/нк приложение №__ от __.__.2026
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+            <details class="details border border-top-0 border-start-0 border-end-0 border-warning" name="basic-info-accordion">
+                <summary class="details-title">
+                    <p class="fw-bold fs-4">
+                        2025 год
+                    </p>
+                    <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon"></i>
+                </summary>
+                <div class="details-content">
+                    <table class="accordion-table">
+                        <tbody>
+                            <tr>
+                                <td class="p-3 bg-dark-green text-white fw-bold">№</td>
+                                <td class="p-3 bg-dark-green text-white fw-bold">
+                                    Ф.И.О.
+                                </td>
+                                <td class="p-3 bg-dark-green text-white fw-bold">
+                                    Тема диссертации
+                                </td>
+                                <td class="p-3 bg-dark-green text-white fw-bold">
+                                    Научный руководитель/научный консультант
+                                </td>
+                                <td class="p-3 bg-dark-green text-white fw-bold">
+                                    Дата защиты
+                                </td>
+                                <td class="p-3 bg-dark-green text-white fw-bold">
+                                    Статус диссертации
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-gray">1</td>
+                                <td class="p-3 bg-gray">
+                                    <a href="{% url 'dis_consil' 'dis_consil_matuhina' %}" target="_blank" class="text-decoration-none fw-bold text-black text-ylw-hov">МАТЮХИНА Наталья
+                                        Сергеевна</a>
+                                </td>
+                                <td class="p-3 bg-gray">
+                                    Образовательно-просветительская деятельность интеллигенции Крыма (конец XIX – первая
+                                    треть XX вв.)
+                                </td>
+                                <td class="p-3 bg-gray">
+                                    РЕДЬКИНА Людмила Ивановна, доктор педагогических наук, профессор
+                                </td>
+                                <td class="p-3 bg-gray">
+                                    17.10.2025
+                                </td>
+                                <td class="p-3 bg-gray">
+                                    <a href="https://hgpurf.ru/wp-content/uploads/2026/02/Приказ-о-выдаче-дипломов-канд.наук_06.02.2026_Матюхина-Н.С.pdf"
+                                        class="text-decoration-none text-black" target="_blank">Приказ № 64/нк
+                                        приложение №3 от 06.02.2026</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+        </div>
+    </div>
+</div>
+{% endblock %}

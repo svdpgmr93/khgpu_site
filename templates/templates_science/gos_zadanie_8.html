@@ -1,0 +1,226 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}
+Результаты НИР - 2025 (тема 4)
+{% endblock %}
+{% block content %}
+<main class="main">
+    <div class="py-4">
+        <div class="container">
+            <div class="py-4">
+                <nav style="--bs-breadcrumb-divider: '»'" aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="/">Главная</a></li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="#">Наука</a>
+                        </li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="{% url 'gos_zadanija' %}">Госзадания по науке ХГПУ</a>
+                        </li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="#">Результаты НИР - 2025 (тема 4)</a>
+                        </li>
+                    </ol>
+                </nav>
+            </div>
+            <div class="mb-5 px-5 py-5 bg-dark-green rounded-4 shadow">
+                <div class="row">
+                    <div class="col">
+                        <div class="mb-2 text-uppercase text-ylw fw-bold">Государственное задание · 2025 · Тема 04</div>
+                        <div class="mb-3 pe-3 fw-bold text-white fw-bold fs-3">Формирование образного восприятия Героев
+                            новейшего времени у детей младшего школьного возраста</div>
+                        <div class="d-flex gap-3">
+                            <div class="px-3 py-1 d-inline-flex bg-ylw rounded-3 fw-medium">Заказчик: Минпросвещения
+                                России</div>
+                            <div class="px-3 py-1 d-inline-flex border border-warning rounded-3 fw-medium text-white">
+                                Гражданская идентичность и патриотизм</div>
+                        </div>
+                    </div>
+                    <div style="background-image: url('{% static 'bootstrap\img\gos_zadanija/gos-zadanie-8-bnr.png' %}');
+                        background-repeat: no-repeat;
+                        background-size: cover;
+                        background-position-y: 35%;
+                        overflow: hidden;
+                        border-radius: 15px" class="col-4">
+                    </div>
+                </div>
+            </div>
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">О теме</div>
+            <div class="mb-5 text-black fw-bold fs-2 lh-1">Цель и задачи</div>
+            <div class="mb-4 px-4 py-4 bg-ylw rounded-4 border-start border-5 border-dark-green">
+                <div class="mb-2 text-uppercase text-dark-green fw-bold">Цель исследования</div>
+                <div class="text-black">Обоснование концептуальных основ процесса формирования образного восприятия
+                    Героев новейшего времени у детей младшего школьного возраста и представление
+                    практико-ориентированного результата путем издания сборника рассказов о Героях-детях новейшего
+                    времени для обучающихся начальной школы.</div>
+            </div>
+            <div class="mb-5 row row-cols-lg-2 g-4">
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            1</div>
+                        <div>Разработка концепции формирования образного восприятия Героев новейшего времени у детей
+                            младшего школьного возраста, представляющая собой сложную, целенаправленную систему
+                            теоретико-методологических и методико-технологических знаний и базирующаяся на системном,
+                            аксологическом, деятельностном, социокультурном подходах.</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            2</div>
+                        <div>Проектирование системы (когнитивный, личностей, поведенческий компоненты) и, как следствие,
+                            определение педагогических условий формирования образного восприятия Героев новейшего
+                            времени у детей младшего школьного возраста, формирование педагогической технологии,
+                            программы его реализации и обоснование эффективности исследуемого феномена.</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            3</div>
+                        <div>Разработка содержания и структуры понятия "формирование образного восприятия Героев
+                            новейшего времени у детей младшего школьного возраста".</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            4</div>
+                        <div>Определение комплекса социально-педагогических условий реализации системы формирования
+                            образного восприятия Героев новейшего времени у детей младшего школьного возраста.</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            5</div>
+                        <div>Обоснование важнейших педагогических факторов продуктивного развития
+                            гражданско-патриотического воспитания учащейся молодежи средствами образного восприятия
+                            Героев новейшего времени (ценностно-смысловая направленность общего образования, его
+                            фундаментальность и системность; приоритет воспитания в системе образования, прежде всего,
+                            гражданско-патриотического; сохранение гуманистических основ образовательного процесса и
+                            субъект=субъектный характер взаимоотношений), актуализация которых способствует развитию
+                            теории воспитания.</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            6</div>
+                        <div>Издание сборника жизненного пути Героев новейшего времени с учетом психологических
+                            особенностей детей младшего школьного возраста. Подготовка методических рекомендаций по
+                            использоваию настоящего сборника рассказов, аудио записей рассказов по сборнику "Герои,
+                            живущие рядом", разработка тетради-дневника для чтения к сборнику рассказов.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="py-5 bg-beige">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Научно-исследовательская работа</div>
+            <div class="mb-5 text-black fw-bold fs-2 lh-1">Руководство исследовательской группой</div>
+            <div class="mb-5 w-100 d-flex bg-dark-green rounded-4 overflow-hidden">
+                <div style="width: 10px;" class="bg-ylw"></div>
+                <div class="px-5 py-4 w-100">
+                    <div class="d-flex align-items-center justify-content-between gap-4 text-white">
+                        <div class="d-flex align-items-center gap-4">
+                            <img src="{% static 'bootstrap\img\gos_zadanija\belencov.png' %}"
+                                style="width: 130px; height: 130px;"
+                                class="border border-3 border-warning rounded-circle object-fit-cover" alt="...">
+                            <div>
+                                <div class="mb-2 text-uppercase text-ylw fw-bold">Руководитель темы</div>
+                                <div class="mb-2 fw-bold fs-4 lh-1">БЕЛЕНЦОВ Сергей Иванович</div>
+                                <div class="mb-1">Доктор педагогических наук, профессор</div>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-column gap-2">
+                            <div class="px-4 py-3 d-inline-flex gap-2 bg-ylw rounded-3">
+                                <img style="width: 18px;" src="{% static 'bootstrap/img/icons/envelope.svg' %}" alt="">
+                                <div class="fw-medium text-black lh-1">
+                                    si_bel@mail.ru
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="py-5">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">РЕЗУЛЬТАТЫ</div>
+            <div class="mb-3 text-black fw-bold fs-2 lh-1">Практико-ориентированные результаты по теме НИР</div>
+            <div class="mb-3 px-3 py-3 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                <div class="p-2 text-white fw-bold bg-dark-green rounded-3 lh-1">Сборник рассказов</div>
+                <div>Герои, живущие рядом / С.А. Вишневский, С.И. Беленцов, А.И. Матвиенко, Л.С. Анисимова. – Скадовск :
+                    ФГБОУ ВО "Херсонский государственный педагогический университет" ; Симферополь : ООО "Типография
+                    МАНДАРИН", 2025. – 68 с.</div>
+            </div>
+            <div class="mb-3 px-3 py-3 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                <div class="p-2 text-white fw-bold bg-dark-green rounded-3 lh-1">Пособие</div>
+                <div>Герои, живущие рядом: читательский дневник / Л.С. Анисимова, А.И. Матвиенко, Т.В. Шушара. –
+                    Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет", 2025. – 48 с.</div>
+            </div>
+            <div class="mb-3 px-3 py-3 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                <div class="p-2 text-white fw-bold bg-dark-green rounded-3 lh-1">Методические материалы</div>
+                <div>Методические рекомендации по формированию образного восприятия Героев новейшего времени у младших
+                    школьников средствами осознанного чтения: дидактический комплект "Герои, живущие рядом" / Л.С.
+                    Анисимова, А.И. Матвиенко, Т.В. Шушара. – Скадовск : ФГБОУ ВО "Херсонский государственный
+                    педагогический университет", 2025. – 48 с.</div>
+            </div>
+            <div class="mb-3 px-3 py-3 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                <div class="p-2 text-white fw-bold bg-dark-green rounded-3 lh-1">Методические материалы</div>
+                <div>Методические рекомендации по использованию сборника рассказов "Герои, живущие рядом" (Для
+                    педагогов, родителей и детей младшего школьного возраста). – Скадовск : ФГБОУ ВО "Херсонский
+                    государственный педагогический университет", 2025. – 48 с.</div>
+            </div>
+        </div>
+    </div>
+    <div class="py-5 bg-gray">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Госзадание 2025</div>
+            <div class="mb-4 text-black fw-bold fs-2 lh-1">Другие темы года</div>
+            <div class="mb-4 row row-cols-lg-3">
+                <div class="col">
+                    <a href="{% url 'gos_zadanija' 'gos_zadanie_5' %}"
+                        class="h-100 px-4 py-4 d-flex flex-column gap-2 bg-dark-green rounded-4 text-decoration-none">
+                        <div class="fw-bold text-ylw">2025 · 01</div>
+                        <div class="fw-medium text-white">Научно-методическое обеспечение формирования готовности
+                            студентов к сопровождению детей с ОВЗ при дистанционном формате подготовки будущих
+                            педагогов-психологов</div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="{% url 'gos_zadanija' 'gos_zadanie_6' %}"
+                        class="h-100 px-4 py-4 d-flex flex-column gap-2 bg-dark-green rounded-4 text-decoration-none">
+                        <div class="fw-bold text-ylw">2025 · 02</div>
+                        <div class="fw-medium text-white">Разработка стратегии формирования кадрового потенциала через
+                            работу с одаренными детьми новых регионов в условиях вхождения в социально-экономическое
+                            пространство РФ</div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="{% url 'gos_zadanija' 'gos_zadanie_7' %}"
+                        class="h-100 px-4 py-4 d-flex flex-column gap-2 bg-dark-green rounded-4 text-decoration-none">
+                        <div class="fw-bold text-ylw">2025 · 03</div>
+                        <div class="fw-medium text-white">Разработка модели формирования гражданской идентичности
+                            будущих педагогов новых регионов РФ средствами медиапедагогики</div>
+                    </a>
+                </div>
+            </div>
+            <a href="{% url 'gos_zadanija' %}"
+                class="px-4 py-3 d-inline-flex text-decoration-none text-dark-green fw-bold border border-2 border-dark-green rounded-4">
+                ← Все темы госзаданий
+            </a>
+        </div>
+    </div>
+</main>
+{% endblock %}

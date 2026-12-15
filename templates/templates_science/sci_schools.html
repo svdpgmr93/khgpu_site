@@ -1,0 +1,573 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Научные школы{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="py-4">
+        <nav style="--bs-breadcrumb-divider: '>>';" aria-label="breadcrumb">
+            <ol class="breadcrumb fw-medium">
+                <li class="breadcrumb-item">
+                    <a href="{% url 'main' %}">Главная</a>
+                </li>
+                <li class="breadcrumb-item" aria-current="page">
+                    <a href="{% url 'main' %}">Наука</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="#">Научные школы ХГПУ</a>
+                </li>
+            </ol>
+        </nav>
+        <h1 class="mb-5 fw-bold text-black">Научные школы</h1>
+        <div class="mb-5 d-flex align-items-center justify-content-between">
+            <div class="fs-5">В Херсонском государственном педагогическом университете активно осуществляют свою
+                деятельность три признанные научные школы, каждая из которых вносит значимый вклад в развитие
+                отечественной науки и подготовку высококвалифицированных кадров. Под руководством авторитетных учёных -
+                профессора Е. Е. Блиновой, профессора Л. И. Редькиной и профессора С. И. Беленцова - ведётся системная
+                исследовательская работа, реализуются грантовые проекты, публикуются значимые научные труды и
+                воспитывается новое поколение исследователей.</div>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-gray">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">О научных школах</div>
+        <div class="mb-3 text-black fw-bold fs-2">Научные школы ХГПУ</div>
+        <div class="d-flex align-items-center justify-content-between gap-3 align-items-stretch">
+            <div class="w-50">
+                <div class="fs-5 border-start border-5 border-warning px-3">
+                    <ul class="fs-5">
+                        <li>носят междисциплинарный характер исследований в области образования, тематика которых
+                            согласована с национальными и мировыми научно-исследовательскими трендами</li>
+                        <li>осуществляют свою деятельность в соответствии с Положением о научных школах ХГПУ</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="w-50">
+                <div
+                    class="px-4 py-3 d-flex align-items-center gap-4 bg-white rounded-4 border border-warning h-100 d-flex">
+                    <img class="w-25 object-fit-cover" src="{% static 'bootstrap/img/sci-schools/minpros.svg' %}"
+                        alt="">
+                    <div>
+                        <div class="fw-bold fs-5">Научные школы ХГПУ</div>
+                        <div class="fs-5">входят в каталог научных школ Министерства просвещения РФ</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container">
+        <div class="py-5">
+            <div class="px-5 py-4 bg-dark-green rounded-top-4">
+                <div class="d-flex align-items-start justify-content-between">
+                    <div class="d-flex align-items-start gap-3">
+                        <div
+                            class="px-3 py-0 d-flex align-items-center justify-content-center bg-ylw rounded fw-bold fs-2">
+                            1</div>
+                        <div>
+                            <div class="py-2 mb-3 fw-bold fs-4 text-white">ШКОЛА ЭТНОПЕДАГОГИКИ И ИСТОРИИ ПЕДАГОГИКИ
+                            </div>
+                            <div class="text-grey text-uppercase fw-bold">Предметная область</div>
+                            <div class="fw-bold fs-5 text-white">Педагогика</div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="text-grey text-uppercase fw-bold">Год основания</div>
+                        <div class="fw-bold fs-5 text-white">2000</div>
+                    </div>
+                </div>
+            </div>
+            <div class="px-5 py-4 d-flex align-items-center gap-5 bg-gray border">
+                <img src="{% static 'bootstrap\img\sci-schools\redkina.png' %}" style="width: 190px; height: 190px;"
+                    class="mb-2 border border-3 border-warning rounded-circle object-fit-cover" alt="...">
+                <div>
+                    <div class="text-uppercase text-dark-green fw-bold">основатель и руководитель</div>
+                    <div class="fw-bold fs-4">РЕДЬКИНА Людмила Ивановна</div>
+                    <div class="fs-5 text-black">Доктор педагогических наук, профессор, профессор кафедры педагогики и
+                        образовательных технологий
+                    </div>
+                    <div class="fs-5">Заслуженный работник образования Автономной Республики Крым, Председатель
+                        Крымского
+                        регионального
+                        отделения Ассамблеи народов России</div>
+                </div>
+            </div>
+            <div class="d-flex bg-gray border border-top-0">
+                <div class="w-50 px-4 py-4 border-end">
+                    <div class="mb-3 d-flex align-items-center gap-3">
+                        <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                        <div class="fw-bold text-uppercase text-dark-green">Деятельность научной школы</div>
+                    </div>
+                    <div>Научно-исследовательская деятельность в сфере этнопедагогики и истории образования Крыма и
+                        Северного Причерноморья; обогащение современной педагогики новыми фактами и теоретическими
+                        положениями, поиск и внедрение достижений педагогической науки в учебно-воспитательный процесс.
+                        Школа развивает в ХГПУ творческую среду, которая помогает университету утвердиться в российском
+                        научном сообществе как эффективный исследовательский университет.</div>
+                </div>
+                <div class="w-50 px-4 py-4">
+                    <div class="mb-3 d-flex align-items-center gap-3">
+                        <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                        <div class="fw-bold text-uppercase text-dark-green">Внедрение результатов исследований</div>
+                    </div>
+                    <div>
+                        <ul>
+                            <li>Разработанные подходы используются при подготовке студентов по направлениям 44.03.01 и
+                                44.04.01 "Педагогическое образование"</li>
+                            <li>Л.И. Редькина - член редколлегий научных журналов: "Гуманитарные науки" (Ялта), "Учёные
+                                записки КФУ" (Симферополь), "Проблемы современного педагогического образования. Сер.:
+                                Педагогика и психология" (Ялта), "Etnopedagojiye" (Карс, Турция), "Вестник ХГПУ"</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex bg-gray border border-top-0">
+                <div class="w-50 d-flex border-end">
+                    <div class="w-50 px-4 py-4 border-end">
+                        <div class="mb-3 d-flex align-items-center gap-3">
+                            <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                            <div class="fw-bold text-uppercase text-dark-green">Участники</div>
+                        </div>
+                        <ul>
+                            <li>Более 50 человек, в т.ч. подготовлены: 1 доктор наук, 30 кандидатов наук</li>
+                        </ul>
+                    </div>
+                    <div class="w-50 px-4 py-4">
+                        <div class="mb-3 d-flex align-items-center gap-3">
+                            <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                            <div class="fw-bold text-uppercase text-dark-green">Результаты</div>
+                        </div>
+                        <ul>
+                            <li>Более 200 публикаций, включая фундаментальные труды по общей педагогике, истории
+                                педагогики
+                                и образования</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="w-50 px-4 py-4">
+                    <div class="mb-3 d-flex align-items-center gap-3">
+                        <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                        <div class="fw-bold text-uppercase text-dark-green">Партнеры научной школы</div>
+                    </div>
+                    <div>
+                        <ul>
+                            <li>Улудагский университет (Бурса, Турция)</li>
+                            <li>Педагогический факультет Карского университета (Карс, Турция)</li>
+                            <li>Университет Ариэль (Израиль)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex bg-gray border border-top-0">
+                <div class="w-50 d-flex border-end">
+                    <div class="w-50 px-4 py-4 border-end">
+                        <div class="mb-3 d-flex align-items-center gap-3">
+                            <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                            <div class="fw-bold text-uppercase text-dark-green">Награды</div>
+                        </div>
+                        <ul>
+                            <li>Знак "Отличник образования Украины"</li>
+                            <li>Знак "За научные достижения"</li>
+                            <li>Почётный профессор ФГАОУ ВО "Крымский федеральный университет имени В.И. Вернадского"
+                            </li>
+                            <li>Медаль им. К.Д. Ушинского</li>
+                            <li>Орден "За верность долгу"</li>
+                        </ul>
+                    </div>
+                    <div class="w-50 px-4 py-4">
+                        <div class="mb-3 d-flex align-items-center gap-3">
+                            <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                            <div class="fw-bold text-uppercase text-dark-green">Достижения</div>
+                        </div>
+                        <ul>
+                            <li>Общий стаж в науке и образовании - более 45 лет</li>
+                            <li>Специалист в области этнопедагогики.</li>
+                            <li>Лауреат Государственной премии Автономной Республики Крым педагогическим и
+                                научно-педагогическим работникам</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="w-50 px-4 py-4">
+                    <div class="mb-3 d-flex align-items-center gap-3">
+                        <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                        <div class="fw-bold text-uppercase text-dark-green">ИЗБРАННЫЕ ПУБЛИКАЦИИ</div>
+                    </div>
+                    <div>
+                        <ul>
+                            <li>Редькина, Л. И. Активная жизненная позиция студенческой молодёжи в полиэтническом
+                                регионе
+                                Крыма // Гуманитарная парадигма. – 2025. – № 2 (33). – С. 198-202.</li>
+                            <li>Zakiryanova, I. A., Redkina, L. I., Krakhotkin, P. V. Educational potential realization
+                                of
+                                russian traditional values in the process of foreign specialists’ professional trainingм
+                                //
+                                Вестник ШГПУ. – 2025. – № 3 (67). – С. 102-109.</li>
+                            <li>Кривко, Я. П., Редькина, Л. И. Потенциал сетевого взаимодействия научной школы
+                                этнопедагогики и истории педагогики Херсонского государственного педагогического
+                                университета // RESEARCH AND DEVELOPMENT – 2024: сборник статей II
+                                Междунар.научно-практ.конф. Петрозаводск, 19 декабря 2024 года. – Петрозаводск: Новая
+                                Наука,
+                                2024. – С.9-14.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="px-5 py-4 d-flex align-items-center justify-content-between bg-ylw border border-top-0 rounded-bottom-4">
+                <div class="d-flex align-items-center gap-3">
+                    <img style="width: 25px;" src="{% static 'bootstrap/img/icons/envelope.svg' %}" alt="">
+                    <div class="fs-5">redkinali@hgpurf.ru</div>
+                </div>
+                <a href="https://www.elibrary.ru/ip_restricted.asp?rpage=https%3A%2F%2Fwww%2Eelibrary%2Eru%2Fauthor_items%2Easp%3Fauthorid%3D884410"
+                    class="px-4 py-2 d-inline-flex justify-content-center gap-2 text-decoration-none text-white fw-medium bg-dark-green position-relative glare overflow-hidden rounded-3 white-link-hov">
+                    Профиль на eLIBRARY.RU
+                </a>
+            </div>
+        </div>
+        <div class="py-5">
+            <div class="px-5 py-4 bg-dark-green rounded-top-4">
+                <div class="d-flex align-items-start justify-content-between">
+                    <div class="d-flex align-items-start gap-3">
+                        <div
+                            class="px-3 py-0 d-flex align-items-center justify-content-center bg-ylw rounded fw-bold fs-2">
+                            2</div>
+                        <div>
+                            <div class="mb-2 fw-bold fs-4 text-white">ПСИХОЛОГИЧЕСКИЕ ОСНОВЫ СОЦИАЛЬНОЙ
+                                МОБИЛЬНОСТИ<br>ЛИЧНОСТИ
+                            </div>
+                            <div class="text-grey text-uppercase fw-bold">Предметная область</div>
+                            <div class="fw-bold fs-5 text-white">Психология</div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="text-grey text-uppercase fw-bold">Год основания</div>
+                        <div class="fw-bold fs-5 text-white">2013</div>
+                    </div>
+                </div>
+            </div>
+            <div class="px-5 py-4 d-flex align-items-center gap-5 bg-gray border">
+                <img src="{% static 'bootstrap\img\sci-schools\blinova.png' %}" style="width: 190px; height: 190px;"
+                    class="mb-2 border border-3 border-warning rounded-circle object-fit-cover" alt="...">
+                <div>
+                    <div class="text-uppercase text-dark-green fw-bold">основатель и руководитель</div>
+                    <div class="fw-bold fs-4">Блинова Елена Евгеньевна</div>
+                    <div class="fs-5 text-black">Доктор психологических наук, профессор, заведующий кафедрой прикладной
+                        психологии и развития личности
+                    </div>
+                    <div class="fs-5">В 1985 году окончила факультет психологии Ленинградского государственного
+                        университета имени А.А. Жданова</div>
+                </div>
+            </div>
+            <div class="d-flex bg-gray border border-top-0">
+                <div class="w-50 px-4 py-4 border-end">
+                    <div class="mb-3 d-flex align-items-center gap-3">
+                        <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                        <div class="fw-bold text-uppercase text-dark-green">Деятельность научной школы</div>
+                    </div>
+                    <div>Основные направления исследований включают:</div>
+                    <ul>
+                        <li>Профессиональная мобильность и карьера: Изучение психологических факторов, влияющих на
+                            профессиональную карьеру и успешность личности.</li>
+                        <li>Адаптация мигрантов: Исследование проблем социокультурной и психологической адаптации
+                            мигрантов в регионах переселения, включая внутренне перемещённых лиц.</li>
+                        <li>Личностная мобильность и самоактуализация: Анализ факторов и условий, способствующих
+                            личностному росту, творчеству и самоактуализации.</li>
+                    </ul>
+                </div>
+                <div class="w-50 px-4 py-4">
+                    <div class="mb-3 d-flex align-items-center gap-3">
+                        <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                        <div class="fw-bold text-uppercase text-dark-green">Внедрение результатов исследований</div>
+                    </div>
+                    <div>
+                        <ul>
+                            <li>Разработанные подходы используются при подготовке студентов по направлениям 37.03.01
+                                "Психология" и 44.03.02 "Психолого-педагогическое образование".</li>
+                            <li>Член редакционной коллегии научного журнала "Вестник ХГПУ"</li>
+                            <li>Научный сотрудник Херсонского научного центра Российской академии образования</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex bg-gray border border-top-0">
+                <div class="w-50 d-flex border-end">
+                    <div class="w-50 px-4 py-4 border-end">
+                        <div class="mb-3 d-flex align-items-center gap-3">
+                            <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                            <div class="fw-bold text-uppercase text-dark-green">Участники</div>
+                        </div>
+                        <ul>
+                            <li>Более 20 человек, в т.ч. подготовлены: 1 доктор и 10 кандидатов наук</li>
+                        </ul>
+                    </div>
+                    <div class="w-50 px-4 py-4">
+                        <div class="mb-3 d-flex align-items-center gap-3">
+                            <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                            <div class="fw-bold text-uppercase text-dark-green">Результаты</div>
+                        </div>
+                        <ul>
+                            <li>Более 200 публикаций, включая фундаментальные труды по комплексному психологическому
+                                анализу социальной мобильности и смежных процессов</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="w-50 px-4 py-4">
+                    <div class="mb-3 d-flex align-items-center gap-3">
+                        <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                        <div class="fw-bold text-uppercase text-dark-green">Партнеры научной школы</div>
+                    </div>
+                    <div>
+                        <ul>
+                            <li>Гродненский государственный университет имени Янки Купалы (г. Гродно, Беларусь)</li>
+                            <li>Белорусский государственный педагогический университет имени Максима Танка (г. Минск,
+                                Беларусь)</li>
+                            <li>Национальный педагогический университет Узбекистана имени Низами, кафедра психологии (г.
+                                Ташкент, Республика Узбекистан)</li>
+                            <li>Кыргызский национальный университет имени Жусупа Баласагына (г. Бишкек, Кыргызская
+                                Республика)</li>
+                            <li>Уральский государственный педагогический университет Институт психологии (г.
+                                Екатеринбург, Россия)</li>
+                            <li>Владимирский государственный университет имени Александра Григорьевича и Николая
+                                Григорьевича Столетовых (г. Владимир, Россия)</li>
+                            <li>Мелитопольский государственный университет (г. Мелитополь, Россия)</li>
+                            <li>Бурятский государственный университет имени Доржи Банзарова Институт педагогики и
+                                психологии (г. Улан-Удэ, Россия)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex bg-gray border border-top-0">
+                <div class="w-50 d-flex border-end">
+                    <div class="w-50 px-4 py-4 border-end">
+                        <div class="mb-3 d-flex align-items-center gap-3">
+                            <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                            <div class="fw-bold text-uppercase text-dark-green">Награды</div>
+                        </div>
+                        <ul>
+                            <li>Знак "Отличник образования Украины"</li>
+                            <li>Почётная грамота Верховного Совета Украины</li>
+                            <li>Почётная грамота Национальной академии педагогических наук Украины</li>
+                        </ul>
+                    </div>
+                    <div class="w-50 px-4 py-4">
+                        <div class="mb-3 d-flex align-items-center gap-3">
+                            <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                            <div class="fw-bold text-uppercase text-dark-green">Достижения</div>
+                        </div>
+                        <ul>
+                            <li>Общий стаж в науке и образовании - более 35 лет</li>
+                            <li>Член международного Диссертационный совет по психологическим наукам на базе Кыргызского
+                                национального университета имени Жусупа Баласагына (г. Бишкек, Кыргызская Республика) от
+                                РФ</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="w-50 px-4 py-4">
+                    <div class="mb-3 d-flex align-items-center gap-3">
+                        <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                        <div class="fw-bold text-uppercase text-dark-green">ИЗБРАННЫЕ ПУБЛИКАЦИИ</div>
+                    </div>
+                    <div>
+                        <ul>
+                            <li>Психология самоорганизации личности и социальных общностей: вызовы и решения / Е. Е.
+                                Блинова, Г. И. Давыдова, С. И. Дьяков и др. – Симферополь: Ариал, 2026. – 223 с.</li>
+                            <li>Социально-психологические факторы интеграции студентов университетов новых субъектов в
+                                социокультурное пространство РФ: коллективная монография / Т. В. Шушара, К. В. Адушкина,
+                                Е. Е. Блинова и др. – Симферополь: Ариал, 2025. – 363 с.</li>
+                            <li>Формирование гражданской идентичности будущих педагогов новых регионов российской
+                                федерации средствами медиапедагогики: теория, практика, опыт ХГПУ: коллективная
+                                монография / Н. И. Шашкова, С. В. Ратовская, Е. Е Блинова и др. – Скадовск: ХГПУ 2025. –
+                                396 с.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="px-5 py-4 d-flex align-items-center justify-content-between bg-ylw border border-top-0 rounded-bottom-4">
+                <div class="d-flex align-items-center gap-3">
+                    <img style="width: 25px;" src="{% static 'bootstrap/img/icons/envelope.svg' %}" alt="">
+                    <div class="fs-5">blinovaee@hgpurf.ru</div>
+                </div>
+                <a href="https://elibrary.ru/author_items.asp?authorid=905385"
+                    class="px-4 py-2 d-inline-flex justify-content-center gap-2 text-decoration-none text-white fw-medium bg-dark-green position-relative glare overflow-hidden rounded-3 white-link-hov">
+                    Профиль на eLIBRARY.RU
+                </a>
+            </div>
+        </div>
+        <div class="py-5">
+            <div class="px-5 py-4 bg-dark-green rounded-top-4">
+                <div class="d-flex align-items-start justify-content-between">
+                    <div class="d-flex align-items-start gap-3">
+                        <div
+                            class="px-3 py-0 d-flex align-items-center justify-content-center bg-ylw rounded fw-bold fs-2">
+                            3</div>
+                        <div>
+                            <div class="mb-2 fw-bold fs-4 text-white text-uppercase">созидательно-конструктивная
+                                гражданская<br>активность и воспитание подрастающего поколения</div>
+                            <div class="text-grey text-uppercase fw-bold">Предметная область</div>
+                            <div class="fw-bold fs-5 text-white">Общая педагогика, история педагогики и образования
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="text-grey text-uppercase fw-bold">Год основания</div>
+                        <div class="fw-bold fs-5 text-white">2026</div>
+                    </div>
+                </div>
+            </div>
+            <div class="px-5 py-4 d-flex align-items-center gap-5 bg-gray border">
+                <img src="{% static 'bootstrap\img\sci-schools\belentsov.png' %}" style="width: 190px; height: 190px;"
+                    class="mb-2 border border-3 border-warning rounded-circle object-fit-cover" alt="...">
+                <div>
+                    <div class="text-uppercase text-dark-green fw-bold">основатель и руководитель</div>
+                    <div class="fw-bold fs-4">БЕЛЕНЦОВ Сергей Иванович</div>
+                    <div class="fs-5 text-black">Доктор педагогических наук, профессор, заведующий кафедрой педагогики и
+                        образовательных технологий</div>
+                    <div class="fs-5">В 1993 году окончил историко-педагогический факультет Курского государственного
+                        педагогического университета.</div>
+                </div>
+            </div>
+            <div class="d-flex bg-gray border border-top-0">
+                <div class="w-50 px-4 py-4 border-end">
+                    <div class="mb-3 d-flex align-items-center gap-3">
+                        <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                        <div class="fw-bold text-uppercase text-dark-green">Деятельность научной школы</div>
+                    </div>
+                    <ul>
+                        <li>Теоретико-методологическое направление – осмысление сущности, структуры и критериев
+                            созидательно-конструктивной гражданской активности</li>
+                        <li>Историко-педагогическое направление – анализ отечественного и зарубежного опыта гражданского
+                            воспитания, ученического движения и молодежных инициатив</li>
+                        <li>Содержательно-технологическое направление – разработка моделей, проектов, волонтерских и
+                            наставнических практик</li>
+                        <li>Социально-партнерское направление – изучение взаимодействия школы, семьи, вуза, НКО и
+                            государства, включая воспитывающую и цифровую среду</li>
+                        <li>Диагностико-управленческое направление – создание критериев оценки, мониторинг эффективности
+                            и подготовка педагогов к воспитанию гражданской активности</li>
+                    </ul>
+                </div>
+                <div class="w-50 px-4 py-4">
+                    <div class="mb-3 d-flex align-items-center gap-3">
+                        <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                        <div class="fw-bold text-uppercase text-dark-green">Внедрение результатов исследований</div>
+                    </div>
+                    <div>
+                        <ul>
+                            <li>Разработанные подходы используются при подготовке студентов по направлениям 44.03.01 и
+                                44.04.01 "Педагогическое образование"</li>
+                            <li>Член редакционной коллегии научного журнала "Вестник ХГПУ"</li>
+                            <li>Научный сотрудник Херсонского научного центра Российской академии образования</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex bg-gray border border-top-0">
+                <div class="w-50 d-flex border-end">
+                    <div class="w-50 px-4 py-4 border-end">
+                        <div class="mb-3 d-flex align-items-center gap-3">
+                            <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                            <div class="fw-bold text-uppercase text-dark-green">Участники</div>
+                        </div>
+                        <ul>
+                            <li>Более 10 человек, в т.ч. подготовлены 3 кандидата наук</li>
+                        </ul>
+                    </div>
+                    <div class="w-50 px-4 py-4">
+                        <div class="mb-3 d-flex align-items-center gap-3">
+                            <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                            <div class="fw-bold text-uppercase text-dark-green">Результаты</div>
+                        </div>
+                        <ul>
+                            <li>Более 150 публикаций, включая фундаментальные труды по теории и практике гражданского
+                                воспитания, ученического самоуправления и молодежных инициатив; по анализу межсекторного
+                                взаимодействия семьи, образования, НКО и государства в условиях трансформации
+                                воспитательной и цифровой среды</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="w-50 px-4 py-4">
+                    <div class="mb-3 d-flex align-items-center gap-3">
+                        <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                        <div class="fw-bold text-uppercase text-dark-green">Партнеры научной школы</div>
+                    </div>
+                    <div>
+                        <ul>
+                            <li>Уральский государственный педагогический университет Институт психологии (г.
+                                Екатеринбург, Россия)</li>
+                            <li>Южно-Уральский государственный гуманитарно-педагогический университет (г. Челябинск,
+                                Россия)</li>
+                            <li>Курский государственный университет (г. Курск, Россия)</li>
+                            <li>Челябинский государственный институт культуры (г. Челябинск, Россия)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex bg-gray border border-top-0">
+                <div class="w-50 d-flex border-end">
+                    <div class="w-50 px-4 py-4 border-end">
+                        <div class="mb-3 d-flex align-items-center gap-3">
+                            <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                            <div class="fw-bold text-uppercase text-dark-green">Награды</div>
+                        </div>
+                        <ul>
+                            <li>Почётная грамота Министерства образования Российской Федерации, 2006</li>
+                        </ul>
+                    </div>
+                    <div class="w-50 px-4 py-4">
+                        <div class="mb-3 d-flex align-items-center gap-3">
+                            <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                            <div class="fw-bold text-uppercase text-dark-green">Достижения</div>
+                        </div>
+                        <ul>
+                            <li>Победитель грантовых конкурсов РГНФ, РФФИ, РНФ (2008-2024)</li>
+                            <li>Лауреат Всероссийского конкурса на лучшую научную книгу среди преподавателей вузов, 2013
+                            </li>
+                            <li>Член ВОО "Российское профессорское собрание"</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="w-50 px-4 py-4">
+                    <div class="mb-3 d-flex align-items-center gap-3">
+                        <div style="width: 20px; height: 20px;" class="bg-ylw rounded"></div>
+                        <div class="fw-bold text-uppercase text-dark-green">ИЗБРАННЫЕ ПУБЛИКАЦИИ</div>
+                    </div>
+                    <div>
+                        <ul>
+                            <li>Герои новейшего времени: образное восприятие младшими школьниками: монография / С. И.
+                                Беленцов, А. И. Матвиенко, С. А. Вишневский и др. – Курск: ЗАО Университетская книга,
+                                2026. – 367 с.</li>
+                            <li>Беленцов, С. И., Кобзева, Е. В. "Диалоги о важном": просветительские занятия в ДОО с
+                                родителями детей старшего дошкольного возраста 5-7 лет по духовно-нравственному и
+                                патриотическому воспитанию: учебно-методическое пособие / С. И. Беленцов, Е. В. Кобзева.
+                                – Курск: Университетская книга, 2026. – 70 с.</li>
+                            <li>Гревцева, Г. Я., Беленцов, С. И. Педагогика и психология: организация самостоятельной
+                                работы студентов: учебно-методическое пособие. – Челябинск: Абрис, 2025. – 233 с.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="px-5 py-4 d-flex align-items-center justify-content-between bg-ylw border border-top-0 rounded-bottom-4">
+                <div class="d-flex align-items-center gap-3">
+                    <img style="width: 25px;" src="{% static 'bootstrap/img/icons/envelope.svg' %}" alt="">
+                    <div class="fs-5">si_bel@mail.ru</div>
+                </div>
+                <a href="https://www.elibrary.ru/ip_restricted.asp?rpage=https%3A%2F%2Fwww%2Eelibrary%2Eru%2Fauthor_items%2Easp%3Fauthorid%3D271985"
+                    class="px-4 py-2 d-inline-flex justify-content-center gap-2 text-decoration-none text-white fw-medium bg-dark-green position-relative glare overflow-hidden rounded-3 white-link-hov">
+                    Профиль на eLIBRARY.RU
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container">
+    <div class="py-5 border-top border-warning">
+        <div class="mb-4 text-uppercase fw-bold fs-4 text-aquamarine">ДОКУМЕНТЫ</div>
+        <ul>
+            <li><a href="https://cloud.hgpurf.ru/index.php/s/tsfxpxJEsj3T47q" target="_blank"
+                    class="text-black text-decoration-none fs-5">Положение о научных школах ФГБОУ ВО "Херсонский
+                    государственный педагогический университет" (утв.приказом ректора №232/3-Э от 29.09.2023)</a></li>
+        </ul>
+    </div>
+</div>
+{% endblock %}

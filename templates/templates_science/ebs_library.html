@@ -1,0 +1,309 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}ЭБС | Библиотека ХГПУ{% endblock %}
+{% block content %}
+<div class="py-4">
+    <div class="container">
+        <div style="background-image: url('{% static 'bootstrap\img\ebs-library\ebs-lebrary-banner.png' %}');
+                      background-repeat: no-repeat;
+                      background-size: cover;
+                      background-position-y: 45%;
+                      height: 220px;" class="py-3 position-relative rounded-4 overflow-hidden">
+            <div class="position-absolute media-banner-overlay"></div>
+        </div>
+        <div class="py-4">
+            <nav style="--bs-breadcrumb-divider: '>>';" aria-label="breadcrumb">
+                <ol class="breadcrumb fw-medium">
+                    <li class="breadcrumb-item">
+                        <a href="{% url 'main' %}">Главная</a>
+                    </li>
+                    <li class="breadcrumb-item" aria-current="page">
+                        <a href="{% url 'main' %}">Наука</a>
+                    </li>
+                    <li class="breadcrumb-item active" aria-current="page">
+                        <a href="{% url 'partners' %}">ЭБС | Библиотека ХГПУ</a>
+                    </li>
+                </ol>
+            </nav>
+            <h1 class="mb-5 fw-bold text-black">ЭБС | Библиотека ХГПУ</h1>
+            <div class="mb-5 d-flex align-items-center justify-content-between">
+                <div class="fs-5">Ученый совет ФГБОУ “Херсонский государственный педагогический университет” – постоянно
+                    действующий, коллегиальный выборный орган управления университета, осуществляющий общее руководство
+                    университетом в пределах полномочий, определенных законодательством Российской Федерации, уставом
+                    университета и Положением об ученом совете ХГПУ.</div>
+            </div>
+        </div>
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">Коротко о главном</div>
+        <div class="mb-4 text-black fw-bold fs-2">Что такое ЭБС и чем она полезна</div>
+        <div class="mb-4 fs-5">Электронно-библиотечная система - это цифровая платформа для чтения литературы в любое
+            время и в любом месте, где есть интернет. Вот что она даёт пользователям ХГПУ.</div>
+        <div class="mb-5 row row-sm-cols-1 g-4">
+            <div class="col">
+                <div class="py-5 px-5 d-flex flex-column gap-3 bg-gray rounded-4 h-100">
+                    <div>
+                        <img style="width: 65px;" src="{% static 'bootstrap/img/ebs-library/ebs-icon-1.svg' %}" alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Тысячи книг и журналов</div>
+                    <div>Учебники, пособия, монографии и научные периодические издания по всем направлениям подготовки
+                        университета.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="py-5 px-5 d-flex flex-column gap-3 bg-gray rounded-4 h-100">
+                    <div>
+                        <img style="width: 65px;" src="{% static 'bootstrap/img/ebs-library/ebs-icon-2.svg' %}" alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Для всего университетского сообщества</div>
+                    <div>Доступ открыт обучающимся, преподавателям и сотрудникам ХГПУ. Достаточно один раз пройти
+                        регистрацию.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="py-5 px-5 d-flex flex-column gap-3 bg-gray rounded-4 h-100">
+                    <div>
+                        <img style="width: 65px;" src="{% static 'bootstrap/img/ebs-library/ebs-icon-3.svg' %}" alt="">
+                    </div>
+                    <div class="fw-bold fs-5">С компьютера и телефона</div>
+                    <div>Читайте из корпусов университета и из дома. У платформ есть мобильные приложения и режим чтения
+                        офлайн.</div>
+                </div>
+            </div>
+        </div>
+        <div class="mb-3 text-uppercase text-ylw fw-bold">Быстрый старт</div>
+        <div class="mb-4 text-black fw-bold fs-2">Как получить доступ за три шага</div>
+        <div class="mb-4 fs-5">Общий сценарий одинаков для обеих платформ. Регистрация занимает несколько минут.</div>
+        <div class="mb-5 row row-sm-cols-1 g-3">
+            <div class="col">
+                <div class="d-flex flex-column gap-3 h-100">
+                    <div class="num-circle bg-dark-green fs-5 fw-bold text-white">1</div>
+                    <div class="fw-bold fs-5">Откройте платформу</div>
+                    <div>Перейдите на сайт нужной ЭБС и нажмите "Регистрация". В поле "Организация" выберите или
+                        введите: Херсонский государственный педагогический университет.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="d-flex flex-column gap-3 h-100">
+                    <div class="num-circle bg-dark-green fs-5 fw-bold text-white">2</div>
+                    <div class="fw-bold fs-5">Подтвердите почту</div>
+                    <div>Заполните короткую анкету. На Вашу электронную почту придёт письмо со ссылкой - перейдите по
+                        ней, чтобы активировать личный кабинет.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="d-flex flex-column gap-3 h-100">
+                    <div class="num-circle bg-dark-green fs-5 fw-bold text-white">3</div>
+                    <div class="fw-bold fs-5">Читайте и учитесь</div>
+                    <div>Войдите под своими логином и паролем. Ищите информационные источники по интересующей теметеме,
+                        добавляйте книги на полку и читайте онлайн или в приложении.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div style="background-color: #f9f9f9;" class="py-5">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Подключённые ресурсы</div>
+            <div class="mb-4 text-black fw-bold fs-2">Наши электронно-библиотечные системы</div>
+            <div class="mb-4 fs-5">Университет оформил подписки на две наиболее востребованные платформы.
+                Регистрируйтесь в
+                обеих - так вам будет доступен максимум литературы и иных информационных источников. Ниже, в отдельных
+                блоках, - пошаговые инструкции по регистрации для каждой платформы.</div>
+            <div class="row row-cols-1 row-cols-md-2 g-5">
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="{% static 'bootstrap\img\ebs-library\uwrite.png' %}" class="card-img-top" alt="...">
+                        <div class="px-4 card-body bg-gray">
+                            <div class="mb-2 text-uppercase text-dark-green fw-bold">Образовательная платформа</div>
+                            <div class="mb-2 text-black fw-bold fs-3">ЮРАЙТ</div>
+                            <div class="mb-3">Онлайн-ресурс и электронная библиотека для студентов и преподавателей:
+                                учебные курсы и учебники от ведущих вузов по всем направлениям подготовки,
+                                образовательные
+                                медиа, интерактивный фонд оценочных средств и конструктор гибких курсов для
+                                преподавателей.
+                            </div>
+                            <div class="d-flex align-items-center gap-3">
+                                <a href="https://urait.ru/"
+                                    class="px-4 py-2 d-inline-flex text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Перейти</a>
+                                <a href=""
+                                    class="px-4 py-2 d-inline-flex text-decoration-none text-dark-green fw-semibold border border-warning rounded-3 dark-green-link-hov">Инструкции
+                                    по регистрации</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="{% static 'bootstrap\img\ebs-library\lan.png' %}" class="card-img-top" alt="...">
+                        <div class="px-4 card-body bg-gray">
+                            <div class="mb-2 text-uppercase text-dark-green fw-bold">Электронно-библиотечная система
+                            </div>
+                            <div class="mb-2 text-black fw-bold fs-3">ЛАНЬ</div>
+                            <div class="mb-3">Электронная библиотека лицензионной учебной и профессиональной
+                                литературы: учебники, пособия, монографии и научные журналы. Доступна на сайте и в
+                                мобильных
+                                приложениях для iOS и Android, есть режим чтения офлайн и сервис невизуального чтения
+                                для
+                                незрячих пользователей2</div>
+                            <div class="d-flex align-items-center gap-3">
+                                <a href="https://e.lanbook.com/"
+                                    class="px-4 py-2 d-inline-flex text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Перейти</a>
+                                <a href=""
+                                    class="px-4 py-2 d-inline-flex text-decoration-none text-dark-green fw-semibold border border-warning rounded-3 dark-green-link-hov">Инструкции
+                                    по регистрации</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="py-5">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">регистрация</div>
+            <div class="mb-4 text-black fw-bold fs-2">Как зарегистрироваться в платформе "ЮРАЙТ"</div>
+            <div class="mb-4 fs-5">Процесс регистрации и входа в личный кабинет показан пошагово в видеоинструкции.
+                Кроме
+                этого, представляем инструкции, которые позволять быстрее сориентироваться в поиске нужной литературы.
+                Откройте нужный ролик и повторяйте действия за автором.</div>
+            <div class="mb-5 px-5 py-5 bg-beige rounded-4 border border-warning">
+                <div class="row">
+                    <div class="col-5"></div>
+                    <div class="col">
+                        <div class="text-uppercase text-ylw fw-bold">Коротко и по делу</div>
+                        <div class="mb-2 fw-bold text-aquamarine fw-bold fs-3">Видеоинструкции</div>
+                        <a href="https://vkvideo.ru/video-65985923_456241569"
+                            class="mb-3 px-4 py-3 d-flex align-items-center gap-3 text-decoration-none text-black bg-white border rounded-4"
+                            target="_blank">
+                            <img style="width: 65px;"
+                                src="{% static 'bootstrap/img/ebs-library/video-instruction-icon.svg' %}" alt="">
+                            <div>
+                                <div class="fw-bold fs-4">Общий поиск</div>
+                                <div>Быстро находим книгу или курс по названию и теме</div>
+                            </div>
+                        </a>
+                        <a href="https://vkvideo.ru/video-65985923_456241568"
+                            class="mb-3 px-4 py-3 d-flex align-items-center gap-3 text-decoration-none text-black bg-white border rounded-4"
+                            target="_blank">
+                            <img style="width: 65px;"
+                                src="{% static 'bootstrap/img/ebs-library/video-instruction-icon.svg' %}" alt="">
+                            <div>
+                                <div class="fw-bold fs-4">Расширенный поиск</div>
+                                <div>Фильтры по автору, году, дисциплине и типу издания</div>
+                            </div>
+                        </a>
+                        <a href="https://vkvideo.ru/@iurait/"
+                            class="px-4 py-3 d-flex align-items-center gap-3 text-decoration-none text-black bg-ylw border rounded-4"
+                            target="_blank">
+                            <img style="width: 65px;" class="bg-white rounded-3"
+                                src="{% static 'bootstrap/img/ebs-library/video-instruction-icon-VK.svg' %}" alt="">
+                            <div>
+                                <div class="fw-bold fs-4">Все видеоинструкции "ЮРАЙТ"</div>
+                                <div>Открыть плейлист ВКонтакте</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">регистрация</div>
+            <div class="mb-4 text-black fw-bold fs-2">Как получить доступ к ЭБС "ЛАНЬ"</div>
+            <div class="mb-4 fs-5">Для доступа к фондам "Лань" также нужна регистрация с привязкой к ХГПУ.</div>
+            <div class="mb-5 px-5 py-5 bg-beige rounded-4 border border-warning">
+                <div class="row">
+                    <div class="col-5"></div>
+                    <div class="col">
+                        <div class="text-uppercase text-ylw fw-bold">РЕГИСТРАЦИЯ · ПОШАГОВО</div>
+                        <div class="mb-2 fw-bold text-aquamarine fw-bold fs-4">Пошаговая инструкция для пользователей
+                            ХГПУ</div>
+                        <ol>
+                            <li><span class="fw-bold">Начало регистрации. </span>Перейдите на e.lanbook.com и нажмите
+                                "Зарегистрироваться"</li>
+                            <li><span class="fw-bold">Заполнение данных. </span>Внесите личные данные: ФИО, e-mail и
+                                статус в вузе - в форму регистрации.</li>
+                            <li><span class="fw-bold">Подтверждение почты. </span>Перейдите по ссылке из письма,
+                                полученного на указанный e-mail.</li>
+                            <li><span class="fw-bold">Подтверждение регистрации. </span>Продолжение регистрации нажмите
+                                "Далее".</li>
+                            <li><span class="fw-bold">Авторизация. </span>Войдите в личный кабинет по e-mail и паролю -
+                                нажмите "Войти".</li>
+                            <li><span class="fw-bold">Выбор организации. </span>В личном кабинете нажмите "Выбрать
+                                организацию".</li>
+                            <li><span class="fw-bold">Привязка к ХГПУ. </span>В поле ввода укажите "Херсонский
+                                государственный педагогический университет" и выберите вуз из списка.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+            <div class="py-5 d-flex gap-3">
+                <div class="w-25 flex-shrink-0">
+                    <div class="mb-4 text-ylw fw-bold fs-4">Вопрос - Ответ</div>
+                    <div class="fs-5">Ответы на часто задаваемые вопросы по вопросам регистрации и пользования ЭБС</div>
+                </div>
+                <div class="flex-grow-1">
+                    <details class="mb-2 details px-4 bg-gray rounded-4 border border-0" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <p class="fw-bold fs-5">Кто может пользоваться ЭБС?</p>
+                            <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon bg-dark-green text-white"></i>
+                        </summary>
+                        <div class="details-content fs-5">
+                            Все обучающиеся, преподаватели и сотрудники ХГПУ. Доступ бесплатный - университет оформил
+                            подписку. Нужно только один раз зарегистрироваться, указав ХГПУ как свою организацию.
+                        </div>
+                    </details>
+                    <details class="mb-2 details px-4 bg-gray rounded-4 border border-0" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <p class="fw-bold fs-5">Можно читать из дома?</p>
+                            <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon bg-dark-green text-white"></i>
+                        </summary>
+                        <div class="details-content fs-5">
+                            Да. После регистрации личный кабинет работает с любого устройства с интернетом. У ЭБС, к
+                            которым предоставляет доступ ХГПУ, есть мобильные приложения. Кроме этого, "Лань" позволяет
+                            скачивать книги для чтения офлайн.
+                        </div>
+                    </details>
+                    <details class="mb-2 details px-4 bg-gray rounded-4 border border-0" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <p class="fw-bold fs-5">Не приходит письмо подтверждения. Что делать?</p>
+                            <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon bg-dark-green text-white"></i>
+                        </summary>
+                        <div class="details-content fs-5">
+                            Проверьте папку "Спам" и правильность введённого адреса. Если письмо не пришло, повторите
+                            регистрацию или обратитесь в поддержку платформы: справка "Юрайта" или помощь "Лани". По
+                            вопросам доступа можно написать и в библиотеку ХГПУ.
+                        </div>
+                    </details>
+                    <details class="mb-2 details px-4 bg-gray rounded-4 border border-0" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <p class="fw-bold fs-5">В какой системе регистрироваться?</p>
+                            <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon bg-dark-green text-white"></i>
+                        </summary>
+                        <div class="details-content fs-5">
+                            Рекомендуем зарегистрироваться в обеих. Каталоги ЭБС "Юрайт" и "Лань" различаются, поэтому
+                            вместе они покрывают больше дисциплин и дают доступ к большему числу изданий.
+                        </div>
+                    </details>
+                </div>
+            </div>
+            <div class="mb-5 px-5 py-5 rounded-4 bg-ylw">
+                <div class="mb-4 d-flex align-items-start justify-content-between gap-3">
+                    <div>
+                        <div class="mb-4 fw-bold text-uppercase text-beige">поддержка</div>
+                        <div class="mb-4 fw-bold fs-1 text-black">
+                            Остались вопросы?
+                        </div>
+                        <div class="text-black fs-5">
+                            Если возникли трудности с регистрацией или поиском литературы - мы<br>поможем. Посмотрите видеоинструкции, обратитесь в научный отдел или<br>напишите нам.
+                        </div>
+                    </div>
+                    <div class="d-flex flex-column gap-3 align-items-center">
+                        <img style="max-width: 185px;" src="{% static 'bootstrap/img/ebs-library/QR-library.png' %}"
+                        alt="">
+                        <a href="https://max.ru/join/NeMsGcybW5rXpp2zYc9JDXVoAo00WYzklZ7gtl0jcaQ"
+                                    class="w-100 px-4 py-2 d-inline-flex justify-content-center gap-2 text-decoration-none text-white fw-medium bg-dark-green position-relative glare overflow-hidden rounded-3 white-link-hov">
+                                    <img style="width: 20px;" src="{% static 'bootstrap/img/ebs-library/max-icon-ylw-bg.svg' %}" alt="">Написать
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

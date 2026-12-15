@@ -1,0 +1,312 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Погорельский Андрей Николаевич{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="py-4">
+        <nav style="--bs-breadcrumb-divider: '>>';" aria-label="breadcrumb" class="mb-5">
+            <ol class="breadcrumb fw-medium">
+                <li class="breadcrumb-item">
+                    <a href="{% url 'main' %}">Главная</a>
+                </li>
+                <li class="breadcrumb-item" aria-current="page">
+                    <a href="{% url 'main' %}">Наука</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="{% url 'dis_consil' %}">Диссертационный совет ХГПУ</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="{% url 'dis_consil' 'dis_consil_anonse'  %}">Объявления о защите диссертаций</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="#">Погорельский Андрей Николаевич</a>
+                </li>
+            </ol>
+        </nav>
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">ДИССЕРТАЦИОННЫЙ СОВЕТ 33.2.033.01</div>
+        <div class="mb-3 text-black fw-bold fs-1">ПОГОРЕЛЬСКИЙ Андрей Николаевич</div>
+        <div class="mb-4 text-black fs-5">Дата размещения текста диссертации: <span class="fw-bold">03.03.2026</span>
+        </div>
+        <div class="p-3 d-flex align-items-center gap-3 bg-dark-green rounded-top-3 text-white fw-bold">
+            <img style="width: 28px;" src="{% static 'bootstrap/img/dis-consil/soiskatel-icon.svg' %}" alt="">
+            <div>Информация о соискателе</div>
+        </div>
+        <table style="table-layout: fixed; width: 100%; margin-bottom: 40px;">
+            <tbody>
+                <tr>
+                    <td class="p-3 bg-gray" style="width: 30%;">Тип диссертации</td>
+                    <td class="p-3 bg-gray fw-bold" style="width: 70%;">Кандидатская</td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-light">Фамилия, имя, отчество соискателя</td>
+                    <td class="p-3 bg-light fw-bold">Погорельский Андрей Николаевич</td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-gray">Название темы диссертации</td>
+                    <td class="p-3 bg-gray">
+                        <div class="d-flex flex gap-2 align-items-start">
+                            <div class="fw-bold">
+                                Развитие высшего образования в Херсонской области как историческом регионе России (ХХ – первая четверть ХХI вв.)
+                            </div>
+                            <div class="d-flex gap-2">
+                                <a href=""
+                                    class="px-3 py-2 d-inline-flex bg-ylw rounded-3 text-black text-decoration-none">Диссертация</a>
+                                <a href=""
+                                    class="px-3 py-2 d-inline-flex bg-ylw rounded-3 text-black text-decoration-none">Автореферат</a>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-light">Шифр научной специальности</td>
+                    <td class="p-3 bg-light fw-bold">5.8.1 Общая педагогика, история педагогики и образования</td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-gray">Отрасль науки</td>
+                    <td class="p-3 bg-gray fw-bold">Педагогические науки</td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-light">Шифр диссертационного совета</td>
+                    <td class="p-3 bg-light fw-bold">33.2.033.01</td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="p-3 d-flex align-items-center gap-3 bg-dark-green rounded-top-3 text-white fw-bold">
+            <img style="width: 28px;" src="{% static 'bootstrap/img/dis-consil/nauch-ruk-icon.svg' %}" alt="">
+            <div>Научный руководитель (консультант)</div>
+        </div>
+        <table style="table-layout: fixed; width: 100%; margin-bottom: 40px;">
+            <tbody>
+                <tr>
+                    <td class="p-3 bg-gray" style="width: 30%;">Фамилия, Имя, Отчество</td>
+                    <td class="p-3 bg-gray fw-bold" style="width: 70%;">Шушара Татьяна Викторовна</td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-light" style="width: 30%;">Организация, должность</td>
+                    <td class="p-3 bg-light fw-bold" style="width: 70%;">Херсонский государственный педагогический университет, проректор по научной и инновационной деятельности</td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-gray" style="width: 30%;">Ученая степень</td>
+                    <td class="p-3 bg-gray fw-bold" style="width: 70%;">Доктор педагогических наук</td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-light" style="width: 30%;">Ученое звание</td>
+                    <td class="p-3 bg-light fw-bold" style="width: 70%;">Доцент</td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-gray" style="width: 30%;">Отзыв</td>
+                    <td class="p-3 bg-gray" style="width: 30%;"><a href=""
+                            class="px-3 py-2 d-inline-flex bg-ylw rounded-3 text-black text-decoration-none dark-green-link-hov">Отзыв
+                            научного руководителя </a></td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="mb-5 d-flex gap-4">
+            <div class="d-flex flex-column align-items-center">
+                <div class="num-circle bg-ylw fs-4 fw-bold">1</div>
+                <div style="width: 1px; height: 100%; background-color: #c7c1c1;"></div>
+                <div class="ylw-dot"></div>
+            </div>
+            <div>
+                <div class="p-3 d-flex align-items-center gap-3 bg-dark-green rounded-top-3 text-white fw-bold">
+                    <div>Заседание совета о принятии к рассмотрению и назначении экспертной комиссии</div>
+                </div>
+                <table style="table-layout: fixed; width: 100%;">
+                    <tbody>
+                        <tr>
+                            <td class="p-3 bg-gray" style="width: 30%;">Дата заседания</td>
+                            <td class="p-3 bg-gray" style="width: 70%;">05.03.2026</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 bg-light" style="width: 30%;">Состав экспертной комиссии</td>
+                            <td class="p-3 bg-light" style="width: 70%;">
+                                <div>Доктор педагогических наук, профессор Редькина Людмила Ивановна</div>
+                                <div>Доктор педагогических наук, профессор Ромаева Наталья Борисовна</div>
+                                <div>Доктор педагогических наук, доцент Кривко Яна Петровна</div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 bg-gray" style="width: 30%;">Протокол</td>
+                            <td class="p-3 bg-gray" style="width: 30%;"><a href=""
+                                    class="px-3 py-2 d-inline-flex bg-ylw rounded-3 text-black text-decoration-none dark-green-link-hov">Протокол</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="mb-5 d-flex gap-4">
+            <div class="d-flex flex-column align-items-center">
+                <div class="num-circle bg-ylw fs-4 fw-bold">2</div>
+                <div style="width: 1px; height: 100%; background-color: #c7c1c1;"></div>
+                <div class="ylw-dot"></div>
+            </div>
+            <div>
+                <div class="p-3 d-flex align-items-center gap-3 bg-dark-green rounded-top-3 text-white fw-bold">
+                    <div>Заседание совета по приему диссертации к защите</div>
+                </div>
+                <table style="table-layout: fixed; width: 100%;">
+                    <tbody>
+                        <tr>
+                            <td class="p-3 bg-gray" style="width: 30%;">Дата заседания</td>
+                            <td class="p-3 bg-gray" style="width: 70%;">26.03.2026</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 bg-light" style="width: 30%;">Решение о приеме</td>
+                            <td class="p-3 bg-light" style="width: 70%;">
+                                Положительное решение о принятии к защите
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 bg-gray" style="width: 30%;">Протокол</td>
+                            <td class="p-3 bg-gray" style="width: 30%;"><a href=""
+                                    class="px-3 py-2 d-inline-flex bg-ylw rounded-3 text-black text-decoration-none dark-green-link-hov">Протокол</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 bg-light" style="width: 30%;">Заключение экспертной комиссии</td>
+                            <td class="p-3 bg-gray" style="width: 30%;"><a href=""
+                                    class="px-3 py-2 d-inline-flex bg-ylw rounded-3 text-black text-decoration-none dark-green-link-hov">Заключение</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="p-3 d-flex align-items-center gap-3 bg-dark-green rounded-top-3 text-white fw-bold">
+            <img style="width: 28px;" src="{% static 'bootstrap/img/dis-consil/organization-icon.svg' %}" alt="">
+            <div>Ведущая организация</div>
+        </div>
+        <div class="p-3 d-flex align-items-center gap-3 bg-gray">
+            <div>Федеральное государственное бюджетное образовательное учреждение высшего образования "Российский государственный педагогический университет им. А.И. Герцена" (г. Санкт-Петербург)</div>
+            <div><a href=""
+                    class="px-3 py-2 d-inline-flex bg-ylw rounded-3 text-black text-decoration-none dark-green-link-hov">Сведения</a>
+            </div>
+            <div>
+                <a href=""
+                    class="px-3 py-2 d-inline-flex bg-ylw rounded-3 text-black text-decoration-none dark-green-link-hov">Отзыв</a>
+            </div>
+        </div>
+        <table style="table-layout: fixed; width: 100%; margin-bottom: 40px;">
+            <tbody>
+                <tr>
+                    <td class="p-3 bg-light" style="width: 30%;">Фамилия, Имя, Отчество</td>
+                    <td class="p-3 bg-light" style="width: 70%;">Редькина Людмила Ивановна</td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-gray" style="width: 30%;">Почтовый адрес</td>
+                    <td class="p-3 bg-gray" style="width: 70%;">191186, Россия, Санкт-Петербург, набережная Мойки, 48</td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-light" style="width: 30%;">Телефон</td>
+                    <td class="p-3 bg-light" style="width: 70%;">+7 (812) 312-44-92</td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-gray" style="width: 30%;">E-mail</td>
+                    <td class="p-3 bg-gray" style="width: 70%;">mail@herzen.spb.ru</td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-light" style="width: 30%;">Сайт</td>
+                    <td class="p-3 bg-light" style="width: 30%;"><a href="https://www.herzen.spb.ru" target="_blank"
+                            class="d-inline-flex text-black text-decoration-none">https://www.herzen.spb.ru</a></td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="p-3 d-flex align-items-center gap-3 bg-dark-green rounded-top-3 text-white fw-bold">
+            <img style="width: 28px;" src="{% static 'bootstrap/img/dis-consil/opponents-icon.svg' %}" alt="">
+            <div>Оппоненты</div>
+        </div>
+        <table style="table-layout: fixed; width: 100%; margin-bottom: 40px;">
+            <tbody>
+                <tr>
+                    <td class="p-3 bg-gray fw-bold">Фамилия, Имя, Отчество</td>
+                    <td class="p-3 bg-gray fw-bold" colspan="3">Организация, должность</td>
+                    <td class="p-3 bg-gray fw-bold">Степень</td>
+                    <td class="p-3 bg-gray fw-bold">Звание</td>
+                    <td class="p-3 bg-gray fw-bold">Сведения</td>
+                    <td class="p-3 bg-gray fw-bold">Отзыв</td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-light fw-bold">Белозерцев Евгений Петрович</td>
+                    <td class="p-3 bg-light" colspan="3">Федеральное государственное бюджетное образовательное учреждение высшего образования «Воронежский государственный педагогический университет», профессор кафедры общей педагогики</td>
+                    <td class="p-3 bg-light">Доктор педагогических наук</td>
+                    <td class="p-3 bg-light">Профессор</td>
+                    <td class="p-3 bg-light"><a href=""
+                            class="px-3 py-2 d-inline-flex bg-ylw rounded-3 text-black text-decoration-none dark-green-link-hov">Сведения</a>
+                    </td>
+                    <td class="p-3 bg-light"><a href=""
+                            class="px-3 py-2 d-inline-flex bg-ylw rounded-3 text-black text-decoration-none dark-green-link-hov">Отзыв</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-gray fw-bold">Чекалева Надежда Викторовна</td>
+                    <td class="p-3 bg-gray" colspan="3">Федеральное государственное бюджетное образовательное учреждение высшего образования "Омский государственный педагогический университет", профессор кафедры педагогики, директор научного центра Российской академии образования на базе Омского государственного педагогического университета</td>
+                    <td class="p-3 bg-gray">Доктор педагогических наук</td>
+                    <td class="p-3 bg-gray">Профессор</td>
+                    <td class="p-3 bg-gray"><a href=""
+                            class="px-3 py-2 d-inline-flex bg-ylw rounded-3 text-black text-decoration-none dark-green-link-hov">Сведения</a>
+                    </td>
+                    <td class="p-3 bg-gray"><a href=""
+                            class="px-3 py-2 d-inline-flex bg-ylw rounded-3 text-black text-decoration-none dark-green-link-hov">Отзыв</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <div
+            class="mb-5 p-4 d-flex align-items-center justify-content-between bg-dark-green rounded-3 text-white fw-bold">
+            <div class="d-flex align-items-center gap-3">
+                <img style="width: 28px;" src="{% static 'bootstrap/img/dis-consil/otziv-icon.svg' %}" alt="">
+                <div>Отзывы, поступившие на диссертацию и автореферат</div>
+            </div>
+            <div>
+                <a href=""
+                    class="px-3 py-2 d-inline-flex bg-ylw rounded-3 text-black text-decoration-none dark-green-link-hov">Отзывы</a>
+            </div>
+        </div>
+        <div class="mb-5 d-flex gap-4">
+            <div class="d-flex flex-column align-items-center">
+                <div class="num-circle bg-ylw fs-4 fw-bold">3</div>
+                <div style="width: 1px; height: 100%; background-color: #c7c1c1;"></div>
+                <div class="ylw-dot"></div>
+            </div>
+            <div>
+                <div class="p-3 d-flex align-items-center gap-3 bg-dark-green rounded-top-3 text-white fw-bold">
+                    <div>Заседание совета по защите диссертации</div>
+                </div>
+                <table style="table-layout: fixed; width: 100%;">
+                    <tbody>
+                        <tr>
+                            <td class="p-3 bg-gray" style="width: 30%;">Результаты защиты</td>
+                            <td class="p-3 bg-gray" style="width: 70%;">Решением совета от 29.05.2026 г. (за – 10, против – нет, недействительных – нет) соискателю присуждена ученая степень КАНДИДАТА наук</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 bg-light" style="width: 30%;">Заключение диссертационного совета</td>
+                            <td class="p-3 bg-light" style="width: 30%;"><a href=""
+                                    class="px-3 py-2 d-inline-flex bg-ylw rounded-3 text-black text-decoration-none dark-green-link-hov">Заключение</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 bg-gray" style="width: 30%;">Протокол</td>
+                            <td class="p-3 bg-gray" style="width: 30%;"><a href=""
+                                    class="px-3 py-2 d-inline-flex bg-ylw rounded-3 text-black text-decoration-none dark-green-link-hov">Протокол</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <table style="table-layout: fixed; width: 100%; margin-bottom: 40px;" class="rounded-3 overflow-hidden">
+            <tbody>
+                <tr>
+                    <td class="p-3 fw-bold border-0 bg-ylw" style="width: 30%;">Дата и время защиты диссертации</td>
+                    <td class="p-3 fw-bold border-0 bg-ylw" style="width: 70%;">Место защиты диссертации</td>
+                </tr>
+                <tr>
+                    <td class="p-3 bg-gray fw-bold border-0" style="width: 30%;">29 мая 2026, 12:00</td>
+                    <td class="p-3 bg-gray fw-bold border-0" style="width: 70%;">298655, Республика Крым, г. Ялта, п.г.т. Ливадия, ул. Батурина, 44а</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

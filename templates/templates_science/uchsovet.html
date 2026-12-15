@@ -1,0 +1,181 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Ученый совет ХГПУ{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="py-4">
+        <nav style="--bs-breadcrumb-divider: '>>';" aria-label="breadcrumb">
+            <ol class="breadcrumb fw-medium">
+                <li class="breadcrumb-item">
+                    <a href="{% url 'main' %}">Главная</a>
+                </li>
+                <li class="breadcrumb-item" aria-current="page">
+                    <a href="{% url 'main' %}">Наука</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="{% url 'partners' %}">Ученый совет ХГПУ</a>
+                </li>
+            </ol>
+        </nav>
+        <h1 class="mb-5 fw-bold text-black">Ученый совет ХГПУ</h1>
+        <div class="mb-5 d-flex align-items-center justify-content-between">
+            <div class="fs-5">Ученый совет ФГБОУ “Херсонский государственный педагогический университет” – постоянно
+                действующий, коллегиальный выборный орган управления университета, осуществляющий общее руководство
+                университетом в пределах полномочий, определенных законодательством Российской Федерации, уставом
+                университета и Положением об ученом совете ХГПУ.</div>
+        </div>
+        <div class="mb-3 fw-bold fs-2">Состав</div>
+        <div class="mb-5 fs-5">Руководство и члены Ученого совета университета.</div>
+        <div class="mb-5 row row-cols-1 row-cols-md-3 g-5">
+            <div class="col">
+                <div class="h-100 d-flex flex-column align-items-center px-5 py-4 bg-ylw rounded-4">
+                    <img src="{% static 'bootstrap\img\uchsovet\uchsovet-team1.jpg' %}"
+                        style="width: 160px; height: 160px;"
+                        class="mb-2 border border-3 border-white rounded-circle object-fit-cover" alt="...">
+                    <div class="card-body text-center">
+                        <div class="mb-2 text-uppercase text-white fw-bold">председатель</div>
+                        <h5 class="mb-2 fw-bold">ШАШКОВА Нина Игоревна</h5>
+                        <div class="fw-medium mb-2">Ректор</div>
+                        <div class="fw-medium mb-2">Доктор экономических наук, профессор</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="h-100 d-flex flex-column align-items-center px-4 py-4 bg-ylw rounded-4">
+                    <img src="{% static 'bootstrap\img\uchsovet\uchsovet-team2.jpg' %}"
+                        style="width: 160px; height: 160px;"
+                        class="mb-2 border border-3 border-white rounded-circle object-fit-cover" alt="...">
+                    <div class="card-body text-center">
+                        <div class="mb-2 text-uppercase text-white fw-bold">заместитель председателя</div>
+                        <h5 class="mb-2 fw-bold">ШУШАРА Татьяна Викторовна</h5>
+                        <div class="fw-medium">Проректор по научной и инновационной деятельности</div>
+                        <div class="fw-medium mb-2">Доктор педагогических наук, доцент</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                    class="h-100 d-flex flex-column align-items-center px-4 py-4 bg-dark-gray rounded-4 border border-warning">
+                    <img src="{% static 'bootstrap\img\uchsovet\uchsovet-team3.jpg' %}"
+                        style="width: 160px; height: 160px;"
+                        class="mb-2 border border-3 border-warning rounded-circle object-fit-cover" alt="...">
+                    <div class="card-body text-center">
+                        <div class="mb-2 text-uppercase text-white fw-bold">Ученый секретарь</div>
+                        <h5 class="mb-2 fw-bold">БЕЗНОСЮК Екатерина Владимировна</h5>
+                        <div class="fw-medium">Кандидат педагогических наук, доцент</div>
+                        <a href="mailto:beznosukev@hgpurf.ru"
+                            class="fw-medium mb-2 text-aquamarine text-decoration-none">beznosukev@hgpurf.ru</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mb-5 px-4 py-4 bg-gray rounded-4 border border-warning fs-5">
+            <div class="mb-3 fw-bold fs-4">Другие члены Ученого совета</div>
+            <div>Избираются:</div>
+            <ul>
+                <li>конференцией работников и обучающихся из числа работников и обучающихся Университета путем тайного
+                    голосования</li>
+                <li>ученым советом университета из числа лиц, внесших существенный вклад в развитие образования, науки и
+                    (или) Университета (в случае избрания членов ученого совета университета в форме кооптации)</li>
+            </ul>
+            <div>Количество членов ученого совета университета определяется конференцией работников и обучающихся
+                университета.</div>
+        </div>
+        <div class="mb-3 fw-bold fs-2">Основные цели</div>
+        <div class="mb-5 fs-5">Направления, в которых Ученый совет осуществляет руководство университетом.</div>
+        <div class="mb-5 row row-cols-1 row-cols-md-2 g-4">
+            <div class="col">
+                <div class="h-100 d-flex align-items-start gap-3">
+                    <img src="{% static 'bootstrap\img\uchsovet\target1.svg' %}" style="width: 60px; height: 60px;"
+                        class="object-fit-cover" alt="...">
+                    <div>
+                        <h5 class="mb-2 fw-bold fs-4">Общее руководство</h5>
+                        <div class="fs-5">Общее руководство деятельностью университета.</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="h-100 d-flex align-items-start gap-3">
+                    <img src="{% static 'bootstrap\img\uchsovet\target2.svg' %}" style="width: 60px; height: 60px;"
+                        class="object-fit-cover" alt="...">
+                    <div>
+                        <h5 class="mb-2 fw-bold fs-4">Стратегия развития</h5>
+                        <div class="fs-5">Определение стратегии развития университета, его подразделений и филиалов.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="h-100 d-flex align-items-start gap-3">
+                    <img src="{% static 'bootstrap\img\uchsovet\target3.svg' %}" style="width: 60px; height: 60px;"
+                        class="object-fit-cover" alt="...">
+                    <div>
+                        <h5 class="mb-2 fw-bold fs-4">Целостность деятельности</h5>
+                        <div class="fs-5">Нормативный механизм сохранения текущей и перспективной деятельности -
+                            образовательной и научной, качественной подготовки специалистов, наращивания ресурсов.</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="h-100 d-flex align-items-start gap-3">
+                    <img src="{% static 'bootstrap\img\uchsovet\target4.svg' %}" style="width: 60px; height: 60px;"
+                        class="object-fit-cover" alt="...">
+                    <div>
+                        <h5 class="mb-2 fw-bold fs-4">Защита прав</h5>
+                        <div class="fs-5">Создание условий для осуществления и защиты прав обучающихся и работников
+                            университета.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="py-5 border-top border-bottom border-warning">
+            <div class="mb-3 fw-bold fs-2">Деятельность</div>
+            <div class="mb-5 fs-5">Порядок работы Ученого совета определяется Положением, утвержденным приказом ректора.
+            </div>
+            <div class="mb-5 row g-4">
+                <div class="col-md-4">
+                    <div class="py-5 px-5 bg-ylw rounded-4 text-center text-black">
+                        <div class="mb-2 fw-bold fs-1">5 лет</div>
+                        <div class="fs-5">Срок полномочий Ученого совета университета</div>
+                    </div>
+                </div>
+                <div class="col fs-5">
+                    <div class="mb-2 d-flex align-items-start gap-3">
+                        <img style="width: 40px;" src="{% static 'bootstrap/img/uchsovet/checked-icon.svg' %}" alt="">
+                        <div>Заседания проходят на принципах коллективного свободного обсуждения и решения вопросов.
+                        </div>
+                    </div>
+                    <div class="mb-2 d-flex align-items-start gap-3">
+                        <img style="width: 40px;" src="{% static 'bootstrap/img/uchsovet/checked-icon.svg' %}" alt="">
+                        <div>Совет формирует планы работы с учётом предложений органов управления, структурных
+                            подразделений и филиалов.</div>
+                    </div>
+                    <div class="mb-2 d-flex align-items-start gap-3">
+                        <img style="width: 40px;" src="{% static 'bootstrap/img/uchsovet/checked-icon.svg' %}" alt="">
+                        <div>Решения оформляются протоколом.</div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3">
+                        <img style="width: 40px;" src="{% static 'bootstrap/img/uchsovet/checked-icon.svg' %}" alt="">
+                        <div>В условиях деятельности ФГБОУ ВО ”ХГПУ” в дистанционном
+                            формате, установленном приказом ректора, заседания ученого
+                            совета могут проводиться в очной форме, режиме
+                            видеоконференции или в заочной форме, а принятие решений
+                            (открытое или тайное) – с использованием средств системы
+                            видеоконференцсвязи, используемой на данном заседании
+                            ученого совета.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="py-5">
+            <div class="mb-4 text-uppercase fw-bold fs-4 text-aquamarine">ДОКУМЕНТЫ</div>
+            <ul>
+                <li><a href="https://cloud.hgpurf.ru/index.php/s/mQHtjrKafa5WZaT" target="_blank"
+                        class="text-black text-decoration-none fs-5">Положение об ученом совете ФГБОУ ВО “Херсонский
+                        государственный педагогический университет” (утверждено приказом ФГБОУ ВО “ХГПУ” №149/3-Э от 28
+                        августа 2023 года)</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+{% endblock %}

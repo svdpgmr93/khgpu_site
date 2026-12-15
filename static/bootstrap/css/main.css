@@ -2571,3 +2571,164 @@ a:hover .traslating-card {
     background-color: #ffffff;
     border-radius: 50%;
 }
+
+.text-violet {
+    color: #5c1e80;
+}
+
+.bg-violet {
+    background-color: #5c1e80;
+}
+
+.bg-violet-hov:hover {
+    background-color: #5c1e80 !important;
+    color: #ffffff !important;
+}
+
+#teatr_grani_carousel .owl-nav {
+    display: flex !important;
+    gap: 5px;
+    position: absolute;
+    right: 0;
+    top: -5%
+}
+
+.dark-green-link-hov:hover {
+    background-color: #123F4C !important;
+    color: #ffffff !important;
+}
+
+.white-link-hov:hover {
+    background-color: #ffffff !important;
+    color: #123F4C !important;
+}
+
+.text-dark-green {
+    color: #123F4C;
+}
+
+.bg-dark-green {
+    background-color: #123F4C;
+}
+
+.text-aquamarine {
+    color: #00546b;
+}
+
+.text-grey {
+    color: #cdc5c5;
+}
+
+#table-rao thead tr:first-child th:first-child,
+#table-rao thead tr:first-child td:first-child {
+  border-top-left-radius: 12px;
+}
+
+#table-rao thead tr:first-child th:last-child,
+#table-rao thead tr:first-child td:last-child {
+  border-top-right-radius: 12px;
+}
+
+.border-dark-green {
+    border-color: #123F4C !important;
+}
+
+/* страница совета молодых ученых */
+.video-wrapper {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  position: relative;
+  min-height: 400px;
+}
+
+.white-link-hov:hover img {
+  filter: invert(1);
+}
+
+/* страница студлаб */
+
+.link-hov-trans:hover{
+    background: rgba(255, 255, 255, .14) !important;
+    border-color: #ffbf31;
+    transform: translateX(4px);
+}
+
+
+/* страница квантум */
+
+@keyframes kvhSpin {
+  100% {
+    transform: rotate(340deg) scaleY(.95);
+  }
+}
+
+.quantum-orbit {
+    position: absolute;
+    inset: 15%;
+    border: 2px solid rgba(18, 63, 76, .18);
+    border-radius: 50%;
+    transform: rotate(-20deg) scaleY(.95);
+}
+
+.o1 {
+    animation: kvhSpin 30s linear infinite;
+}
+
+.o2 {
+    transform: rotate(30deg) scaleY(.95);
+    border-color: rgba(255, 191, 49, .55);
+}
+
+.quantum-dot {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #ffbf31;
+    box-shadow: 0 0 0 6px rgba(255, 191, 49, .2);
+}
+
+.qd-1 {
+    left: 15%;
+    top: 58%;
+}
+
+.qd-2 {
+    right: 17%;
+    top: 20%;
+}
+
+.qd-3 {
+    left: 55%;
+    bottom: -15%;
+    background: #123f4c;
+    box-shadow: 0 0 0 6px rgba(18, 63, 76, .12);
+}
+
+.border-left-green {
+    border-left: 8px solid #123f4c;
+}
+
+#man_carousel .owl-nav {
+    display: flex !important;
+    gap: 5px;
+    position: absolute;
+    right: 0;
+    top: -20%;
+}
+
+#man_news_carousel .owl-nav {
+    display: flex !important;
+    gap: 5px;
+    position: absolute;
+    right: 0;
+    top: -20%;
+}
+
+.bg-light-gray {
+    background-color: #fafafa;
+}
+
+.fs-36 {
+    font-size: 36px;
+}

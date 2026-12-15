@@ -1,0 +1,676 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}МАН ХГПУ{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="py-5">
+        <nav style="--bs-breadcrumb-divider: '>>';" aria-label="breadcrumb">
+            <ol class="breadcrumb fw-medium">
+                <li class="breadcrumb-item">
+                    <a href="{% url 'main' %}">Главная</a>
+                </li>
+                <li class="breadcrumb-item" aria-current="page">
+                    <a href="{% url 'main' %}">Наука</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="#">Малая академия наук ХГПУ</a>
+                </li>
+            </ol>
+        </nav>
+        <div class="mb-5 d-flex align-items-center gap-3">
+            <div class="w-50">
+                <div class="mb-2 text-uppercase text-dark-green fw-bold">ПЕРВЫЕ ШАГИ В НАУКЕ</div>
+                <div class="mb-3 fw-bold fs-1 lh-1">Малая академия<br>наук ХГПУ</div>
+                <div class="mb-3 fs-5">Помогаем школьникам, студентам и молодым учёным Херсонской области заниматься
+                    исследованиями и проектами: от выбора темы до выступления на региональных и федеральных конкурсах.
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#"
+                        class="px-4 py-2 d-inline-flex text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">Стать
+                        участником</a>
+                    <a href=""
+                        class="px-4 py-2 d-inline-flex text-decoration-none text-dark-green fw-semibold border border-dark-green rounded-3 dark-green-link-hov">8
+                        направлений</a>
+                </div>
+            </div>
+            <div class="w-50">
+                <div class="text-center position-relative">
+                    <img class="w-100 object-fit-cover rounded-4" src="{% static 'bootstrap/img/man/man-banner.png' %}"
+                        alt="">
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <div class="h-100 d-flex rounded-4 bg-gray overflow-hidden">
+                    <div style="width: 10px;" class="bg-ylw"></div>
+                    <div class="px-4 py-4">
+                        <div class="mb-2 text-black fw-bold fs-4">8</div>
+                        <div class="text-black">научных направлений</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="h-100 d-flex rounded-4 bg-gray overflow-hidden">
+                    <div style="width: 10px;" class="bg-ylw"></div>
+                    <div class="px-4 py-4">
+                        <div class="mb-2 text-black fw-bold fs-4">22</div>
+                        <div class="text-black">профильные секции</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="h-100 d-flex rounded-4 bg-dark-gray overflow-hidden">
+                    <div style="width: 10px;" class="bg-ylw"></div>
+                    <div class="px-4 py-4">
+                        <div class="mb-2 text-black fw-bold fs-4">с 6 лет</div>
+                        <div class="text-black">принимаем в члены МАН</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="h-100 d-flex rounded-4 bg-dark-green overflow-hidden">
+                    <div style="width: 10px;" class="bg-ylw"></div>
+                    <div class="px-4 py-3">
+                        <div class="d-flex">
+                            <div class="text-white fw-bold fs-5 lh-1">Херсонская область</div>
+                            <img style="max-width: 35px;" src="{% static 'bootstrap/img/man/kherson-gerb.png' %}"
+                                alt="">
+                        </div>
+                        <div class="text-white">региональная площадка МАН ХГПУ</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-gray">
+    <div class="container">
+        <div class="mb-2 text-uppercase text-dark-green fw-bold">О ПРОЕКТе</div>
+        <div class="mb-3 fw-bold fs-1 lh-1">Что такое МАН ХГПУ</div>
+        <div class="mb-5 fs-5">Малая академия наук при ФГБОУ ВО "Херсонский государственный педагогический университет"
+            - МАН ХГПУ - является региональной площадкой для поддержки и развития научно-исследовательской и проектной
+            деятельности детей и молодёжи. На её базе проходят образовательные и научно-методические мероприятия для
+            педагогов, просветительские встречи для школьников и родителей. МАН ХГПУ формирует кадровый научный резерв
+            региона и помогает применять результаты исследований в экономике и социальной сфере Херсонской области.
+        </div>
+        <div class="row row-cols-3 g-5">
+            <div class="col">
+                <div class="h-100 px-5 py-5 d-flex flex-column align-items-start gap-3 bg-white rounded-4 shadow">
+                    <img style="width: 50px;" src="{% static 'bootstrap/img/man/man-icon1.svg' %}" alt="">
+                    <div class="fw-bold fs-5">Условия для науки</div>
+                    <div>Лаборатории, библиотека и преподаватели университета - для исследований школьников и студентов.
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="h-100 px-5 py-5 d-flex flex-column align-items-start gap-3 bg-white rounded-4 shadow">
+                    <img style="width: 50px;" src="{% static 'bootstrap/img/man/man-icon2.svg' %}" alt="">
+                    <div class="fw-bold fs-5">Сопровождение талантов</div>
+                    <div>Научный руководитель помогает пройти путь от идеи до готовой работы.
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="h-100 px-5 py-5 d-flex flex-column align-items-start gap-3 bg-white rounded-4 shadow">
+                    <img style="width: 50px;" src="{% static 'bootstrap/img/man/man-icon3.svg' %}" alt="">
+                    <div class="fw-bold fs-5">Помощь с проектами</div>
+                    <div>Консультации по оформлению и реализации исследовательских и прикладных проектов.
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="h-100 px-5 py-5 d-flex flex-column align-items-start gap-3 bg-white rounded-4 shadow">
+                    <img style="width: 50px;" src="{% static 'bootstrap/img/man/man-icon4.svg' %}" alt="">
+                    <div class="fw-bold fs-5">Выход на конкурсы</div>
+                    <div>Представление результатов на региональном и федеральном уровнях.
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="h-100 px-5 py-5 d-flex flex-column align-items-start gap-3 bg-white rounded-4 shadow">
+                    <img style="width: 50px;" src="{% static 'bootstrap/img/man/man-icon5.svg' %}" alt="">
+                    <div class="fw-bold fs-5">Встречи с профессионалами</div>
+                    <div>Общение с учёными и практиками из разных отраслей экономики.
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <img style="max-height: 300px;" class="w-100 object-fit-cover rounded-4"
+                    src="{% static 'bootstrap/img/stud_lab/lab-1.png' %}" alt="">
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container">
+        <div class="mb-2 text-uppercase text-ylw fw-bold">УЧАСТНИКИ</div>
+        <div class="mb-3 fw-bold fs-1 lh-1">Для кого Малая академия наук ХГПУ</div>
+        <div class="mb-5 fs-5">Малая академия наук ХГПУ объединяет школьников и студентов, которые хотят заниматься
+            исследованиями и проектами. В деятельности академии участвуют также молодые учёные и преподаватели.</div>
+        <div class="row row-cols-1 row-cols-lg-4 g-4">
+            <div class="col">
+                <div class="d-flex flex-column h-100 rounded-4 overflow-hidden border">
+                    <img style="max-height: 205px;" src="{% static 'bootstrap/img/man/participant1.png' %}"
+                        class="card-img-top" alt="...">
+                    <div class="px-4 py-4 border-top border-warning border-4">
+                        <p class="mb-2 text-uppercase text-dark-green fw-bold">участники</p>
+                        <h4 class="fw-bold fs-5">Школьники и дети старшего дошкольно возраста</h4>
+                        <p>Первые исследования, проекты и выступления на конференциях под руководством
+                            преподавателей ХГПУ.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="d-flex flex-column h-100 rounded-4 overflow-hidden border">
+                    <img style="max-height: 205px;" src="{% static 'bootstrap/img/man/participant2.png' %}"
+                        class="card-img-top" alt="...">
+                    <div class="px-4 py-4 border-top border-warning border-4">
+                        <p class="mb-2 text-uppercase text-dark-green fw-bold">участники</p>
+                        <h4 class="fw-bold fs-5">Студенты</h4>
+                        <p>Студенты учебных заведений Херсонской области: научная работа, проекты,
+                            наставничество над школьниками.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="d-flex flex-column h-100 rounded-4 overflow-hidden border">
+                    <img style="max-height: 205px;" src="{% static 'bootstrap/img/man/participant3.png' %}"
+                        class="card-img-top" alt="...">
+                    <div class="px-4 py-4 border-top border-warning border-4">
+                        <p class="mb-2 text-uppercase text-dark-green fw-bold">участники</p>
+                        <h4 class="fw-bold fs-5">Молодые учёные и преподаватели</h4>
+                        <p>Все, кто интересуется научно-исследовательской и проектной деятельностью и готов
+                            делиться опытом.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="d-flex flex-column h-100 rounded-4 overflow-hidden border bg-dark-green">
+                    <img style="max-height: 205px;" src="{% static 'bootstrap/img/man/participant4.png' %}"
+                        class="card-img-top" alt="...">
+                    <div class="px-4 py-4 border-top border-warning border-4 text-white">
+                        <p class="mb-2 text-uppercase text-ylw fw-bold">Мероприятия</p>
+                        <h4 class="fw-bold fs-5">Педагоги и родители</h4>
+                        <p>Научно-методические мероприятия для педагогических работников и просветительские встречи для
+                            детей и их родителей (законных представителей).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-beige">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">КАК ПРИСОЕДИНИТЬСЯ</div>
+        <div class="mb-4 text-black fw-bold fs-2">Путь участника МАН ХГПУ</div>
+        <div class="mb-4 fs-5">Пошаговый алгоритм отражает логическую траекторию пути школьника или студента в науку.
+            Четыре этапа - от выбора направления до презентации результатов - делают участие в МАН ХГПУ понятным и
+            доступным.</div>
+        <div class="row row-sm-cols-1 gx-5">
+            <div class="col">
+                <div class="d-flex flex-column gap-3 h-100">
+                    <div class="num-circle bg-dark-green fs-5 fw-bold text-white">1</div>
+                    <div class="fw-bold fs-5">Выберите направление</div>
+                    <div>Определите область, которая вам интересна, - из восьми направлений МАН ХГПУ.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="d-flex flex-column gap-3 h-100">
+                    <div class="num-circle bg-dark-green fs-5 fw-bold text-white">2</div>
+                    <div class="fw-bold fs-5">Свяжитесь с кураторами</div>
+                    <div>Напишите на hgpuman@yandex.ru: укажите ФИО, класс или курс, учебное заведение и направление.
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="d-flex flex-column gap-3 h-100">
+                    <div class="num-circle bg-dark-green fs-5 fw-bold text-white">3</div>
+                    <div class="fw-bold fs-5">Начните исследование</div>
+                    <div>Вместе с научным руководителем из института ХГПУ выберите тему и составьте план работы.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="d-flex flex-column gap-3 h-100">
+                    <div class="num-circle bg-dark-green fs-5 fw-bold text-white">4</div>
+                    <div class="fw-bold fs-5">Представьте результат</div>
+                    <div>Выступите на конференции или конкурсе регионального и федерального уровня.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container">
+        <div class="mb-5 px-5 py-4 rounded-4 bg-ylw position-relative">
+            <div class="mb-2 d-flex align-items-start gap-3">
+                <div>
+                    <div class="mb-2 fw-bold text-beige">Присоединяйтесь</div>
+                    <div class="mb-2 fw-bold fs-3 text-black">
+                        Откройте для себя мир науки вместе с МАН ХГПУ
+                    </div>
+                    <div class="w-75 text-black fs-5">
+                        Сообщество МАН ХГПУ в ВК - это оперативные новости, события и материалы для активных участников
+                        Малой академии наук ХГПУ.
+                    </div>
+                </div>
+                <div class="d-flex align-items-center justify-content-center bg-white rounded-circle">
+                    <img style="max-width: 150px; max-height: 150px;" class="object-fit-cover"
+                        src="{% static 'bootstrap/img/man/man-logo.png' %}" alt="">
+                </div>
+            </div>
+            <div style="bottom: 20%; right: 15%;" class="d-flex flex-column gap-3 align-items-center position-absolute">
+                <a href="https://max.ru/join/NeMsGcybW5rXpp2zYc9JDXVoAo00WYzklZ7gtl0jcaQ"
+                    class="w-100 px-5 py-3 d-inline-flex justify-content-center gap-2 text-decoration-none text-white fw-medium bg-dark-green position-relative glare overflow-hidden rounded-3 white-link-hov">
+                    <img style="width: 25px;" src="{% static 'bootstrap/img/icons/VK_Logo_White.png' %}"
+                        alt="">Присоединиться
+                </a>
+            </div>
+        </div>
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">Возможности для исследования</div>
+        <div class="mb-4 text-black fw-bold fs-2">Основные направления работы МАН ХГПУ</div>
+        <div class="mb-4 fs-5 text-black">Направления раскрываются через секции, связаны с профилями деятельности
+            институтов и
+            охватывают широкий круг научных интересов. Нажмите на строку, чтобы увидеть тематику исследований и получить
+            возможность присоединиться к чату секции, кликнув по названию секции.</div>
+        <div class="row">
+            <div class="col">
+                <div class="my-accordion mb-0">
+                    <details class="details border-top" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <div>
+                                <p class="mb-2 fw-bold fs-5 text-black">
+                                    1. Направление “Естествознание”
+                                </p>
+                                <p class="fs-6 opacity-75">
+                                    Институт естествознания, физической культуры и спорта
+                                </p>
+                            </div>
+                            <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img
+                                    style="width: 24px;" src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}"
+                                    alt=""></div>
+                        </summary>
+                        <div class="details-content">
+                            <ul>
+                                <li>Секция “Биология”</li>
+                                <li>Секция “Химия”</li>
+                                <li>Секция “Экология”</li>
+                                <li>Секция "География"</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <details class="details border-top" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <div>
+                                <p class="mb-2 fw-bold fs-5 text-black">
+                                    2. Направление “Физическая культура”
+                                </p>
+                                <p class="fs-6 opacity-75">
+                                    Институт естествознания, физической культуры и спорта
+                                </p>
+                            </div>
+                            <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img
+                                    style="width: 24px;" src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}"
+                                    alt=""></div>
+                        </summary>
+                        <div class="details-content">
+                            <ul>
+                                <li>Секция “История и теория физической культуры и спорта”</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <details class="details border-top" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <div>
+                                <p class="mb-2 fw-bold fs-5 text-black">
+                                    3. Направление “Информационные технологии, математика и физика”
+                                </p>
+                                <p class="fs-6 opacity-75">
+                                    Институт информационных технологий
+                                </p>
+                            </div>
+                            <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img
+                                    style="width: 24px;" src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}"
+                                    alt=""></div>
+                        </summary>
+                        <div class="details-content">
+                            <ul>
+                                <li>Секция “Математика”</li>
+                                <li>Секция “Физика”</li>
+                                <li>Секция “Информатика”</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <details class="details border-top border-bottom" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <div>
+                                <p class="mb-2 fw-bold fs-5 text-black">
+                                    4. Направление “Культура и искусство”
+                                </p>
+                                <p class="fs-6 opacity-75">
+                                    Институт культуры и искусств
+                                </p>
+                            </div>
+                            <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img
+                                    style="width: 24px;" src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}"
+                                    alt=""></div>
+                        </summary>
+                        <div class="details-content">
+                            <ul>
+                                <li>Секция “Культура Херсонской области”</li>
+                                <li>Секция “Изобразительное искусство и дизайн”</li>
+                            </ul>
+                        </div>
+                    </details>
+                </div>
+            </div>
+            <div class="col">
+                <div class="my-accordion mb-0">
+                    <details class="details border-top" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <div>
+                                <p class="mb-2 fw-bold fs-5 text-black">
+                                    5. Направление “Педагогическое и специальное образование”
+                                </p>
+                                <p class="fs-6 opacity-75">
+                                    Институт педагогического и специального образования
+                                </p>
+                            </div>
+                            <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img
+                                    style="width: 24px;" src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}"
+                                    alt=""></div>
+                        </summary>
+                        <div class="details-content">
+                            <ul>
+                                <li>Секции для 3-4 классов: “Окружающий мир”, “Математика”, “Русский язык”, “Финансовая
+                                    грамотность”</li>
+                                <li>Секция “Технологии, профессии, производства”</li>
+                                <li>Секция “Инклюзивная культура и дефектология”</li>
+                                <li>Секция “Педагогика”</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <details class="details border-top" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <div>
+                                <p class="mb-2 fw-bold fs-5 text-black">
+                                    6. Направление “Психология”
+                                </p>
+                                <p class="fs-6 opacity-75">
+                                    Институт психологии
+                                </p>
+                            </div>
+                            <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img
+                                    style="width: 24px;" src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}"
+                                    alt=""></div>
+                        </summary>
+                        <div class="details-content">
+                            <ul>
+                                <li>Секция “Психология личности”</li>
+                                <li>Секция “Психология межличностных коммуникаций”</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <details class="details border-top" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <div>
+                                <p class="mb-2 fw-bold fs-5 text-black">
+                                    7. Направление “Управление и право”
+                                </p>
+                                <p class="fs-6 opacity-75">
+                                    Институт управления и права
+                                </p>
+                            </div>
+                            <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img
+                                    style="width: 24px;" src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}"
+                                    alt=""></div>
+                        </summary>
+                        <div class="details-content">
+                            <ul>
+                                <li>Секция “История Отечества и Херсонской области”</li>
+                                <li>Секция “Обществознание и право”</li>
+                                <li>Секция “Экономика и предпринимательство”</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <details class="details border-top border-bottom" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <div>
+                                <p class="mb-2 fw-bold fs-5 text-black">
+                                    8. Направление “Филология и социальные коммуникации”
+                                </p>
+                                <p class="fs-6 opacity-75">
+                                    Институт филологии и социальных коммуникаций
+                                </p>
+                            </div>
+                            <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img
+                                    style="width: 24px;" src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}"
+                                    alt=""></div>
+                        </summary>
+                        <div class="details-content">
+                            <ul>
+                                <li>Секция “Русский язык и литература”</li>
+                                <li>Секция “Журналистика”</li>
+                                <li>Секция “Лингвистика. Иностранные языки”</li>
+                            </ul>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-beige">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">Команда, задающая вектор развития проекта</div>
+        <div class="mb-4 text-black fw-bold fs-2">Руководство и поддержка на каждом этапе</div>
+        <div class="mb-4 fs-5 text-black">Обеспечение стратегического управления и организационной поддержки
+            деятельности Малой академии наук ХГПУ.</div>
+        <div class="px-5 py-4 w-100">
+            <div class="d-flex align-items-center gap-4 text-white">
+                <img src="{% static 'bootstrap\img\uchsovet\uchsovet-team1.jpg' %}" style="width: 130px; height: 130px;"
+                    class="border border-3 border-white rounded-circle object-fit-cover" alt="...">
+                <div>
+                    <div class="mb-3 fw-bold fs-4 lh-1">ШАШКОВА Нина Игоревна</div>
+                    <div class="mb-1 w-75">РЕКТОР • Доктор экономических наук, профессор</div>
+                </div>
+                <div class="px-4 py-2 align-self-center d-flex align-items-center flex-grow-1 bg-ylw rounded-4">
+                    <div class="flex-shrink-0">
+                        <img style="width: 70px;" src="{% static 'bootstrap/img/man/man-logo.png' %}" alt="">
+                    </div>
+                    <div class="fw-medium fs-5 text-black lh-1">
+                        Президент<br>Малой академии наук ХГПУ
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex gap-5">
+            <div class="w-100 d-flex bg-ylw rounded-4 overflow-hidden">
+                <div style="width: 10px;" class="bg-dark-green"></div>
+                <div class="px-4 py-4">
+                    <div class="mb-1 d-flex gap-4 text-black">
+                        <img src="{% static 'bootstrap\img\uchsovet\uchsovet-team2.jpg' %}"
+                            style="width: 130px; height: 130px;"
+                            class="mb-2 border border-3 border-white rounded-circle object-fit-cover" alt="...">
+                        <div>
+                            <div class="mb-1 text-uppercase fw-bold text-dark-green">Куратор проекта</div>
+                            <div class="mb-1 fw-bold fs-4 lh-1">ШУШАРА<br>Татьяна Викторовна</div>
+                            <div class="mb-1 w-75">Проректор по научной и инновационной деятельности</div>
+                            <div class="mb-1 text-dark-green opacity-75">Доктор педагогических наук, доцент</div>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-3 text-black">
+                        <div class="d-flex align-items-center gap-2">
+                            <img style="width: 25px;" src="{% static 'bootstrap/img/icons/envelope.svg' %}" alt="">
+                            <span>shusharatv@hgpurf.ru</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                            <img style="width: 25px;" src="{% static 'bootstrap/img/icons/phone-call.svg' %}" alt="">
+                            <span>+7 (978) 887-69-45</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="w-100 d-flex bg-ylw rounded-4 overflow-hidden">
+                <div style="width: 10px;" class="bg-dark-green"></div>
+                <div class="px-4 py-4">
+                    <div class="mb-1 d-flex gap-4 text-black">
+                        <img src="{% static 'bootstrap\img\quantum\anisimova.png' %}"
+                            style="width: 130px; height: 130px;"
+                            class="mb-2 border border-3 border-white rounded-circle object-fit-cover" alt="...">
+                        <div>
+                            <div class="mb-1 text-uppercase fw-bold text-dark-green">Куратор проекта</div>
+                            <div class="mb-1 fw-bold fs-4 lh-1">АНИСИМОВА<br>Людмила Васильевна</div>
+                            <div class="mb-1 w-75">Помощник проректора по научной и инновационной деятельности</div>
+                            <div class="mb-1 text-dark-green opacity-75">Кандидат педагогических наук, доцент</div>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-3 text-black">
+                        <div class="d-flex align-items-center gap-2">
+                            <img style="width: 25px;" src="{% static 'bootstrap/img/icons/envelope.svg' %}" alt="">
+                            <span>hgpuman@yandex.ru</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                            <img style="width: 25px;" src="{% static 'bootstrap/img/icons/phone-call.svg' %}" alt="">
+                            <span>+7 (978) 507-59-25</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-gray">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">Проекты МАН</div>
+        <div class="mb-4 text-black fw-bold fs-2">Проект "День в истории"</div>
+        <div class="mb-5 row row-cols-1 row-cols-md-2 gx-5">
+            <div class="col fs-5">
+                <div class="mb-3">Системный просветительский проект Малой академии наук ХГПУ, который формирует
+                    историческую память у молодёжи и входит в научно-просветительскую работу университета.</div>
+                <div class="ps-3 text-dark-green fw-semibold border-start border-warning border-5">Главная идея -
+                    показать науку живой частью повседневности: через конкретные даты и события истории России и
+                    Херсонской области.</div>
+            </div>
+            <div class="col px-5 py-4 border border-warning rounded-4 fs-5 bg-beige">
+                <div class="mb-3 fw-bold">Задачи проекта</div>
+                <div class="mb-2 d-flex align-items-start gap-3">
+                    <img style="width: 40px;" src="{% static 'bootstrap/img/uchsovet/checked-icon.svg' %}" alt="">
+                    <div>Формирование гражданской идентичности и патриотическое воспитание детей и молодёжи
+                    </div>
+                </div>
+                <div class="mb-2 d-flex align-items-start gap-3">
+                    <img style="width: 40px;" src="{% static 'bootstrap/img/uchsovet/checked-icon.svg' %}" alt="">
+                    <div>Популяризация исторического знания через исследовательскую деятельность</div>
+                </div>
+                <div class="mb-2 d-flex align-items-start gap-3">
+                    <img style="width: 40px;" src="{% static 'bootstrap/img/uchsovet/checked-icon.svg' %}" alt="">
+                    <div>Развитие умений научно-исследовательской работы</div>
+                </div>
+                <div class="d-flex align-items-start gap-3">
+                    <img style="width: 40px;" src="{% static 'bootstrap/img/uchsovet/checked-icon.svg' %}" alt="">
+                    <div>Интерес к научному познанию через интерактивные и внеучебные форматы</div>
+                </div>
+            </div>
+        </div>
+        <div class="fw-bold fs-4">Видеозаписи выпусков</div>
+        <div class="fs-5">Предлагаем вам вспомнить значимые события февраля, марта, апреля 2026</div>
+        <div class="position-relative">
+            <div id="man_carousel" class="py-4 owl-carousel">
+                <div class="position-relative h-100 rounded-4 overflow-hidden">
+                    <iframe width="100%" height="180px" allow="encrypted-media; fullscreen; picture-in-picture"
+                        src="{% static 'bootstrap/img/studlife/teatr-grani/video/1_Быть или не быть_.mp4' %}"
+                        id="#grani_vid_1"></iframe>
+                    <div style="
+                                        background-image: url('{% static 'bootstrap/img/man/vid-img-1.jpg' %}');
+                                        background-repeat: no-repeat;
+                                        background-size: cover;"
+                        class="w-100 h-100 position-absolute top-0 left-0 z-1 videoverlay">
+                    </div>
+                    <div class="media-banner-overlay opacity-25 z-2 videoverlay"></div>
+                    <div class="h-100 w-100 position-absolute z-3 top-0 left-0 py-5 px-5 videoverlay">
+                        <button class="btn-play bg-white"><i class="fa-solid fa-play fa-2xl"
+                                id="#granibtnPlay1"></i></button>
+                    </div>
+                </div>
+                <div class="position-relative h-100 rounded-4 overflow-hidden">
+                    <iframe width="100%" height="180px" allow="encrypted-media; fullscreen; picture-in-picture"
+                        src="{% static 'bootstrap/img/studlife/teatr-grani/video/1_Быть или не быть_.mp4' %}"
+                        id="#grani_vid_1"></iframe>
+                    <div style="
+                                        background-image: url('{% static 'bootstrap/img/man/vid-img-1.jpg' %}');
+                                        background-repeat: no-repeat;
+                                        background-size: cover;"
+                        class="w-100 h-100 position-absolute top-0 left-0 z-1 videoverlay">
+                    </div>
+                    <div class="media-banner-overlay opacity-25 z-2 videoverlay"></div>
+                    <div class="h-100 w-100 position-absolute z-3 top-0 left-0 py-5 px-5 videoverlay">
+                        <button class="btn-play bg-white"><i class="fa-solid fa-play fa-2xl"
+                                id="#granibtnPlay1"></i></button>
+                    </div>
+                </div>
+                <div class="position-relative h-100 rounded-4 overflow-hidden">
+                    <iframe width="100%" height="180px" allow="encrypted-media; fullscreen; picture-in-picture"
+                        src="{% static 'bootstrap/img/studlife/teatr-grani/video/1_Быть или не быть_.mp4' %}"
+                        id="#grani_vid_1"></iframe>
+                    <div style="
+                                        background-image: url('{% static 'bootstrap/img/man/vid-img-1.jpg' %}');
+                                        background-repeat: no-repeat;
+                                        background-size: cover;"
+                        class="w-100 h-100 position-absolute top-0 left-0 z-1 videoverlay">
+                    </div>
+                    <div class="media-banner-overlay opacity-25 z-2 videoverlay"></div>
+                    <div class="h-100 w-100 position-absolute z-3 top-0 left-0 py-5 px-5 videoverlay">
+                        <button class="btn-play bg-white"><i class="fa-solid fa-play fa-2xl"
+                                id="#granibtnPlay1"></i></button>
+                    </div>
+                </div>
+                <div class="position-relative h-100 rounded-4 overflow-hidden">
+                    <iframe width="100%" height="180px" allow="encrypted-media; fullscreen; picture-in-picture"
+                        src="{% static 'bootstrap/img/studlife/teatr-grani/video/1_Быть или не быть_.mp4' %}"
+                        id="#grani_vid_1"></iframe>
+                    <div style="
+                                        background-image: url('{% static 'bootstrap/img/man/vid-img-1.jpg' %}');
+                                        background-repeat: no-repeat;
+                                        background-size: cover;"
+                        class="w-100 h-100 position-absolute top-0 left-0 z-1 videoverlay">
+                    </div>
+                    <div class="media-banner-overlay opacity-25 z-2 videoverlay"></div>
+                    <div class="h-100 w-100 position-absolute z-3 top-0 left-0 py-5 px-5 videoverlay">
+                        <button class="btn-play bg-white"><i class="fa-solid fa-play fa-2xl"
+                                id="#granibtnPlay1"></i></button>
+                    </div>
+                </div>
+                <div class="position-relative h-100 rounded-4 overflow-hidden">
+                    <iframe width="100%" height="180px" allow="encrypted-media; fullscreen; picture-in-picture"
+                        src="{% static 'bootstrap/img/studlife/teatr-grani/video/1_Быть или не быть_.mp4' %}"
+                        id="#grani_vid_1"></iframe>
+                    <div style="
+                                        background-image: url('{% static 'bootstrap/img/man/vid-img-1.jpg' %}');
+                                        background-repeat: no-repeat;
+                                        background-size: cover;"
+                        class="w-100 h-100 position-absolute top-0 left-0 z-1 videoverlay">
+                    </div>
+                    <div class="media-banner-overlay opacity-25 z-2 videoverlay"></div>
+                    <div class="h-100 w-100 position-absolute z-3 top-0 left-0 py-5 px-5 videoverlay">
+                        <button class="btn-play bg-white"><i class="fa-solid fa-play fa-2xl"
+                                id="#granibtnPlay1"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container">
+        <div class="fw-bold fs-4">Видеозаписи выпусков</div>
+        <div class="fs-5">Предлагаем вам вспомнить значимые события февраля, марта, апреля 2026</div>
+        <div class="position-relative">
+            <div id="man_news_carousel" class="py-4 owl-carousel">
+                <div class="py-4 px-4 h-100 rounded-4 overflow-hidden bg-gray">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
