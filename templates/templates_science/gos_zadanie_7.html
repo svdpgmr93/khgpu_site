@@ -1,0 +1,249 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}
+Результаты НИР - 2025 (тема 3)
+{% endblock %}
+{% block content %}
+<main class="main">
+    <div class="py-4">
+        <div class="container">
+            <div class="py-4">
+                <nav style="--bs-breadcrumb-divider: '»'" aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="/">Главная</a></li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="#">Наука</a>
+                        </li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="{% url 'gos_zadanija' %}">Госзадания по науке ХГПУ</a>
+                        </li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="#">Результаты НИР - 2025 (тема 3)</a>
+                        </li>
+                    </ol>
+                </nav>
+            </div>
+            <div class="mb-5 px-5 py-5 bg-dark-green rounded-4 shadow">
+                <div class="row">
+                    <div class="col">
+                        <div class="mb-2 text-uppercase text-ylw fw-bold">Государственное задание · 2025 · Тема 03</div>
+                        <div class="mb-3 pe-3 fw-bold text-white fw-bold fs-3">Разработка модели формирования
+                            гражданской идентичности будущих педагогов новых регионов РФ средствами медиапедагогики
+                        </div>
+                        <div class="d-flex gap-3">
+                            <div class="px-3 py-1 d-inline-flex bg-ylw rounded-3 fw-medium">Заказчик: Минпросвещения
+                                России</div>
+                            <div class="px-3 py-1 d-inline-flex border border-warning rounded-3 fw-medium text-white">
+                                Гражданская идентичность и патриотизм</div>
+                        </div>
+                    </div>
+                    <div style="background-image: url('{% static 'bootstrap\img\gos_zadanija/gos-zadanie-7-bnr.jpg' %}');
+                        background-repeat: no-repeat;
+                        background-size: cover;
+                        background-position-x: 30%;
+                        overflow: hidden;
+                        border-radius: 15px" class="col-4">
+                    </div>
+                </div>
+            </div>
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">О теме</div>
+            <div class="mb-5 text-black fw-bold fs-2 lh-1">Цель и задачи</div>
+            <div class="mb-4 px-4 py-4 bg-ylw rounded-4 border-start border-5 border-dark-green">
+                <div class="mb-2 text-uppercase text-dark-green fw-bold">Цель исследования</div>
+                <div class="text-black">Разработать модель формирования гражданской идентичности будущих педагогов новых
+                    регионов Российской Федерации.</div>
+            </div>
+            <div class="mb-5 row row-cols-lg-2 g-4">
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            1</div>
+                        <div>Обосновать концептуальный подход к разработке модели формирования гражданской идентичности
+                            будущих педагогов новых регионов РФ средствами медиапедагогики.</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            2</div>
+                        <div>Провести комплексную оценку существующих процессов формирования гражданской идентичности
+                            будущих педагогов новых регионов РФ на основе специально разработанной мониторинговой
+                            программы.</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            3</div>
+                        <div>Предложить методологические принципы разработки модели формирования гражданской
+                            идентичности будущих педагогов новых регионов РФ средствами медиапедагогики.</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            4</div>
+                        <div>Провести процедуры проверки модели формирования гражданской идентичности будущих педагогов
+                            новых регионов РФ средствами медиапедагогики.</div>
+                    </div>
+                </div>
+                <div class="col w-100">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            5</div>
+                        <div>Разработать и апробировать программы обучающих семинаров/вебинаров и тематическое
+                            планирование консультаций для педагогов образовательных организаций высшего образования в
+                            рамках формирования гражданской идентичности будущих педагогов новых регионов РФ средствами
+                            медиапедагогики.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="py-5 bg-beige">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Научно-исследовательская работа</div>
+            <div class="mb-5 text-black fw-bold fs-2 lh-1">Руководство исследовательской группой</div>
+            <div class="mb-5 w-100 d-flex bg-dark-green rounded-4 overflow-hidden">
+                <div style="width: 10px;" class="bg-ylw"></div>
+                <div class="px-5 py-4 w-100">
+                    <div class="d-flex align-items-center justify-content-between gap-4 text-white">
+                        <div class="d-flex align-items-center gap-4">
+                            <img src="{% static 'bootstrap\img\gos_zadanija\shashkova.png' %}"
+                                style="width: 130px; height: 130px;"
+                                class="border border-3 border-warning rounded-circle object-fit-cover" alt="...">
+                            <div>
+                                <div class="mb-2 text-uppercase text-ylw fw-bold">Руководитель темы</div>
+                                <div class="mb-2 fw-bold fs-4 lh-1">ШАШКОВА Нина Игоревна</div>
+                                <div class="mb-1">Доктор экономических наук, профессор</div>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-column gap-2">
+                            <div class="px-4 py-3 d-inline-flex gap-2 bg-ylw rounded-3">
+                                <img style="width: 18px;" src="{% static 'bootstrap/img/icons/envelope.svg' %}" alt="">
+                                <div class="fw-medium text-black lh-1">
+                                    rector@hgpurf.ru
+                                </div>
+                            </div>
+                            <div class="px-4 py-3 d-inline-flex gap-2 bg-ylw rounded-3">
+                                <img style="width: 18px;" src="{% static 'bootstrap/img/icons/phone-call.svg' %}"
+                                    alt="">
+                                <div class="fw-medium text-black lh-1">
+                                    +7 (990) 140-21-00
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="py-5">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">РЕЗУЛЬТАТЫ</div>
+            <div class="mb-3 text-black fw-bold fs-2 lh-1">Практико-ориентированные результаты по теме НИР</div>
+            <div class="mb-3 px-3 py-3 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                <div class="p-2 text-white fw-bold bg-dark-green rounded-3 lh-1">Коллективная монография</div>
+                <div>Формирование гражданской идентичности будущих педагогов новых регионов Российской Федерации
+                    средствами медиапедагогики: теория, практика, опыт ХГПУ: Коллективная монография / Под науч. рук.
+                    Н.И. Шашковой; отв. ред. С.В. Ратовская. – Скадовск: ФГБОУ ВО "ХГПУ", 2025. – 396 с.</div>
+            </div>
+            <div class="mb-3 px-3 py-3 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                <div class="p-2 text-white fw-bold bg-dark-green rounded-3 lh-1">Пособие</div>
+                <div>Шашкова Н.И., Ратовская С.В. Медиапедагогика: от теории к воспитательной практике:
+                    учебно-методическое пособие для обучающихся педагогических направлений подготовки. – Скадовск: ФГБОУ
+                    ВО "ХГПУ", 2025. – 188 с.</div>
+            </div>
+            <div class="mb-3 px-3 py-3 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                <div class="p-2 text-white fw-bold bg-dark-green rounded-3 lh-1">Пособие</div>
+                <div>
+                    Практики кинопедагогики в контексте развития гражданской идентичности молодежи» : методическое
+                    пособие / Н. И. Шашкова, Е. Ю. Лукьянова, Е. А. Хисматуллина. – Скадовск: ФГБОУ ВО "ХГПУ", 2025. –
+                    192 с.</div>
+            </div>
+            <div class="mb-3 px-3 py-3 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                <div class="p-2 text-white fw-bold bg-dark-green rounded-3 lh-1">Методические материалы</div>
+                <div>
+                    Шашкова Н.И., Ратовская С.В. Формирование гражданской идентичности будущих педагогов: методические
+                    рекомендации для преподавателей и обучающихся педагогических направлений подготовки. – Скадовск:
+                    ФГБОУ ВО "ХГПУ", 2025. – 60 с.</div>
+            </div>
+            <div class="mb-3 px-3 py-3 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                <div class="p-2 text-white fw-bold bg-dark-green rounded-3 lh-1">Методические материалы</div>
+                <div>
+                    Шашкова Н.И., Ратовская С.В., Угаров А.В. Воспитание гражданственности: методические рекомендации
+                    для педагогов. – Скадовск: ФГБОУ ВО "ХГПУ", 2025. – 48 с.</div>
+            </div>
+            <div class="mb-3 px-3 py-3 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                <div class="p-2 text-white fw-bold bg-dark-green rounded-3 lh-1">Методические материалы</div>
+                <div>
+                    Попельчук Г.А., Блинова Г.А., Ратовская С.В. Диагностика гражданской идентичности личности: подходы,
+                    инструменты, интерпретация результатов: методические рекомендации. – Скадовск: ФГБОУ ВО "ХГПУ",
+                    2025. – 64 с.</div>
+            </div>
+            <div class="mb-3 px-3 py-3 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                <div class="p-2 text-white fw-bold bg-dark-green rounded-3 lh-1">Методические материалы</div>
+                <div>
+                    Ратовская С.В., Маркова Н.А. Видеоэссе как форма самопрезентации будущего педагога: методические
+                    рекомендации. – Скадовск: ФГБОУ ВО "ХГПУ", 2025. – 48 с.</div>
+            </div>
+            <div class="mb-3 px-3 py-3 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                <div class="p-2 text-white fw-bold bg-dark-green rounded-3 lh-1">Методические материалы</div>
+                <div>
+                    Разумов И. А. Слово, образ и гражданственность: методические рекомендации по использованию
+                    медиаресурсов для обучающихся УГСН 44.00.00 – Скадовск: ФГБОУ ВО "ХГПУ", 2025. – 52 с.</div>
+            </div>
+            <div class="mb-3 px-3 py-3 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                <div class="p-2 text-white fw-bold bg-dark-green rounded-3 lh-1">Методические материалы</div>
+                <div>
+                    Шашкова, Н.И. Методические рекомендации по социальному проектированию для работы со школьниками
+                    старших классов (в контексте медиапедагогики) / Шашкова Н. И., Лукьянова Е. Ю. – Скадовск: ФГБОУ ВО
+                    "ХГПУ", 2025. – 48 с.</div>
+            </div>
+        </div>
+    </div>
+    <div class="py-5 bg-gray">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Госзадание 2025</div>
+            <div class="mb-4 text-black fw-bold fs-2 lh-1">Другие темы года</div>
+            <div class="mb-4 row row-cols-lg-3">
+                <div class="col">
+                    <a href="{% url 'gos_zadanija' 'gos_zadanie_5' %}"
+                        class="h-100 px-4 py-4 d-flex flex-column gap-2 bg-dark-green rounded-4 text-decoration-none">
+                        <div class="fw-bold text-ylw">2025 · 01</div>
+                        <div class="fw-medium text-white">Научно-методическое обеспечение формирования готовности
+                            студентов к сопровождению детей с ОВЗ при дистанционном формате подготовки будущих
+                            педагогов-психологов</div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="{% url 'gos_zadanija' 'gos_zadanie_6' %}"
+                        class="h-100 px-4 py-4 d-flex flex-column gap-2 bg-dark-green rounded-4 text-decoration-none">
+                        <div class="fw-bold text-ylw">2025 · 02</div>
+                        <div class="fw-medium text-white">Разработка стратегии формирования кадрового потенциала через
+                            работу с одаренными детьми новых регионов в условиях вхождения в социально-экономическое
+                            пространство РФ</div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="{% url 'gos_zadanija' 'gos_zadanie_8' %}"
+                        class="h-100 px-4 py-4 d-flex flex-column gap-2 bg-dark-green rounded-4 text-decoration-none">
+                        <div class="fw-bold text-ylw">2025 · 04</div>
+                        <div class="fw-medium text-white">Формирование образного восприятия Героев новейшего времени у
+                            детей младшего школьного возраста</div>
+                    </a>
+                </div>
+            </div>
+            <a href="{% url 'gos_zadanija' %}"
+                class="px-4 py-3 d-inline-flex text-decoration-none text-dark-green fw-bold border border-2 border-dark-green rounded-4">
+                ← Все темы госзаданий
+            </a>
+        </div>
+    </div>
+</main>
+{% endblock %}

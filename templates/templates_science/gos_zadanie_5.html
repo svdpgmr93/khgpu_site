@@ -1,0 +1,344 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}
+Результаты НИР - 2025 (тема 1)
+{% endblock %}
+{% block content %}
+<main class="main">
+    <div class="py-4">
+        <div class="container">
+            <div class="py-4">
+                <nav style="--bs-breadcrumb-divider: '»'" aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="/">Главная</a></li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="#">Наука</a>
+                        </li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="{% url 'gos_zadanija' %}">Госзадания по науке ХГПУ</a>
+                        </li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="#">Результаты НИР - 2025 (тема 1)</a>
+                        </li>
+                    </ol>
+                </nav>
+            </div>
+            <div class="mb-5 px-5 py-5 bg-dark-green rounded-4 shadow">
+                <div class="row">
+                    <div class="col">
+                        <div class="mb-2 text-uppercase text-ylw fw-bold">Государственное задание · 2025 · Тема 01</div>
+                        <div class="mb-3 pe-3 fw-bold text-white fw-bold fs-3">Научно-методическое обеспечение
+                            формирования готовности студентов к сопровождению детей с ОВЗ при дистанционном формате
+                            подготовки будущих педагогов-психологов</div>
+                        <div class="d-flex gap-3">
+                            <div class="px-3 py-1 d-inline-flex bg-ylw rounded-3 fw-medium">Заказчик: Минпросвещения
+                                России</div>
+                            <div class="px-3 py-1 d-inline-flex border border-warning rounded-3 fw-medium text-white">
+                                Инклюзия</div>
+                        </div>
+                    </div>
+                    <div style="background-image: url('{% static 'bootstrap\img\gos_zadanija/gos-zadanie-5-bnr.png' %}');
+                        background-repeat: no-repeat;
+                        background-size: cover;
+                        background-position-x: 30%;
+                        overflow: hidden;
+                        border-radius: 15px" class="col-4">
+                    </div>
+                </div>
+            </div>
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">О теме</div>
+            <div class="mb-5 text-black fw-bold fs-2 lh-1">Цель и задачи</div>
+            <div class="mb-4 px-4 py-4 bg-ylw rounded-4 border-start border-5 border-dark-green">
+                <div class="mb-2 text-uppercase text-dark-green fw-bold">Цель исследования</div>
+                <div class="text-black">Обоснование теоретико-методологических основ и разработка научно-методического
+                    обеспечения подготовки будущих педагогов-психологов к сопровождению детей с ОВЗ при дистанционном
+                    формате обучения.</div>
+            </div>
+            <div class="mb-5 row row-cols-lg-2 g-4">
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            1</div>
+                        <div>Проанализировать существующие подходы и технологии формирования готовности будущих
+                            педагогов-психологов к сопровождению детей с ОВЗ.</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            2</div>
+                        <div>Обосновать организационно-функциональную модель профориентационной работы педагогов
+                            естественно-научного цикла с учётом социально-экономических условий Херсонской области.
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            3</div>
+                        <div>Составить учебно-методический комплект средств для профориентации педагогами
+                            естественно-научного цикла во внеурочной деятельности с учётом социально-экономических
+                            условий Херсонской области.</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            4</div>
+                        <div>Подготовить методические рекомендации по научно-методическому сопровождению педагогов
+                            естественно-научного цикла к профориентационной работе с учётом социально-экономических
+                            условий Херсонской области.</div>
+                    </div>
+                </div>
+                <div class="col w-100">
+                    <div class="h-100 p-4 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                        <div
+                            class="px-3 py-2 d-flex align-items-center justify-content-center bg-ylw rounded-3 flex-shrink-0 text-dark-green fw-bold lh-1">
+                            5</div>
+                        <div>Подготовить методические рекомендации по наполнению и реализации научно-методического
+                            обеспечения формирования готовности студентов к сопровождению детей с ОВЗ при дистанционном
+                            формате подготовки будущих педагогов-психологов.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="py-5 bg-beige">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Научно-исследовательская работа</div>
+            <div class="mb-5 text-black fw-bold fs-2 lh-1">Руководство исследовательской группой</div>
+            <div class="mb-5 w-100 d-flex bg-dark-green rounded-4 overflow-hidden">
+                <div style="width: 10px;" class="bg-ylw"></div>
+                <div class="px-5 py-4 w-100">
+                    <div class="d-flex align-items-center justify-content-between gap-4 text-white">
+                        <div class="d-flex align-items-center gap-4">
+                            <img src="{% static 'bootstrap\img\gos_zadanija\anisimova.png' %}"
+                                style="width: 130px; height: 130px;"
+                                class="border border-3 border-warning rounded-circle object-fit-cover" alt="...">
+                            <div>
+                                <div class="mb-2 text-uppercase text-ylw fw-bold">Руководитель темы</div>
+                                <div class="mb-2 fw-bold fs-4 lh-1">АНИСИМОВА Людмила Сергеевна</div>
+                                <div class="mb-1 w-75">Кандидат педагогических наук, доцент</div>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-column gap-2">
+                            <div class="px-4 py-3 d-inline-flex gap-2 bg-ylw rounded-3">
+                                <img style="width: 18px;" src="{% static 'bootstrap/img/icons/envelope.svg' %}" alt="">
+                                <div class="fw-medium text-black lh-1">
+                                    anisimovals@hgpurf.ru
+                                </div>
+                            </div>
+                            <div class="px-4 py-3 d-inline-flex gap-2 bg-ylw rounded-3">
+                                <img style="width: 18px;" src="{% static 'bootstrap/img/icons/phone-call.svg' %}"
+                                    alt="">
+                                <div class="fw-medium text-black lh-1">
+                                    +7 (978) 507-59-25
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="py-5">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">РЕЗУЛЬТАТЫ</div>
+            <div class="mb-3 text-black fw-bold fs-2 lh-1">Практико-ориентированные результаты по теме НИР</div>
+            <div class="mb-3 px-3 py-3 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                <div class="p-2 text-white fw-bold bg-dark-green rounded-3 lh-1">Методические материалы</div>
+                <div>Проектирование научно-методического обеспечения профессиональной подготовки будущих
+                    педагогов-психологов в дистанционном формате к сопровождению обучающихся с ОВЗ : методические
+                    материалы / Л.С. Анисимова, Т.В. Шушара, Н.О. Олейник, С.П. Ревенко, О.Н. Усатенко, Я.В. Шевцова,
+                    М.В. Иванникова. – Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет",
+                    2025. – 348 с.</div>
+            </div>
+            <div class="mb-3 px-3 py-3 d-flex align-items-start gap-3 bg-gray rounded-4 border">
+                <div class="p-2 text-white fw-bold bg-dark-green rounded-3 lh-1">Пособие</div>
+                <div>Психолого-педагогическое сопровождение обучающихся с ОВЗ в дистанционном формате :
+                    учебно-методическое пособие / Л.С. Анисимова, Т.В. Шушара, О.Н. Усатенко. – Скадовск : ФГБОУ ВО
+                    "Херсонский государственный педагогический университет", 2025. – 256 с.</div>
+            </div>
+            <details class="mb-3 py-0 details rounded-4 bg-gray border border-0" name="basic-info-accordion">
+                <summary class="px-5 py-4 details-title bg-ylw rounded-4">
+                    <p class="fs-5">Серия "Методические рекомендации-практикум по обеспечению
+                        профессионального развития будущих педагогов-психологов: ИНТРОВИЗИЯ"</p>
+                    <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img style="width: 24px;"
+                            src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}" alt=""></div>
+                </summary>
+                <div class="p-4 details-content bg-gray rounded-bottom-4">
+                    <ul>
+                        <li>Актуальные практики развития эмпатии педагога-психолога: опыт, анализ, рекомендации в
+                            работе с обучающимися с ОВЗ и их родителями / Л.С. Анисимова, О.Н. Усатенко, Т.В.
+                            Шушара. – Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет",
+                            2025. – 48 с.</li>
+                        <li>Актуальные практики развития социального и эмоционального интеллектов
+                            педагога-психолога: опыт, анализ, рекомендации в работе с обучающимися с ОВЗ и их
+                            родителями / Л.С. Анисимова, О.Н. Усатенко, Т.В. Шушара. – Скадовск : ФГБОУ ВО
+                            "Херсонский государственный педагогический университет", 2025. – 48 с.</li>
+                        <li>Актуальные практики преодоления тревожности педагога-психолога: опыт, анализ,
+                            рекомендации в работе с обучающимися с ОВЗ и их родителями / Л.С. Анисимова, О.Н.
+                            Усатенко, Т.В. Шушара. – Скадовск : ФГБОУ ВО "Херсонский государственный педагогический
+                            университет", 2025. – 48 с.</li>
+                        <li>Актуальные практики профилактики и преодоления эмоционального выгорания
+                            педагога-психолога: опыт, анализ, рекомендации в работе с обучающимися с ОВЗ и их
+                            родителями / Л.С. Анисимова, Н.О. Олейник, О.Н. Усатенко, Я.В. Шевцова, Т.В. Шушара. –
+                            Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет", 2025. – 48
+                            с.</li>
+                        <li>Актуальные практики преодоления профессиональной неуверенности педагога-психолога: опыт,
+                            анализ, рекомендации в работе с обучающимися с ОВЗ и их родителями / Л.С. Анисимова,
+                            О.Н. Усатенко, Т.В. Шушара. – Скадовск : ФГБОУ ВО "Херсонский государственный
+                            педагогический университет", 2025. – 48 с.</li>
+                        <li>Дневник профессионально личностного роста педагога-психолога / Л.С. Анисимова, Н.О.
+                            Олейник, О.Н. Усатенко, Я.В. Шевцова, Т.В. Шушара. – Скадовск : ФГБОУ ВО "Херсонский
+                            государственный педагогический университет", 2025. – 48 с.</li>
+                    </ul>
+                </div>
+            </details>
+            <details class="mb-3 py-0 details rounded-4 bg-gray border border-0" name="basic-info-accordion">
+                <summary class="px-5 py-4 details-title bg-ylw rounded-4">
+                    <p class="fs-5">Серия "Психологические практики: сопровождение обучающихся с ОВЗ"</p>
+                    <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img style="width: 24px;"
+                            src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}" alt=""></div>
+                </summary>
+                <div class="p-4 details-content bg-gray rounded-bottom-4">
+                    <ul>
+                        <li>Арттерапия в деятельности педагога-психолога с обучающимися ОВЗ и их родителями:
+                            методические рекомендации. / Л.С. Анисимова, Н.О. Олейник, Я.В. Шевцова, Т.В. Шушара. –
+                            Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет", 2025. – 48 с.
+                        </li>
+                        <li>
+                            Музыкотерапия в деятельности педагога-психолога с обучающимися ОВЗ и их родителями :
+                            методические рекомендации / Л.С. Анисимова, Н.О. Олейник, Я.В. Шевцова, Т.В. Шушара. –
+                            Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет", 2025. – 48 с.
+                        </li>
+                        <li>
+                            Методы глубинной психологии в деятельности педагога-психолога с обучающимися ОВЗ и их
+                            родителями : методические рекомендации / Л.С. Анисимова, О.Н. Усатенко, Т.В. Шушара. –
+                            Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет", 2025. – 48 с.
+                        </li>
+                        <li>
+                            Сказкотерапия в деятельности педагога-психолога с обучающимися ОВЗ и их родителями :
+                            методические рекомендации / Л.С. Анисимова, О.Н. Усатенко, Т.В. Шушара, М.В. Иванникова. –
+                            Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет", 2025. – 48 с.
+                        </li>
+                        <li>
+                            Психогимнастика в деятельности педагога-психолога с обучающимися ОВЗ и их родителями :
+                            методические рекомендации / Л.С. Анисимова, О.Н. Усатенко, Т.В. Шушара, М.В. Иванникова. –
+                            Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет", 2025. – 48 с.
+                        </li>
+                        <li>
+                            Эрготерапевтические практики в деятельности педагога-психолога с обучающимися ОВЗ и их
+                            родителями : методические рекомендации / Л.С. Анисимова, О.Н. Усатенко, Т.В. Шушара, М.В.
+                            Иванникова. – Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет",
+                            2025. – 48 с.
+                        </li>
+                        <li>
+                            Релакс-терапия в деятельности педагога-психолога с обучающимися ОВЗ и их родителями :
+                            методические рекомендации / Л.С. Анисимова, О.Н. Усатенко, Т.В. Шушара, М.В. Иванникова. –
+                            Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет", 2025. – 48 с.
+                        </li>
+                    </ul>
+                </div>
+            </details>
+            <details class="mb-3 py-0 details rounded-4 bg-gray border border-0" name="basic-info-accordion">
+                <summary class="px-5 py-4 details-title bg-ylw rounded-4">
+                    <p class="fs-5">Серия "Методический портфель педагога-психолога: сопровождение обучающихся с ОВЗ"
+                    </p>
+                    <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img style="width: 24px;"
+                            src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}" alt=""></div>
+                </summary>
+                <div class="p-4 details-content bg-gray rounded-bottom-4">
+                    <ul>
+                        <li>Слабослышащие дети в общеобразовательной школе: диагностика и мониторинг в деятельности
+                            педагога. / Л.С. Анисимова, О.Н. Усатенко, Т.В. Шушара. – Скадовск : ФГБОУ ВО "Херсонский
+                            государственный педагогический университет", 2025. – 48 с.</li>
+                        <li>Слабослышащие дети в общеобразовательной школе: роль педагога-психолога в организации
+                            сопровождения / Л.С. Анисимова, О.Н. Усатенко, Т.В. Шушара. – Скадовск : ФГБОУ ВО
+                            "Херсонский государственный педагогический университет", 2025. – 48 с.</li>
+                        <li>Дети с нарушениями опорно-двигательного аппарата в общеобразовательной школе: диагностика и
+                            мониторинг в деятельности педагога-психолога / Л.С. Анисимова, О.Н. Усатенко, Т.В. Шушара,
+                            М.В. Иванникова. – Скадовск : ФГБОУ ВО "Херсонский государственный педагогический
+                            университет", 2025. – 48 с.</li>
+                        <li>Дети с нарушениями опорно-двигательного аппарата в общеобразовательной школе: роль
+                            педагога-психолога в организации сопровождения / Л.С. Анисимова, О.Н. Усатенко, Т.В. Шушара,
+                            М.В. Иванникова. – Скадовск : ФГБОУ ВО "Херсонский государственный педагогический
+                            университет", 2025. – 48 с.</li>
+                        <li>Дети с задержкой психического развития в общеобразовательной школе: диагностика и мониторинг
+                            в деятельности педагога-психолога / Л.С. Анисимова, Н.О. Олейник, Я.В. Шевцова, Т.В. Шушара.
+                            – Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет", 2025. – 48 с.
+                        </li>
+                        <li>Дети с задержкой психического развития в общеобразовательной школе: роль педагога-психолога
+                            в организации сопровождения / Л.С. Анисимова, Н.О. Олейник, Я.В. Шевцова, Т.В. Шушара. –
+                            Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет", 2025. – 48 с.
+                        </li>
+                        <li>Дети с расстройством аутистического спектра в общеобразовательной школе: диагностика и
+                            мониторинг в деятельности педагога-психолога / Л.С. Анисимова, Н.О. Олейник, Я.В. Шевцова,
+                            Т.В. Шушара. – Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет",
+                            2025. – 48 с.</li>
+                        <li>Дети с расстройством аутистического спектра в общеобразовательной школе: роль
+                            педагога-психолога в организации сопровождения / Л.С. Анисимова, Н.О. Олейник, Я.В. Шевцова,
+                            Т.В. Шушара. – Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет",
+                            2025. – 48 с.</li>
+                        <li>PR-продвижение и медиасопровождение деятельности педагога-психолога при работе с детьми с
+                            ОВЗ / Д.В. Зубко, Л.С. Анисимова, Т.В. Шушара. – Скадовск : ФГБОУ ВО "Херсонский
+                            государственный педагогический университет", 2025. – 48 с.</li>
+                        <li>Актуальные вопросы организации взаимодействия учителя-предметника и педагога-психолога в
+                            сопровождении обучающихся с ОВЗ / Е.В. Ельшова, Н.О. Олейник, С.П. Ревенко Я.В. Сомова,. –
+                            Скадовск : ФГБОУ ВО "Херсонский государственный педагогический университет", 2025. – 48 с.
+                        </li>
+                        <li>Дистанционный формат психолого-педагогического сопровождения обучающихся с ОВЗ / А.С.
+                            Гаврилова, Л.С. Анисимова , Т.В. Шушара. – Скадовск : ФГБОУ ВО "Херсонский государственный
+                            педагогический университет", 2025. – 48 с.</li>
+                        <li>Актуальные вопросы организации психолого-педагогического сопровождения обучающихся с ОВЗ в
+                            условиях образовательной организации среднего профессионального образования / Е.А. Марусик,
+                            Л.С. Анисимова , Т.В. Шушара. – Скадовск : ФГБОУ ВО "Херсонский государственный
+                            педагогический университет", 2025. – 48 с.</li>
+                    </ul>
+                </div>
+            </details>
+        </div>
+    </div>
+    <div class="py-5 bg-gray">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Госзадание 2026</div>
+            <div class="mb-4 text-black fw-bold fs-2 lh-1">Другие темы года</div>
+            <div class="mb-4 row row-cols-lg-3">
+                <div class="col">
+                    <a href="{% url 'gos_zadanija' 'gos_zadanie_6' %}"
+                        class="h-100 px-4 py-4 d-flex flex-column gap-2 bg-dark-green rounded-4 text-decoration-none">
+                        <div class="fw-bold text-ylw">2025 · 02</div>
+                        <div class="fw-medium text-white">Разработка стратегии формирования кадрового потенциала через
+                            работу с одаренными детьми новых регионов в условиях вхождения в социально-экономическое
+                            пространство РФ</div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="{% url 'gos_zadanija' 'gos_zadanie_7' %}"
+                        class="h-100 px-4 py-4 d-flex flex-column gap-2 bg-dark-green rounded-4 text-decoration-none">
+                        <div class="fw-bold text-ylw">2025 · 03</div>
+                        <div class="fw-medium text-white">Разработка модели формирования гражданской идентичности
+                            будущих педагогов новых регионов РФ средствами медиапедагогики</div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="{% url 'gos_zadanija' 'gos_zadanie_8' %}"
+                        class="h-100 px-4 py-4 d-flex flex-column gap-2 bg-dark-green rounded-4 text-decoration-none">
+                        <div class="fw-bold text-ylw">2025 · 04</div>
+                        <div class="fw-medium text-white">Формирование образного восприятия Героев новейшего времени у
+                            детей младшего школьного возраста</div>
+                    </a>
+                </div>
+            </div>
+            <a href="{% url 'gos_zadanija' %}"
+                class="px-4 py-3 d-inline-flex text-decoration-none text-dark-green fw-bold border border-2 border-dark-green rounded-4">
+                ← Все темы госзаданий
+            </a>
+        </div>
+    </div>
+</main>
+{% endblock %}

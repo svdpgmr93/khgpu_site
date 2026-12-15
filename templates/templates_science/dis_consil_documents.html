@@ -1,0 +1,235 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Нормативно-правовые документы{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="py-4">
+        <nav style="--bs-breadcrumb-divider: '>>';" aria-label="breadcrumb" class="mb-5">
+            <ol class="breadcrumb fw-medium">
+                <li class="breadcrumb-item">
+                    <a href="{% url 'main' %}">Главная</a>
+                </li>
+                <li class="breadcrumb-item" aria-current="page">
+                    <a href="{% url 'main' %}">Наука</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="{% url 'dis_consil' %}">Диссертационный совет ХГПУ</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="#">Нормативно-правовые документы</a>
+                </li>
+            </ol>
+        </nav>
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">ДИССЕРТАЦИОННЫЙ СОВЕТ 33.2.033.01</div>
+        <div class="mb-3 text-black fw-bold fs-2">Нормативно-правовые документы</div>
+        <div class="mb-4 text-black fs-5">Диссертационный совет ХГПУ в своей работе руководствуется законодательством
+            Российской Федерации о присуждении учёных степеней, номенклатурой научных специальностей, рекомендациями и
+            решениями Высшей аттестационной комиссии РФ, а также государственными стандартами оформления диссертаций и
+            авторефератов. Ниже - действующие документы и перечни рецензируемых изданий, актуальные для соискателей,
+            научных руководителей и членов совета.</div>
+    </div>
+    <div class="mb-5 border-bottom border-warning"></div>
+    <div class="mb-3 text-black fw-bold fs-3">Федеральные нормативные акты</div>
+    <div class="mb-4 text-black fs-5">Определяют порядок присуждения учёных степеней и работы диссертационных советов на
+        всей территории Российской Федерации.</div>
+    <a href="" target="_blank"
+        class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+        <div class="d-flex align-items-center gap-3">
+            <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/check-green-icon.svg' %}" alt="">
+            <div>
+                <div>Положение о порядке присуждения учёных степеней</div>
+                <div class="opacity-75">Постановление Правительства РФ от 24.09.2013 №842, редакция от 25.01.2024</div>
+            </div>
+        </div>
+        <i class="fa fa-angle-right fa-xl" aria-hidden="true"></i>
+    </a>
+    <a href="" target="_blank"
+        class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+        <div class="d-flex align-items-center gap-3">
+            <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/check-green-icon.svg' %}" alt="">
+            <div>
+                <div>Положение о совете по защите диссертаций на соискание учёной степени кандидата наук, на соискание
+                    учёной степени доктора наук</div>
+                <div class="opacity-75">Приказ Минобрнауки России от 10.11.2017 №1093, редакция от 14.12.2023</div>
+            </div>
+        </div>
+        <i class="fa fa-angle-right fa-xl" aria-hidden="true"></i>
+    </a>
+    <a href="" target="_blank"
+        class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+        <div class="d-flex align-items-center gap-3">
+            <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/check-green-icon.svg' %}" alt="">
+            <div>
+                <div>Номенклатура научных специальностей, по которым присуждаются учёные степени</div>
+                <div class="opacity-75">Приказ Минобрнауки России от 24.02.2021 №118</div>
+            </div>
+        </div>
+        <i class="fa fa-angle-right fa-xl" aria-hidden="true"></i>
+    </a>
+    <div class="mb-3 text-black fw-bold fs-3">Рекомендации и решения ВАК</div>
+    <div class="mb-4 text-black fs-5">Уточняют требования к соискателям, соавторству публикаций и оформлению заключений
+        диссертационного совета.</div>
+    <a href="" target="_blank"
+        class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+        <div class="d-flex align-items-center gap-3">
+            <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/check-green-icon.svg' %}" alt="">
+            <div>
+                <div>Диссертация и автореферат диссертации. Структура и правила оформления</div>
+                <div class="opacity-75">ГОСТ Р 7.0.11-2011</div>
+            </div>
+        </div>
+        <i class="fa fa-angle-right fa-xl" aria-hidden="true"></i>
+    </a>
+    <a href="" target="_blank"
+        class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+        <div class="d-flex align-items-center gap-3">
+            <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/check-green-icon.svg' %}" alt="">
+            <div>
+                <div>Библиографическая ссылка. Общие требования и правила составления</div>
+                <div class="opacity-75">ГОСТ Р 7.0.100-2018</div>
+            </div>
+        </div>
+        <i class="fa fa-angle-right fa-xl" aria-hidden="true"></i>
+    </a>
+    <div class="mb-3 text-black fw-bold fs-3">Государственные стандарты оформления</div>
+    <div class="mb-4 text-black fs-5">Обязательны при подготовке текста диссертации, автореферата и списка источников.
+    </div>
+    <a href="" target="_blank"
+        class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+        <div class="d-flex align-items-center gap-3">
+            <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/check-green-icon.svg' %}" alt="">
+            <div>
+                <div>О новых критериях к соискателям учёных степеней кандидата наук, доктора наук, к членам
+                    диссертационных советов</div>
+                <div class="opacity-75">Рекомендации ВАК при Минобрнауки России от 26.10.2022 № 2-пл/1</div>
+            </div>
+        </div>
+        <i class="fa fa-angle-right fa-xl" aria-hidden="true"></i>
+    </a>
+    <a href="" target="_blank"
+        class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+        <div class="d-flex align-items-center gap-3">
+            <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/check-green-icon.svg' %}" alt="">
+            <div>
+                <div>О научных публикациях учёных, написанных в соавторстве, в связи с присуждением им учёных степеней,
+                    а также назначении по одной диссертации одновременно двух научных консультантов или научного
+                    руководителя и научного консультанта</div>
+                <div class="opacity-75">Рекомендации ВАК при Минобрнауки России от 24.06.2021 № 1-пл/6</div>
+            </div>
+        </div>
+        <i class="fa fa-angle-right fa-xl" aria-hidden="true"></i>
+    </a>
+    <a href="" target="_blank"
+        class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+        <div class="d-flex align-items-center gap-3">
+            <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/check-green-icon.svg' %}" alt="">
+            <div>
+                <div>О формах заключения диссертационного совета по диссертации и заключения организации, в которой
+                    выполнена диссертация или к которой был прикреплён соискатель</div>
+                <div class="opacity-75">Решение Президиума ВАК Минобрнауки России от 22.06.2012 № 25/52, редакция от
+                    08.02.2013</div>
+            </div>
+        </div>
+        <i class="fa fa-angle-right fa-xl" aria-hidden="true"></i>
+    </a>
+    <div class="mb-3 text-black fw-bold fs-3">Перечни рецензируемых изданий</div>
+    <div class="mb-4 text-black fs-5">Используются при подборе журналов для публикации результатов диссертационного
+        исследования. Перечни обновляются регулярно - сверяйте номер издания с актуальной редакцией на дату публикации
+        статьи.</div>
+    <a href="" target="_blank"
+        class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+        <div class="d-flex align-items-center gap-3">
+            <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/check-green-icon.svg' %}" alt="">
+            <div>
+                <div>Перечень российских рецензируемых научных журналов (список ВАК)</div>
+                <div class="opacity-75">Действовал до 30.11.2015</div>
+            </div>
+        </div>
+        <i class="fa fa-angle-right fa-xl" aria-hidden="true"></i>
+    </a>
+    <a href="" target="_blank"
+        class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+        <div class="d-flex align-items-center gap-3">
+            <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/check-green-icon.svg' %}" alt="">
+            <div>
+                <div>Перечень российских рецензируемых научных журналов (список ВАК)</div>
+                <div class="opacity-75">Сводный перечень 2015-2018</div>
+            </div>
+        </div>
+        <i class="fa fa-angle-right fa-xl" aria-hidden="true"></i>
+    </a>
+    <a href="" target="_blank"
+        class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+        <div class="d-flex align-items-center gap-3">
+            <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/check-green-icon.svg' %}" alt="">
+            <div>
+                <div>Перечень российских рецензируемых научных журналов</div>
+                <div class="opacity-75">По состоянию на 02.06.2025</div>
+            </div>
+        </div>
+        <i class="fa fa-angle-right fa-xl" aria-hidden="true"></i>
+    </a>
+    <a href="" target="_blank"
+        class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+        <div class="d-flex align-items-center gap-3">
+            <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/check-green-icon.svg' %}" alt="">
+            <div>
+                <div>Распределение журналов из перечня ВАК по категориям К1, К2, К3</div>
+                <div class="opacity-75">2023</div>
+            </div>
+        </div>
+        <i class="fa fa-angle-right fa-xl" aria-hidden="true"></i>
+    </a>
+    <a href="" target="_blank"
+        class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+        <div class="d-flex align-items-center gap-3">
+            <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/check-green-icon.svg' %}" alt="">
+            <div>
+                <div>Приравнивание научных журналов, входящих в наукометрические базы данных, к журналам Перечня ВАК</div>
+            </div>
+        </div>
+        <i class="fa fa-angle-right fa-xl" aria-hidden="true"></i>
+    </a>
+    <a href="" target="_blank"
+        class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+        <div class="d-flex align-items-center gap-3">
+            <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/check-green-icon.svg' %}" alt="">
+            <div>
+                <div>Перечень изданий, входящих в международные базы данных Web of Science и Scopus</div>
+                <div class="opacity-75">По состоянию на 20.12.2022</div>
+            </div>
+        </div>
+        <i class="fa fa-angle-right fa-xl" aria-hidden="true"></i>
+    </a>
+    <a href="" target="_blank"
+        class="mb-5 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+        <div class="d-flex align-items-center gap-3">
+            <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/check-green-icon.svg' %}" alt="">
+            <div>
+                <div>Перечень журналов, входящих в базу RSCI</div>
+                <div class="opacity-75">По состоянию на 27.07.2022</div>
+            </div>
+        </div>
+        <i class="fa fa-angle-right fa-xl" aria-hidden="true"></i>
+    </a>
+    <div class="mb-5 border-bottom border-warning"></div>
+    <div class="mb-5 d-flex align-items-stretch gap-4">
+        <div class="w-50 px-5 py-5 text-white bg-dark-green rounded-4">
+            <div class="mb-3 text-ylw text-uppercase fw-bold">Не нашли нужный документ?</div>
+            <div class="mb-3 fw-bold fs-4">Обратитесь к учёному секретарю диссертационного совета</div>
+            <div class="w-25 mb-3 border-bottom border-3 border-warning"></div>
+            <div class="mb-3 fw-bold fs-4">Кот Тамара Алексеевна</div>
+            <div>E-mail: tomakot2015@mail.ru</div>
+            <div>Тел.: +7 (978) 888-72-86</div>
+        </div>
+        <div class="w-50 px-5 py-5 d-flex flex-column justify-content-between text-black bg-ylw rounded-4">
+            <div class="mb-3 text-dark-green text-uppercase fw-bold">Подготовка к защите</div>
+            <div class="mb-4 fw-bold fs-4">Образцы документов</div>
+            <div class="mb-3">Формы и образцы для подготовки к защите диссертации - в отдельном разделе "Образцы документов для защиты диссертаций".</div>
+            <div class="d-flex justify-content-end">
+                <a style="background-color: #333333;" href="{% url 'dis_consil' 'dis_consil_example_docs' %}" class="w-50 px-5 py-2 d-inline-flex justify-content-center text-decoration-none rounded-4 text-white position-relative glare dark-green-link-hov overflow-hidden">Перейти</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

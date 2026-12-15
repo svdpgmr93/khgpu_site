@@ -1,0 +1,273 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Диссертационный совет ХГПУ{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="py-4">
+        <div style="
+        background-image: url('{% static 'bootstrap/img/dis-consil/dis-consil-banner.png' %}');
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position-y: 55%;
+        border-radius: 30px;
+        height: 220px;
+      " class="py-5 position-relative overflow-hidden">
+            <div class="media-banner-overlay opacity-25"></div>
+        </div>
+    </div>
+    <div class="py-4">
+        <nav style="--bs-breadcrumb-divider: '>>';" aria-label="breadcrumb">
+            <ol class="breadcrumb fw-medium">
+                <li class="breadcrumb-item">
+                    <a href="{% url 'main' %}">Главная</a>
+                </li>
+                <li class="breadcrumb-item" aria-current="page">
+                    <a href="{% url 'main' %}">Наука</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="#">Диссертационный совет ХГПУ</a>
+                </li>
+            </ol>
+        </nav>
+        <h1 class="mb-5 fw-bold text-black">Диссертационный совет</h1>
+        <div class="mb-2">
+            <div class="mb-3 fs-5">На базе ФГБОУ ВО "Херсонский государственный педагогический университет" с 2024 года
+                осуществляет свою деятельность диссертационный совет, принимающий к защите диссертации на соискание
+                учёной степени кандиадата и доктора наук по утверждённым научным специальностям.</div>
+            <div class="fs-5">На странице размещается актуальная информация о руководстве совета, специальностях, по
+                которым принимаются к защите диссертации, а также обеспечен доступ к информации о перечне и порядке
+                представления документов, планируемых заседаниях и результатах защит.</div>
+        </div>
+    </div>
+    <div class="py-5">
+        <div class="d-flex bg-gray rounded-4 overflow-hidden">
+            <div class="col h-100 m-0 text-black">
+                <div class="px-5 py-5">
+                    <div class="mb-3 fw-bold text-dark-green text-uppercase">о совете</div>
+                    <div class="mb-3 fw-bold fs-1">Диссертационный совет</div>
+                    <div class="mb-3 border border-bottom border-warning w-25"></div>
+                    <div class="mb-3 fs-5 w-75">Диссертационный совет 33.2.033.01 по защите диссертаций на соискание
+                        учёной
+                        степени:</div>
+                    <div class="d-flex align-items-center gap-3 fs-5">
+                        <img style="width: 33px;"
+                            src="{% static 'bootstrap/img/dis-consil/dark-green-check-icon.svg' %}" alt="">
+                        <div>кандидата наук</div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 fs-5">
+                        <img style="width: 33px;"
+                            src="{% static 'bootstrap/img/dis-consil/dark-green-check-icon.svg' %}" alt="">
+                        <div>доктора наук</div>
+                    </div>
+                    <div class="d-flex justify-content-end">
+                        <a href="https://hgpurf.ru/wp-content/uploads/2025/07/Приказ-1050-нк_О-создании-Диссовета-33.2.033.01.pdf"
+                            target="_blank"
+                            class="px-5 py-3 text-decoration-none text-black bg-ylw rounded-3 dark-green-link-hov">Приказ
+                            о создании совета</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-4">
+                <img class="w-100 object-fit-cover rounded-4"
+                    src="{% static 'bootstrap/img/dis-consil/dis-cons-about.png' %}" alt="">
+            </div>
+        </div>
+    </div>
+    <div class="py-5">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">Направления защиты</div>
+        <div class="mb-3 text-black fw-bold fs-2">Научные специальности</div>
+        <div class="mb-4 text-black fs-5">У аспирантов и докторантов есть возможность защитить диссертацию по двум
+            научным специальностям.</div>
+        <div class="d-flex align-items-center justify-content-between gap-5">
+            <div class="w-50 px-5 py-5 bg-gray rounded-4">
+                <div class="mb-3 d-flex align-items-start gap-3">
+                    <div class="px-4 py-2 bg-dark-green text-white fw-bold fs-5 rounded-3">5.8.1</div>
+                    <div>
+                        <div class="mb-3 fw-bold fs-5">Общая педагогика,<br>история педагогики и<br>образования</div>
+                        <div class="mb-3 border border-bottom border-warning w-25"></div>
+                        <div class="fs-5">(педагогические науки)</div>
+                    </div>
+                </div>
+                <a href="https://vak.gisnauka.ru/s3-files/01cc80c69fae4988a0246a8f5e2774e7:fisgna/public/media/uploaded/news_files/4dfe14e2-84dc-45c3-9909-718a368c5fe6/d6cd20f5-9a1b-44bf-ba23-74b57b0_z5jWxPS.pdf"
+                    target="_blank"
+                    class="px-5 py-3 d-block text-center text-decoration-none text-black fw-medium bg-ylw rounded-3 dark-green-link-hov position-relative glare overflow-hidden">Ознакомиться
+                    с паспортом специальности</a>
+            </div>
+            <div class="w-50 px-5 py-5 bg-gray rounded-4">
+                <div class="mb-3 d-flex align-items-start gap-3">
+                    <div class="px-4 py-2 bg-dark-green text-white fw-bold fs-5 rounded-3">5.8.1</div>
+                    <div>
+                        <div class="mb-3 fw-bold fs-5">Методология и технология<br>профессионального<br>образования
+                        </div>
+                        <div class="mb-3 border border-bottom border-warning w-25"></div>
+                        <div class="fs-5">(педагогические науки)</div>
+                    </div>
+                </div>
+                <a href="https://vak.gisnauka.ru/s3-files/01cc80c69fae4988a0246a8f5e2774e7:fisgna/public/media/uploaded/news_files/4dfe14e2-84dc-45c3-9909-718a368c5fe6/604c8656-d4de-4518-85c7-8de20b9_VEzQjYj.pdf"
+                    target="_blank"
+                    class="px-5 py-3 d-block text-center text-decoration-none text-black fw-medium bg-ylw rounded-3 dark-green-link-hov position-relative glare overflow-hidden">Ознакомиться
+                    с паспортом специальности</a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-gray">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">Руководство и координация</div>
+        <div class="mb-3 text-black fw-bold fs-2">Руководство диссертационного совета</div>
+        <div class="mb-4 text-black fs-5">Председатель и учёный секретарь совета 33.2.033.01.</div>
+        <div class="d-flex align-items-center justify-content-between gap-5">
+            <div
+                class="d-flex align-items-center align-items-stretch gap-3 w-50 rounded-4 overflow-hidden bg-dark-green">
+                <div style="width: 10px;" class="bg-ylw"></div>
+                <div class="px-5 py-4 text-white">
+                    <div class="mb-3 fw-bold fs-3">ШУШАРА Татьяна Викторовна</div>
+                    <div>ПРЕДСЕДАТЕЛЬ</div>
+                    <div class="mb-2">Доктор педагогических наук, доцент</div>
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="d-inline-flex align-items-center gap-2"><i class="fa-solid fa-phone-volume"
+                                style="color: rgb(255, 255, 255);"></i>+7 (978) 887-69-45</div>
+                        <div class="d-inline-flex align-items-center gap-2"><i class="fa-solid fa-envelope"
+                                style="color: rgb(255, 255, 255);"></i>shusharatv@hgpurf.ru</div>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex align-items-center align-items-stretch gap-3 w-50 rounded-4 overflow-hidden bg-ylw">
+                <div style="width: 10px;" class="bg-dark-green"></div>
+                <div class="px-5 py-4 text-black">
+                    <div class="mb-3 fw-bold fs-3">КОТ Тамара Алексеевна</div>
+                    <div>УЧЕНЫЙ СЕКРЕТАРЬ</div>
+                    <div class="mb-2">Кандидат педагогических наук, доцент</div>
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="d-inline-flex align-items-center gap-2"><i class="fa-solid fa-phone-volume"
+                                style="color: rgb(0, 0, 0);"></i>+7 (978) 888-72-86</div>
+                        <div class="d-inline-flex align-items-center gap-2"><i class="fa-solid fa-envelope"
+                                style="color: rgb(0, 0, 0);"></i>tomakot2015@mail.ru</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">Защиты диссертаций</div>
+        <div class="mb-3 text-black fw-bold fs-2">Объявления о защите диссертаций</div>
+        <div class="mb-4 text-black fs-5">Информация о состоявшихся и запланированных заседаниях диссертационного совета
+            33.2.033.01: от объявлений о предстоящих защитах до протоколов и решений по прошедшим.</div>
+        <div class="d-flex align-items-center bg-gray rounded-4 overflow-hidden">
+            <div class="col-4 px-5 py-5 bg-dark-green rounded-4">
+                <div class="mb-2 fw-bold text-ylw">ДИССОВЕТ 33.2.033.0</div>
+                <div class="mb-2 fw-bold fs-4 text-white">Объявления о защите диссертаций</div>
+                <div class="mb-2 border border-bottom border-warning w-25"></div>
+                <div class="mb-4 fs-5 text-white">Информация о прошедших и предстоящих заседаниях диссертационного
+                    совета.</div>
+                <a href="{% url 'dis_consil' 'dis_consil_anonse' %}"
+                    class="py-3 px-4 d-flex justify-content-center text-decoration-none bg-ylw text-black fs-5 rounded-4 position-relative glare overflow-hidden red-link-hov">Объявления
+                    о защитах</a>
+            </div>
+            <div class="col h-100 m-0 text-black">
+                <div class="px-5">
+                    <div id="carouselExample" class="carousel slide">
+                        <div class="carousel-inner">
+                            <div class="mb-2 fw-bold text-dark-green text-uppercase">Фотохроника защит диссертаций</div>
+                            <div class="carousel-item active">
+                                <img src="{% static 'bootstrap/img/dis-consil/anonce-1.jpg' %}" style="height: 250px;"
+                                    class="mb-3 d-block w-100 object-fit-cover rounded-4" alt="...">
+                                <div>29.05.2026 | ПОГОРЕЛЬСКИЙ Андрей Николаевич (5.8.1)</div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="{% static 'bootstrap/img/dis-consil/anonce-2.jpg' %}" style="height: 250px;"
+                                    class="mb-3 d-block w-100 object-fit-cover rounded-4" alt="...">
+                                <div>17.10.2025 | МАТЮХИНА Наталья Сергеевна (5.8.1)</div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="{% static 'bootstrap/img/dis-consil/anonce-3.jpg' %}" style="height: 250px;"
+                                    class="mb-3 d-block w-100 object-fit-cover rounded-4" alt="...">
+                                <div>17.10.2025 | МАТЮХИНА Наталья Сергеевна (5.8.1)</div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="py-5">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Документы</div>
+            <div class="mb-3 text-black fw-bold fs-2">Нормативные акты и формы документов</div>
+            <div class="mb-4 text-black fs-5">Нормативные акты, регулирующие деятельность совета, и готовые формы для
+                оформления документов к защите диссертации.</div>
+            <div class="py-4 row gap-4">
+                <div class="col">
+                    <a href="{% url 'dis_consil' 'dis_consil_documents' %}" target="_blank" class="text-decoration-none">
+                        <div class="card mb-3 h-100 bg-gray border-0">
+                            <div class="row g-0 h-100">
+                                <div class="col-md-5">
+                                    <img src="{% static 'bootstrap/img/dis-consil/docs-1.png' %}"
+                                        class="img-fluid rounded-start h-100" alt="..." />
+                                </div>
+                                <div class="col align-self-center">
+                                    <div class="card-body px-4 py-4">
+                                        <h5 class="card-title fw-semibold">Нормативно-правовые документы</h5>
+                                        <p class="fs-5">Действующие документы и актуальные перечни рецензируемых
+                                            изданий.</p>
+                                        <div
+                                            class="px-3 py-2 d-inline-block text-black bg-ylw rounded-3 fs-6 position-relative dark-green-link-hov overflow-hidden glare">
+                                            <span>Перейти</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="{% url 'dis_consil' 'dis_consil_example_docs' %}" target="_blank" class="text-decoration-none">
+                        <div class="card mb-3 h-100 bg-gray border-0">
+                            <div class="row g-0 h-100">
+                                <div class="col-md-5">
+                                    <img src="{% static 'bootstrap/img/dis-consil/docs-2.png' %}"
+                                        class="img-fluid rounded-start h-100" alt="..." />
+                                </div>
+                                <div class="col align-self-center">
+                                    <div class="card-body px-4 py-4">
+                                        <h5 class="card-title fw-semibold">Формы документов для защиты диссертации</h5>
+                                        <p class="fs-5">Перечень и формы документов, необходимых для представления в
+                                            диссертационный совет.</p>
+                                        <div
+                                            class="px-3 py-2 d-inline-block text-black bg-ylw rounded-3 fs-6 position-relative dark-green-link-hov overflow-hidden glare">
+                                            <span>Перейти</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="py-5">
+            <div style="
+                        background-image: url('{% static 'bootstrap/img/dis-consil/support.png' %}');
+                        background-repeat: no-repeat;
+                        background-size: cover;
+                        background-position-y: 35%;
+                        border-radius: 30px;" class="px-5 py-5 text-black">
+                <div class="mb-3 opacity-25 fw-bold">ПОДДЕРЖКА</div>
+                <div class="mb-3 fw-bold fs-1">Вопросы по защите диссертации?</div>
+                <div class="mb-3 fs-5">Обратитесь к учёному секретарю диссертационного совета.<br>Контакты - выше на странице.</div>
+                <a href="" class="px-5 py-3 d-inline-flex text-decoration-none bg-ylw rounded-4 text-black fs-5 position-relative glare dark-green-link-hov overflow-hidden">Перейти к контактам</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

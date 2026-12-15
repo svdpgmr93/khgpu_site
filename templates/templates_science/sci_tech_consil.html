@@ -1,0 +1,206 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Научно-технический совет ХГПУ{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="py-4">
+        <nav style="--bs-breadcrumb-divider: '>>';" aria-label="breadcrumb">
+            <ol class="breadcrumb fw-medium">
+                <li class="breadcrumb-item">
+                    <a href="{% url 'main' %}">Главная</a>
+                </li>
+                <li class="breadcrumb-item" aria-current="page">
+                    <a href="{% url 'main' %}">Наука</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="{% url 'partners' %}">Научно-технический совет ХГПУ</a>
+                </li>
+            </ol>
+        </nav>
+        <h1 class="mb-5 fw-bold text-black">Научно-технический совет ХГПУ</h1>
+        <div class="mb-5 d-flex align-items-center justify-content-between">
+            <div class="fs-5">В ФГБОУ ВО "Херсонский государственный педагогический университет" особое внимание
+                уделяется развитию научно‑исследовательской деятельности - это одно из ключевых направлений работы вуза,
+                которое позволяет укреплять академический потенциал, вовлекать преподавателей и студентов в актуальные
+                исследования и вносить вклад в развитие науки и образования. Важную роль в обеспечении этого направления
+                играет Научно‑технический совет ХГПУ (далее - НТС ХГПУ).</div>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-gray">
+    <div class="container">
+        <div class="row">
+            <div class="col-5">
+                <div class="bg-white rounded-4 h-100 d-flex overflow-hidden">
+                    <img class="w-100 h-100 object-fit-cover"
+                        src="{% static 'bootstrap/img/sci-tech-consil/sci-tech-consil-banner.png' %}" alt="">
+                </div>
+            </div>
+            <div class="col">
+                <div class="mb-3 fw-bold text-ylw text-uppercase">Основная задача</div>
+                <div class="mb-3 fw-bold fs-1 text-black">Развитие научной деятельности ХГПУ</div>
+                <div style="width: 50px; height: 3px; background-color: #4c8893;" class="mb-3"></div>
+                <div class="fs-5 text-black">
+                    Подготовка предложений, рекомендаций и заключений по перспективным направлениям научной деятельности
+                    ХГПУ, по организации проведения НИОКР и подготовки кадров высшей квалификации.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container">
+        <div class="mb-3 fw-bold text-aquamarine text-uppercase">Руководитель</div>
+        <div class="mb-3 fw-bold fs-2 text-black">Председатель НТС ХГПУ</div>
+        <div class="mb-5 px-5 py-4 d-flex justify-content-between align-items-center rounded-4 bg-dark-green">
+            <div class="text-white">
+                <div class="fw-bold fs-3">ШАШКОВА Нина Игоревна</div>
+                <div>РЕКТОР • Доктор экономических наук, профессор</div>
+            </div>
+            <div class="py-3 px-5 bg-gray fs-5 rounded-3">
+                НТС ХГПУ - совещательный орган при<br>ректоре университета
+            </div>
+        </div>
+        <div class="mb-3 fw-bold text-ylw text-uppercase">Компетенции совета</div>
+        <div class="mb-3 fw-bold fs-2 text-black">Направления и круг вопросов</div>
+        <div class="mb-3 fs-5">НТС ХГПУ готовит заключения и рекомендации по широкому кругу вопросов научной
+            деятельности.
+        </div>
+        <div class="row row-cols-3 row-sm-cols-1 g-5">
+            <div class="col">
+                <div class="py-4 px-4 d-flex flex-column gap-3 bg-gray rounded-4 h-100">
+                    <div>
+                        <img style="width: 65px;" src="{% static 'bootstrap/img/sci-tech-consil/sci-tech-icon1.svg' %}"
+                            alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Направления и структура науки</div>
+                    <ul>
+                        <li>Выбор перспективных направлений НИОКР</li>
+                        <li>Создание, реорганизация и ликвидация научных подразделений</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col">
+                <div class="py-4 px-4 d-flex flex-column gap-3 bg-gray rounded-4 h-100">
+                    <div>
+                        <img style="width: 65px;" src="{% static 'bootstrap/img/sci-tech-consil/sci-tech-icon2.svg' %}"
+                            alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Исследования и финансирование</div>
+                    <ul>
+                        <li>Проведение НИОКР за счёт средств университета</li>
+                        <li>Заявки на работы, финансируемые Минпросвещения РФ, фондами и программами</li>
+                        <li>Экспертиза проектов и оценка трудоёмкости работ</li>
+                        <li>Рассмотрение результатов НИР и их этапов</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col">
+                <div class="py-4 px-4 d-flex flex-column gap-3 bg-gray rounded-4 h-100">
+                    <div>
+                        <img style="width: 65px;" src="{% static 'bootstrap/img/sci-tech-consil/sci-tech-icon3.svg' %}"
+                            alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Публикации и кадры</div>
+                    <ul>
+                        <li>Публикация научных монографий, в том числе за счёт средств ХГПУ</li>
+                        <li>Аттестация аспирантов и докторантов</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col">
+                <div class="py-4 px-4 d-flex flex-column gap-3 bg-gray rounded-4 h-100">
+                    <div>
+                        <img style="width: 65px;" src="{% static 'bootstrap/img/sci-tech-consil/sci-tech-icon4.svg' %}"
+                            alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Поощрения и конкурсы</div>
+                    <ul>
+                        <li>Материальное поощрение студентов, аспирантов и работников за научные достижения</li>
+                        <li>Проведение научных конкурсов и подведение их итогов</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col">
+                <div class="py-4 px-4 d-flex flex-column gap-3 bg-gray rounded-4 h-100">
+                    <div>
+                        <img style="width: 65px;" src="{% static 'bootstrap/img/sci-tech-consil/sci-tech-icon5.svg' %}"
+                            alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Конференции и выставки</div>
+                    <ul>
+                        <li>Научные и учебно-методические конференции: программы и планы проведения</li>
+                        <li>Демонстрация достижений на выставках, конкурсных показах и мероприятиях</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col">
+                <div class="py-4 px-4 d-flex flex-column gap-3 bg-gray rounded-4 h-100">
+                    <div>
+                        <img style="width: 65px;" src="{% static 'bootstrap/img/sci-tech-consil/sci-tech-icon6.svg' %}"
+                            alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Премии и почётные звания</div>
+                    <ul>
+                        <li>Выдвижение работ на премии Российской Федерации и международные премии</li>
+                        <li>Представление к званиям "Заслуженный деятель науки РФ" и "Заслуженный изобретатель РФ"</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-beige">
+    <div class="container">
+        <div class="mb-3 fw-bold text-aquamarine text-uppercase">Взаимодействие</div>
+        <div class="mb-3 fw-bold fs-2 text-black">Рабочие связи НТС ХГПУ</div>
+        <div class="mb-4 fs-5">
+            Совет строит свою работу во взаимодействии с коллегиальными органами, научными подразделениями и работниками
+            университета.
+        </div>
+        <div class="row bg-white rounded-4 overflow-hidden">
+            <div class="col-4 px-5 py-5 bg-dark-green rounded-4">
+                <div class="mb-3 fw-bold text-ylw text-uppercase">Координационная роль</div>
+                <div class="mb-3 w-50 fw-bold fs-2 text-white">Научно-технический совет ХГПУ</div>
+                <div style="width: 80px; height: 3px;" class="mb-3 bg-ylw"></div>
+                <div class="fs-5 text-white">Рассмотрение вопросов, экспертиза и подготовка рекомендаций</div>
+            </div>
+            <div class="col">
+                <div class="px-5 py-4">
+                    <div class="mb-3 pb-3 fw-bold text-aquamarine text-uppercase border-bottom">УЧАСТНИКИ ВЗАИМОДЕЙСТВИЯ
+                    </div>
+                    <div class="mb-3 pb-3 border-bottom">
+                        <div class="fw-bold fs-5">Научный отдел ХГПУ</div>
+                        <div>Организация и сопровождение научной деятельности</div>
+                    </div>
+                    <div class="mb-3 pb-3 border-bottom">
+                        <div class="fw-bold fs-5">Ученый совет ХГПУ</div>
+                        <div>Коллегиальное рассмотрение основных вопросов университета</div>
+                    </div>
+                    <div class="mb-3 pb-3 border-bottom">
+                        <div class="fw-bold fs-5">Ученые советы институтов и кафедры</div>
+                        <div>Экспертиза профильных направлений и инициатив</div>
+                    </div>
+                    <div>
+                        <div class="fw-bold fs-5">Иные органы, должностные лица, работники и коллективы работников ХГПУ
+                        </div>
+                        <div>Реализация решений и участие в подготовке материалов</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container">
+        <div class="mb-4 text-uppercase fw-bold fs-4">ДОКУМЕНТЫ</div>
+        <ul>
+            <li><a href="https://cloud.hgpurf.ru/index.php/s/RJ3YjBEbDDyXSfx" target="_blank" class="text-black text-decoration-none fs-5">Положение о
+                    научно-техническом совете ФГБОУ ВО “Херсонский государственный педагогический университет” (утв.
+                    приказом ректора № 63-О/2 01.11.2024)</a></li>
+            <li><a href="https://cloud.hgpurf.ru/index.php/s/D4C5tCLbNE2kDyY?openfile=true" target="_blank" class="text-black text-decoration-none fs-5">План
+                    заседаний НТС ХГПУ на 2026 год</a></li>
+        </ul>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,443 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}
+Госзадания по науке ХГПУ
+{% endblock %}
+{% block content %}
+<main class="main">
+    <div class="py-4">
+        <div class="container">
+            <div style="height: 220px;
+                        background-image: url('{% static 'bootstrap\img\gos_zadanija\gos-zadanija-banner.png' %}');
+                        background-repeat: no-repeat;
+                        background-size: cover;
+                        background-position-y: 85%;
+                        position: relative;
+                        overflow: hidden;
+                        border-radius: 15px">
+                <div class="media-banner-overlay position-absolute opacity-50"></div>
+            </div>
+            <div class="py-4">
+                <nav style="--bs-breadcrumb-divider: '»'" aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="/">Главная</a></li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="#">Наука</a>
+                        </li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="#">Госзадания по науке ХГПУ</a>
+                        </li>
+                    </ol>
+                </nav>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <div class="mb-3 text-uppercase text-dark-green fw-bold">Наука ХГПУ</div>
+                    <div class="mb-3 text-black fw-bold fs-1 lh-1">Государственные<br>задания по науке</div>
+                    <div class="mb-3 fs-5 text-black">ХГПУ выполняет научные исследования по заказу Министерства
+                        просвещения Российской Федерации. Темы одобрены Министерством просвещения и Российской академией
+                        наук, на их выполнение выделено финансирование.</div>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <div class="px-3 py-1 d-inline-flex bg-beige rounded-3 border border-warning fw-medium">
+                            Минпросвещения России</div>
+                        <div class="px-3 py-1 d-inline-flex bg-beige rounded-3 border border-warning fw-medium">
+                            Российская академия наук</div>
+                        <div class="px-3 py-1 d-inline-flex bg-beige rounded-3 border border-warning fw-medium">
+                            Минобразования Херсонской области</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="row row-cols-lg-2 g-4">
+                        <div class="col">
+                            <div
+                                class="h-100 d-flex rounded-4 bg-dark-green overflow-hidden border-start border-warning border-5">
+                                <div class="px-4 py-2">
+                                    <div class="mb-2 text-ylw fw-bold fs-36">10</div>
+                                    <div class="text-white">научных тем по государственному заданию</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div
+                                class="h-100 d-flex rounded-4 bg-gray overflow-hidden border-start border-warning border-5">
+                                <div class="px-4 py-2">
+                                    <div class="mb-2 text-black fw-bold fs-36">3</div>
+                                    <div class="text-black">года выполнения: 2024–2026</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div
+                                class="h-100 d-flex rounded-4 bg-gray overflow-hidden border-start border-warning border-5">
+                                <div class="px-4 py-2">
+                                    <div class="mb-2 text-black fw-bold fs-36">4</div>
+                                    <div class="text-black fs-13">темы в работе в 2026 году</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div
+                                class="h-100 d-flex rounded-4 bg-dark-green overflow-hidden border-start border-warning border-5">
+                                <div class="px-4 py-2">
+                                    <div class="mb-2 text-ylw fw-bold fs-36">3 + 1</div>
+                                    <div class="text-white">учебника и методические рекомендации по заданию региона
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="py-5 bg-gray">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Фокус исследований</div>
+            <div class="mb-3 text-black fw-bold fs-2 lh-1">Наука для новых регионов России</div>
+            <div class="row align-items-center">
+                <div class="col">
+                    <div class="px-4 py-4 bg-dark-green rounded-4 text-white">
+                        <div style="font-size: 56px; font-weight: 800;" class="text-ylw lh-1">6 из 10</div>
+                        <div class="mb-2 fs-5">тем государственного задания посвящены новым регионам Российской
+                            Федерации и Херсонской области.</div>
+                        <div class="opacity-75">Исследования решают задачи интеграции, гражданской идентичности и
+                            кадрового обеспечения региона.</div>
+                    </div>
+                </div>
+                <div class="col d-flex flex-column gap-2">
+                    <div class="d-flex align-items-center">
+                        <div class="w-50 fw-semibold">Гражданская идентичность и патриотизм</div>
+                        <div class="w-50 d-flex align-items-center gap-3">
+                            <div style="height: 14px;" class="w-100 bg-ylw rounded-4"></div>
+                            <div class="flex-shrink-1 fw-bold">3</div>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <div class="w-50 fw-semibold">Профориентация и кадры</div>
+                        <div class="w-50 d-flex align-items-center gap-3">
+                            <div style="height: 14px;"
+                                class="w-100 bg-white rounded-4 position-relative overflow-hidden">
+                                <div style="width: 66%;"
+                                    class="position-absolute bg-dark-green top-0 start-0 h-100 rounded-4"></div>
+                            </div>
+                            <div class="flex-shrink-1 fw-bold">2</div>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <div class="w-50 fw-semibold">Психология молодёжи</div>
+                        <div class="w-50 d-flex align-items-center gap-3">
+                            <div style="height: 14px;"
+                                class="w-100 bg-white rounded-4 position-relative overflow-hidden">
+                                <div style="width: 66%;" class="position-absolute bg-ylw top-0 start-0 h-100 rounded-4">
+                                </div>
+                            </div>
+                            <div class="flex-shrink-1 fw-bold">2</div>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <div class="w-50 fw-semibold">Психология молодёжи</div>
+                        <div class="w-50 d-flex align-items-center gap-3">
+                            <div style="height: 14px;"
+                                class="w-100 bg-white rounded-4 position-relative overflow-hidden">
+                                <div style="width: 33%;"
+                                    class="position-absolute bg-dark-green top-0 start-0 h-100 rounded-4"></div>
+                            </div>
+                            <div class="flex-shrink-1 fw-bold">1</div>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <div class="w-50 fw-semibold">Психология молодёжи</div>
+                        <div class="w-50 d-flex align-items-center gap-3">
+                            <div style="height: 14px;"
+                                class="w-100 bg-white rounded-4 position-relative overflow-hidden">
+                                <div style="width: 33%;" class="position-absolute bg-ylw top-0 start-0 h-100 rounded-4">
+                                </div>
+                            </div>
+                            <div class="flex-shrink-1 fw-bold">1</div>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <div class="w-50 fw-semibold">Психология молодёжи</div>
+                        <div class="w-50 d-flex align-items-center gap-3">
+                            <div style="height: 14px;"
+                                class="w-100 bg-white rounded-4 position-relative overflow-hidden">
+                                <div style="width: 33%;"
+                                    class="position-absolute bg-dark-green top-0 start-0 h-100 rounded-4"></div>
+                            </div>
+                            <div class="flex-shrink-1 fw-bold">1</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="py-5">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Темы исследований</div>
+            <div class="mb-3 text-black fw-bold fs-2 lh-1">Научные темы по годам</div>
+            <div class="mb-3 opacity-75">Каждая тема ведёт на отдельную страницу с целями, коллективом и результатами.
+            </div>
+            <div class="mb-5 row row-cols-lg-2 g-4">
+                <div class="col">
+                    <div
+                        class="h-100 p-4 d-flex flex-column justify-content-between gap-3 bg-dark-green rounded-4 text-white">
+                        <div class="d-flex gap-2">
+                            <div class="px-3 py-1 fw-semibold text-black bg-ylw rounded-3 lh-1">2026</div>
+                            <div class="px-3 py-1 fw-semibold bg border rounded-3 lh-1">Выполняется</div>
+                        </div>
+                        <div class="fw-semibold">
+                            Организационно-методическая подготовка студентов педагогических вузов к наставничеству и
+                            просветительской деятельности в контексте духовно-нравственного развития молодежи
+                        </div>
+                        <div
+                            class="px-3 py-1 d-inline-flex align-self-start fw-semibold border border-warning rounded-3 lh-1">
+                            Подготовка педагогов</div>
+                        <div style="border-top: 1px dashed; border-color: rgb(255, 255, 255, 0.5);" class="mb-3"></div>
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div class="opacity-75">Руководитель: РАТОВСКАЯ С.В.</div>
+                            <a href="{% url 'gos_zadanija' 'gos_zadanie_1' %}"
+                                class="px-3 py-1 d-inline-flex bg-ylw rounded-3 text-decoration-none text-black fw-medium white-link-hov">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div
+                        class="h-100 p-4 d-flex flex-column justify-content-between gap-3 bg-dark-green rounded-4 text-white">
+                        <div class="d-flex gap-2">
+                            <div class="px-3 py-1 fw-semibold text-black bg-ylw rounded-3 lh-1">2026</div>
+                            <div class="px-3 py-1 fw-semibold bg border rounded-3 lh-1">Выполняется</div>
+                        </div>
+                        <div class="fw-semibold">
+                            Научно-методическое обеспечение педагогов естественно-научного цикла к профориентационной
+                            работе с учётом социально-экономических условий Херсонской области
+                        </div>
+                        <div
+                            class="px-3 py-1 d-inline-flex align-self-start fw-semibold border border-warning rounded-3 lh-1">
+                            Профориентация и кадры</div>
+                        <div style="border-top: 1px dashed; border-color: rgb(255, 255, 255, 0.5);" class="mb-3"></div>
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div class="opacity-75">Руководитель: АНИСИМОВА Л.С.</div>
+                            <a href="{% url 'gos_zadanija' 'gos_zadanie_2' %}"
+                                class="px-3 py-1 d-inline-flex bg-ylw rounded-3 text-decoration-none text-black fw-medium white-link-hov">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div
+                        class="h-100 p-4 d-flex flex-column justify-content-between gap-3 bg-dark-green rounded-4 text-white">
+                        <div class="d-flex gap-2">
+                            <div class="px-3 py-1 fw-semibold text-black bg-ylw rounded-3 lh-1">2026</div>
+                            <div class="px-3 py-1 fw-semibold bg border rounded-3 lh-1">Выполняется</div>
+                        </div>
+                        <div class="fw-semibold">
+                            Разработка модели построения жизненной перспективы студентами педагогических университетов
+                            воссоединенных регионов РФ
+                        </div>
+                        <div
+                            class="px-3 py-1 d-inline-flex align-self-start fw-semibold border border-warning rounded-3 lh-1">
+                            Психология молодёжи</div>
+                        <div style="border-top: 1px dashed; border-color: rgb(255, 255, 255, 0.5);" class="mb-3"></div>
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div class="opacity-75">Руководитель: ПОПЕЛЬЧУК Г.А.</div>
+                            <a href="{% url 'gos_zadanija' 'gos_zadanie_3' %}"
+                                class="px-3 py-1 d-inline-flex bg-ylw rounded-3 text-decoration-none text-black fw-medium white-link-hov">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div
+                        class="h-100 p-4 d-flex flex-column justify-content-between gap-3 bg-dark-green rounded-4 text-white">
+                        <div class="d-flex gap-2">
+                            <div class="px-3 py-1 fw-semibold text-black bg-ylw rounded-3 lh-1">2026</div>
+                            <div class="px-3 py-1 fw-semibold bg border rounded-3 lh-1">Выполняется</div>
+                        </div>
+                        <div class="fw-semibold">
+                            Разработка модели комплексного методического сопровождения будущих педагогов по формированию
+                            гражданской идентичности обучающихся новых регионов РФ
+                        </div>
+                        <div
+                            class="px-3 py-1 d-inline-flex align-self-start fw-semibold border border-warning rounded-3 lh-1">
+                            Гражданская идентичность и патриотизм</div>
+                        <div style="border-top: 1px dashed; border-color: rgb(255, 255, 255, 0.5);" class="mb-3"></div>
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div class="opacity-75">Руководитель: ШУШАРА Т.В.</div>
+                            <a href="{% url 'gos_zadanija' 'gos_zadanie_4' %}"
+                                class="px-3 py-1 d-inline-flex bg-ylw rounded-3 text-decoration-none text-black fw-medium white-link-hov">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex flex-column justify-content-between gap-3 border rounded-4 text-black">
+                        <div class="d-flex gap-2">
+                            <div class="px-3 py-1 fw-semibold text-white bg-dark-green rounded-3 lh-1">2025</div>
+                            <div class="px-3 py-1 fw-semibold border border-dark-green rounded-3 lh-1">Завершена</div>
+                        </div>
+                        <div class="fw-semibold">
+                            Научно-методическое обеспечение формирования готовности студентов к сопровождению детей с
+                            ОВЗ при дистанционном формате подготовки будущих педагогов-психологов
+                        </div>
+                        <div
+                            class="px-3 py-1 d-inline-flex align-self-start fw-semibold border border-warning bg-beige rounded-3 lh-1">
+                            Инклюзия</div>
+                        <div style="border-top: 1px dashed; border-color: #123F4C" class="mb-3"></div>
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div class="opacity-75">Руководитель: АНИСИМОВА Л.С.</div>
+                            <a href="{% url 'gos_zadanija' 'gos_zadanie_5' %}"
+                                class="px-3 py-1 d-inline-flex bg-ylw rounded-3 text-decoration-none text-black fw-medium white-link-hov">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex flex-column justify-content-between gap-3 border rounded-4 text-black">
+                        <div class="d-flex gap-2">
+                            <div class="px-3 py-1 fw-semibold text-white bg-dark-green rounded-3 lh-1">2025</div>
+                            <div class="px-3 py-1 fw-semibold border border-dark-green rounded-3 lh-1">Завершена</div>
+                        </div>
+                        <div class="fw-semibold">
+                            Разработка стратегии формирования кадрового потенциала через работу с одаренными детьми
+                            новых регионов в условиях вхождения в социально-экономическое пространство РФ
+                        </div>
+                        <div
+                            class="px-3 py-1 d-inline-flex align-self-start fw-semibold border border-warning bg-beige rounded-3 lh-1">
+                            Профориентация и кадры</div>
+                        <div style="border-top: 1px dashed; border-color: #123F4C" class="mb-3"></div>
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div class="opacity-75">Руководитель: ШУШАРА Т.В.</div>
+                            <a href="{% url 'gos_zadanija' 'gos_zadanie_6' %}"
+                                class="px-3 py-1 d-inline-flex bg-ylw rounded-3 text-decoration-none text-black fw-medium white-link-hov">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex flex-column justify-content-between gap-3 border rounded-4 text-black">
+                        <div class="d-flex gap-2">
+                            <div class="px-3 py-1 fw-semibold text-white bg-dark-green rounded-3 lh-1">2025</div>
+                            <div class="px-3 py-1 fw-semibold border border-dark-green rounded-3 lh-1">Завершена</div>
+                        </div>
+                        <div class="fw-semibold">
+                            Разработка модели формирования гражданской идентичности будущих педагогов новых регионов РФ
+                            средствами медиапедагогики
+                        </div>
+                        <div
+                            class="px-3 py-1 d-inline-flex align-self-start fw-semibold border border-warning bg-beige rounded-3 lh-1">
+                            Гражданская идентичность и патриотизм</div>
+                        <div style="border-top: 1px dashed; border-color: #123F4C" class="mb-3"></div>
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div class="opacity-75">Руководитель: ШАШКОВА Н.И.</div>
+                            <a href="{% url 'gos_zadanija' 'gos_zadanie_7' %}"
+                                class="px-3 py-1 d-inline-flex bg-ylw rounded-3 text-decoration-none text-black fw-medium white-link-hov">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 p-4 d-flex flex-column justify-content-between gap-3 border rounded-4 text-black">
+                        <div class="d-flex gap-2">
+                            <div class="px-3 py-1 fw-semibold text-white bg-dark-green rounded-3 lh-1">2025</div>
+                            <div class="px-3 py-1 fw-semibold border border-dark-green rounded-3 lh-1">Завершена</div>
+                        </div>
+                        <div class="fw-semibold">
+                            Формирование образного восприятия Героев новейшего времени у детей младшего школьного
+                            возраста
+                        </div>
+                        <div
+                            class="px-3 py-1 d-inline-flex align-self-start fw-semibold border border-warning bg-beige rounded-3 lh-1">
+                            Гражданская идентичность и патриотизм</div>
+                        <div style="border-top: 1px dashed; border-color: #123F4C" class="mb-3"></div>
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div class="opacity-75">Руководитель: БЕЛЕНЦОВ С.И.</div>
+                            <a href="{% url 'gos_zadanija' 'gos_zadanie_8' %}"
+                                class="px-3 py-1 d-inline-flex bg-ylw rounded-3 text-decoration-none text-black fw-medium white-link-hov">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div
+                        class="h-100 p-4 d-flex flex-column justify-content-between gap-3 bg-beige border rounded-4 text-black">
+                        <div class="d-flex gap-2">
+                            <div class="px-3 py-1 fw-semibold text-white bg-dark-green rounded-3 lh-1">2024</div>
+                            <div class="px-3 py-1 fw-semibold border border-dark-green rounded-3 lh-1">Завершена</div>
+                        </div>
+                        <div class="fw-semibold">
+                            Социально-психологические факторы интеграции студентов университетов новых субъектов в
+                            социокультурное пространство РФ
+                        </div>
+                        <div
+                            class="px-3 py-1 d-inline-flex align-self-start fw-semibold border border-warning bg-beige rounded-3 lh-1">
+                            Психология молодёжи</div>
+                        <div style="border-top: 1px dashed; border-color: #123F4C" class="mb-3"></div>
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div class="opacity-75">Руководитель: БЛИНОВА Е.Е.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div
+                        class="h-100 p-4 d-flex flex-column justify-content-between gap-3 bg-beige border rounded-4 text-black">
+                        <div class="d-flex gap-2">
+                            <div class="px-3 py-1 fw-semibold text-white bg-dark-green rounded-3 lh-1">2024</div>
+                            <div class="px-3 py-1 fw-semibold border border-dark-green rounded-3 lh-1">Завершена</div>
+                        </div>
+                        <div class="fw-semibold">
+                            Разработка модели реализации образовательных программ педагогического вуза в условиях
+                            применения дистанционных образовательных технологий и электронного обучения
+                        </div>
+                        <div
+                            class="px-3 py-1 d-inline-flex align-self-start fw-semibold border border-warning bg-beige rounded-3 lh-1">
+                            Цифровое обучение</div>
+                        <div style="border-top: 1px dashed; border-color: #123F4C" class="mb-3"></div>
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div class="opacity-75">Руководитель: ШАШКОВА Н.И.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mb-5 px-5 py-5 d-flex align-items-start bg-gray border rounded-4 gap-4">
+                <div class="p-4 d-flex align-items-center justify-content-center border rounded-circle bg-white">
+                    <img style="width: 124px; height: 124px;" class="object-fit-cover"
+                        src="{% static 'bootstrap/img/gos_zadanija/gerb.png' %}" alt="">
+                </div>
+                <div>
+                    <div class="mb-3 text-uppercase text-dark-green fw-bold">Задание региона · 2024</div>
+                    <div class="mb-3 text-black fw-bold fs-2 lh-1">Задание Министерства образования Херсонской области
+                    </div>
+                    <div class="fs-5">
+                        <p>По заданию Министерства образования Херсонской области в 2024 году научный отдел ХГПУ
+                            курировал работу по написанию трёх учебников истории для 5, 6 и 7 классов "История нашего
+                            края" (Херсонская область) и методических рекомендаций для учителя истории по изучению
+                            данного курса.</p>
+                        <p>Был сформирован авторский коллектив и получен грант на подготовку и издание. Учебник
+                            представлен в Министерство образования Херсонской области. Каждый член авторского коллектива
+                            получил Благодарность Министерства образования Херсонской области ко Дню учителя.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mb-5 px-5 py-5 rounded-4 bg-ylw border-start border-5 border-dark-green">
+                <div class="d-flex align-items-end justify-content-between gap-3">
+                    <div>
+                        <div class="mb-2 fw-bold text-dark-green text-uppercase">Контакты</div>
+                        <div class="mb-2 fw-bold fs-2 text-black">
+                            Научный отдел ХГПУ
+                        </div>
+                        <div class="text-black fs-5">Консультации по выполнению государственных заданий: подготовка
+                            заявок на темы, состав коллективов, отчётность и публикация результатов.</div>
+                    </div>
+                    <div class="py-4 px-5 flex-shrink-0 bg-white rounded-4">
+                        <div class="mb-2 fw-bold text-uppercase text-dark-green">Координация госзаданий</div>
+                        <div class="mb-2 fw-bold fs-5">ШУШАРА Татьяна Викторовна</div>
+                        <div class="d-flex flex-column gap-2 text-dark-green fs-6">
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="text-uppercase text-black opacity-50 fw-semibold">E-MAIL</span>
+                                <span>shusharatv@hgpurf.ru</span>
+                            </div>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="text-uppercase text-black opacity-50 fw-semibold">Телефон</span>
+                                <span>+7 (978) 887-69-45</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+{% endblock %}

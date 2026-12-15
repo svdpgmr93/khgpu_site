@@ -1,0 +1,232 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Образцы документов для защиты диссертации{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="py-4">
+        <nav style="--bs-breadcrumb-divider: '>>';" aria-label="breadcrumb" class="mb-5">
+            <ol class="breadcrumb fw-medium">
+                <li class="breadcrumb-item">
+                    <a href="{% url 'main' %}">Главная</a>
+                </li>
+                <li class="breadcrumb-item" aria-current="page">
+                    <a href="{% url 'main' %}">Наука</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="{% url 'dis_consil' %}">Диссертационный совет ХГПУ</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="#">Образцы документов для защиты диссертации</a>
+                </li>
+            </ol>
+        </nav>
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">ДИССЕРТАЦИОННЫЙ СОВЕТ 33.2.033.01</div>
+        <div class="mb-3 text-black fw-bold fs-1">Образцы документов для защиты диссертации</div>
+        <div class="mb-4 text-black fs-5">На данной странице представлен перечень документов, которые соискатель учёной
+            степени представляет в диссертационный совет для предварительного рассмотрения, и образцы (шаблоны)
+            документов, которые нужно скачать, заполнить и приложить к пакету.</div>
+        <div class="mb-3 text-black fw-bold fs-2">Перечень документов, предоставляемых соискателями ученых степеней в
+            диссертационный совет для предварительного рассмотрения</div>
+        <div class="mb-4 text-black fs-5">На этапе предварительного рассмотрения соискатель представляет в
+            диссертационный совет полный пакет документов: диссертацию, автореферат, справки, отзывы и сопроводительные
+            материалы. Состав пакета зависит от типа работы - кандидатской или докторской, - а также от наличия
+            соавторов и научного руководителя.</div>
+    </div>
+    <div class="mb-5 border-bottom border-2 border-warning"></div>
+    <ol class="mb-5 fs-5 text-black">
+        <li class="fw-bold"><a class="text-black text-decoration-none text-ylw-hov"
+                href="https://docs.yandex.ru/docs/view?url=ya-browser%3A%2F%2F4DT1uXEPRrJRXlUFoewruC-ybzABS_eU279WYC2CmJ-Ip2CM1ZcIDarYmqmXYMCXNoecrqMxlKi6ByrOZh25wKz0OR459Yrk9JKjS2cuYngp438MU78h3246l3m9Bz6cqOXY-fmzeQ2211fO26hg5w%3D%3D%3Fsign%3DS_ArpJU6_T1ByG1EuU2K1IGq97yB7VtmKbSe4Hi8WDc%3D&name=1-Заявление-соискателя-в-Совет.docx&nosw=1"
+                target="_blank">Заявление
+                соискателя</a> - 1 экз.</li>
+        <li class="fw-bold"><a class="text-black text-decoration-none text-ylw-hov"
+                href="https://docs.yandex.ru/docs/view?url=ya-browser%3A%2F%2F4DT1uXEPRrJRXlUFoewruFB1n0u1CeP6sTapts9k-zn7_6DrYffZzeCnh1Ve8v-jCehBFaXVlnID6Eqn9oeEqrbD_qTB7Q4J-3GbyzD-nTLQdEIgXYqd57VZPEtp0Ic2VPyFQCuA3CocquECq4IUUA%3D%3D%3Fsign%3DDk_jbC-hRUuLMFdtfirdH792xudGszreuuvli074kqM%3D&name=2-Согласие-на-обработку-персональных-данных.docx&nosw=1">Согласие
+                на обработку персональных данных</a> - 1 экз.</li>
+        <li>Подтверждение размещения на сайте организации полного текста диссертации (распечатка страницы с сайта с
+            указанием даты размещения) - 1 экз.</li>
+        <li class="fw-bold">Для соискателя ученой степени кандидата наук:</li>
+        <div>4.1. Заверенная нотариально либо по месту работы (учебы) копия документа установленного образца о высшем
+            образовании (диплома специалиста, диплома магистра, диплома об окончании аспирантуры (адъюнктуры) с
+            приложением к нему для лиц, получивших образование в иностранном государстве, копии документа,
+            удостоверяющего признание в Российской Федерации образования и (или) квалификации, полученных в иностранном
+            государстве, с предоставлением тех же академических и (или) профессиональных прав, что и обладателям высшего
+            образования, полученного в Российской Федерации (специалитет, магистратура, аспирантура (адъюнктура), за
+            исключением случаев, когда высшее образование, полученное в иностранном государстве, подпадает под действие
+            международных договоров о взаимном признании либо получено в иностранной образовательной организации,
+            входящей в перечень, который устанавливается Правительством Российской Федерации) - 1 экз.</div>
+        <div>4.2. Документ, подтверждающий сдачу кандидатских экзаменов - 1 экз.</div>
+        <ul>
+            <li>результаты кандидатских экзаменов, полученные до 13 июля 2014 г., подтверждаются удостоверением об их
+                сдаче;</li>
+            <li>результаты кандидатских экзаменов, полученные с 13 июля 2014 г., по 14 октября 2021 г. подтверждаются
+                справкой об обучении или о периоде обучения;</li>
+            <li>справка о сдаче кандидатских экзаменах (для экзаменов, сданных с 15 октября 2021 г.)</li>
+        </ul>
+        <div>4.3. Нотариально заверенная копия свидетельства о заключении брака или свидетельства о перемене имени (если
+            документы на разные фамилии) - 1 экз.</div>
+        <li><span class="fw-bold">Для соискателя ученой степени доктора наук:</span> заверенная нотариально либо по
+            месту работы (учебы) копия
+            диплома кандидата наук (лица, получившие ученую степень в иностранном государстве, дополнительно
+            предоставляют копию свидетельства о признании ученой степени, полученной в иностранном государстве, за
+            исключением случаев, когда иностранные ученые степени подпадают под действие международных договоров
+            Российской Федерации, а также получены в иностранных образовательных организациях и научных организациях,
+            перечень которых устанавливается Правительством Российской Федерации) - 1 экз.</li>
+        <li>Диссертация в твердом переплете с подписью на титульном листе для соискателя ученой степени
+            кандидата/доктора наук в количестве – 2 экз.</li>
+        <li>Рукопись автореферата диссертации в машинописном виде на бумажном носителе и в электронной форме - 1 экз.
+        </li>
+        <li>Положительное Заключение организации, где выполнялась диссертация (согласно форме, принятой Решением
+            Президиума ВАК от 22.06.12 №25/52), утвержденного руководителем (заместителем руководителя) организации.
+            Подпись руководителя (заместителя руководителя) организации должны быть заверены печатью данной организации
+            - 1 экз. (<a href="https://cloud.hgpurf.ru/index.php/s/jEPqnP6AYBmqgxj?openfile=true" target="_blank"
+                class="text-decoration-none text-black fw-bold text-ylw-hov">скачать форму документа</a>)</li>
+        <li>Отзыв научного руководителя (консультанта) - 1 экз. (<a
+                href="https://cloud.hgpurf.ru/index.php/s/NoLiwLCH5aegMfQ?openfile=true" target="_blank"
+                class="text-decoration-none text-black fw-bold text-ylw-hov">ознакомиться с требованиями к отзыву</a>)
+        </li>
+        <li>Копии публикаций соискателя в рецензируемых научных журналах - 1 экз.</li>
+        <li>Список опубликованных научных работ по форме 16 - 1 экз. (<a
+                href="https://docs.yandex.ru/docs/view?url=ya-browser%3A%2F%2F4DT1uXEPRrJRXlUFoewruEqRzVRSqlBLl90QTHJ5nZKqTm7tF-WjVI7-mt25WXDlkQXBSbLfX_GVWo0AqeIh1w0eTazCjM6BVF3lF6Q5kHOPu-16GC535IWgIHunAjbLYmCnr2siudtkc6WA5fsGtA%3D%3D%3Fsign%3DpVfxVnEmg8Qa7N9kwBCuQRGwo5sY6j_gzFqmdCGxkgA%3D&name=Форма_16.doc&nosw=1"
+                target="_blank" class="text-decoration-none text-black fw-bold text-ylw-hov">скачать шаблон
+                документа</a>)</li>
+    </ol>
+    <div style="height: 2px;" class="mb-5 bg-dark-green"></div>
+    <div class="mb-3 text-black fw-bold fs-2">Образцы документов</div>
+    <div class="mb-4 text-black fs-5">Формы и рекомендации для подготовки документов по научной аттестации.</div>
+    <div class="mb-3 d-flex gap-5">
+        <div class="w-25 fw-semibold fs-3 text-dark-green">Сведения и порядок представления</div>
+        <div class="w-100 d-flex flex-column gap-2">
+            <a href="https://docviewer.yandex.ru/?url=ya-browser%3A%2F%2F4DT1uXEPRrJRXlUFoewruAqoFmRMkp-0orA_Ej2mbF2Tm9l-jDbxfnJ_5O8h90MvfN49NzMvtVcAHH1qLQiMQDgTq0239nQ7JvqqWy3bZ6kqe0bAg3wfPyxgwy_MmceuRLVg7C63hdGCApABYH3goA%3D%3D%3Fsign%3DqxwB3nGGxrZsYdlZJOfp7DaYgBjIm92qhGoLwzyiLts%3D&name=1_Сведения-О-СОИСКАТЕЛЕ-для-ФИС-ГНА.docx"
+                target="_blank"
+                class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+                <div class="d-flex align-items-center gap-3">
+                    <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/docx-icon.svg' %}" alt="">
+                    <div>
+                        <div>Сведения о соискателе (для ФИСГНА)</div>
+                    </div>
+                </div>
+            </a>
+            <a href="https://docs.yandex.ru/docs/view?url=ya-browser%3A%2F%2F4DT1uXEPRrJRXlUFoewruKGEtqV6Zi8MlzIy9GEuDeycfvwI0_YEUXTYS8Nhht_1sN6GB2jal62uMhjH7WvzG4ASj-_G7TOqc1po-a6P7KRWN5ZiXPj-bqhw5_xjbl5ptj90f--Sp9MzHjBbSEYWOQ%3D%3D%3Fsign%3DVJ-gq85EiUDMS76Wh4OHG706Ev9D_drj-Px00y7Pv7s%3D&name=2_Письмо-О-СОГЛАСИИ-ОФИЦИАЛЬНЫЙ-ОППОНЕНТ.docx&nosw=1"
+                target="_blank"
+                class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+                <div class="d-flex align-items-center gap-2">
+                    <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/docx-icon.svg' %}" alt="">
+                    <div>
+                        <div>Сведения об оппонентах и ведущей организации (ФИСГНА)</div>
+                    </div>
+                </div>
+            </a>
+            <a href="https://docviewer.yandex.ru/?url=ya-browser%3A%2F%2F4DT1uXEPRrJRXlUFoewruPZDfTg5LtvVPpfcR888Wd-7jNEkl2H33dmQuzxSI8ZLgSSnRDM3wFrVNbRcOJYvmAClyR4p1z9ugiOhBWb4IkDhE8o07BwLTN7kFnUFQtBglb7Kbg1V_bFsNHXO3fm3mA%3D%3D%3Fsign%3D0wEJVYMyleiwVU4Ttt5_cFydQ2khDMi6z7rmbhDUflc%3D&name=9_Порядок-ПРЕДСТАВЛЕНИЯ-ЭЛЕКТРОННЫХ-ФОРМ.docx"
+                target="_blank"
+                class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+                <div class="d-flex align-items-center gap-3">
+                    <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/docx-icon.svg' %}" alt="">
+                    <div>
+                        <div>Порядок представления электронных форм документов</div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="mb-5 border-bottom border-warning"></div>
+    <div class="mb-3 d-flex gap-5">
+        <div class="w-25 fw-semibold fs-3 text-dark-green">Согласия оппонентов и организаций</div>
+        <div class="w-100 d-flex flex-column gap-2">
+            <a href="https://docs.yandex.ru/docs/view?url=ya-browser%3A%2F%2F4DT1uXEPRrJRXlUFoewruNXgmXeJxzJyy9IeEpkpHsLxkyU-vHtNDisgqTPp3ZRyJH0V2WRLTTeHL1dIguQUMrCaGsLRsMHikf4Gdjw-RKvzlIclMHdraJymE0hGDu9IirwnEzpmeuLKplrnukwKUA%3D%3D%3Fsign%3DrrQUettUJd6-IqnjdyzcQj7IH5dqjSu-ykTIWK9MYbU%3D&name=2_Письмо-О-СОГЛАСИИ-ОФИЦИАЛЬНЫЙ-ОППОНЕНТ.docx&nosw=1"
+                target="_blank"
+                class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+                <div class="d-flex align-items-center gap-3">
+                    <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/docx-icon.svg' %}" alt="">
+                    <div>
+                        <div>Письмо о согласии оппоненту</div>
+                    </div>
+                </div>
+            </a>
+            <a href="https://docs.yandex.ru/docs/view?url=ya-browser%3A%2F%2F4DT1uXEPRrJRXlUFoewruBTmGoRJ_Ki5jm_dgamGWrYrsawxlgxuT1FVl8I1bYq6Geq9XfObhYfgubqYxbuy5rUeDYWlKFN2clVWLT-cn0zufn_2Bcr_CZiM8DFO3DXVIkQQ9Wkix7xClvmRXazO6A%3D%3D%3Fsign%3Dv2AhgxF-YnIcf7s9cKeZg6SFLncGUgWlKrNoyWsm97c%3D&name=3_Письмо-О-СОГЛАСИИ-ВЕДУЩАЯ-ОРГАНИЗАЦИЯ.docx&nosw=1"
+                target="_blank"
+                class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+                <div class="d-flex align-items-center gap-2">
+                    <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/docx-icon.svg' %}" alt="">
+                    <div>
+                        <div>Письмо о согласии ведущей организации</div>
+                    </div>
+                </div>
+            </a>
+            <a href="https://docviewer.yandex.ru/?url=ya-browser%3A%2F%2F4DT1uXEPRrJRXlUFoewruCv1Yo3IjyJAg-W3K9r3Y3KeCpseD8uJ8ty0bIrUwRU2yPOzjR2rmPp8H1jlEnP0FK19jU9lPools3oHnJV4y37eqYawzhEBh1c4UQrUuXkFB15HwPWW6Sc1vrEhtSa4Ng%3D%3D%3Fsign%3DL4oklB1sM2RWnkifoCBNvyxrDJz-InHKliv95uiE3l4%3D&name=4_Рекомендованный-образец-СОГЛАСИЯ-оппонента-2024.docx"
+                target="_blank"
+                class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+                <div class="d-flex align-items-center gap-3">
+                    <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/docx-icon.svg' %}" alt="">
+                    <div>
+                        <div>Рекомендованный образец согласия оппонента</div>
+                    </div>
+                </div>
+            </a>
+            <a href="https://docviewer.yandex.ru/?url=ya-browser%3A%2F%2F4DT1uXEPRrJRXlUFoewruGt8rj3QDz2gDsqgXyrt8n7ALRlIfIv2K7mSqyqa1umxRr8ySHA9bg9hw_yQX9jjtOGy-HPlcNBsU5gs6qJBl7e7tigbqRlh4jkqM9zf_WFLXgZz8Sn5YK6uzuqLeAGNfw%3D%3D%3Fsign%3DMR7BsTXMtBbkuq4n-EwW05CdC13bXFn83DRp2bp-RNY%3D&name=5_Рекомендованный-образец-СОГЛАСИЯ-ведущей-организации-2024.docx"
+                target="_blank"
+                class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+                <div class="d-flex align-items-center gap-3">
+                    <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/docx-icon.svg' %}" alt="">
+                    <div>
+                        <div>Рекомендованный образец согласия ведущей организации</div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="mb-5 border-bottom border-warning"></div>
+    <div class="mb-5 d-flex gap-5">
+        <div class="w-25 fw-semibold fs-3 text-dark-green">Отзывы: запросы и рекомендации</div>
+        <div class="w-100 d-flex flex-column gap-2">
+            <a href="https://docs.yandex.ru/docs/view?url=ya-browser%3A%2F%2F4DT1uXEPRrJRXlUFoewruJXuhCJ_LhqJwxZm-AW9Omndjwwus8HaX9UsCShZDnFDD3S-QQtqxWR5Opuh9SVkNKpBgIxvwMiSHT-oaKvzBzX2vXswoy0m70d6qxi7m4-iFLJb7oHoYUn8K2ZVrr7zzw%3D%3D%3Fsign%3DlUpkKl5t4ZJ_MwgXIrf_rVLR4MilIFgGuaSsyAaBXTU%3D&name=6_Письмо-О-ПРЕДОСТАВЛЕНИИ-ОТЗЫВА-ВЕДУЩАЯ-ОРГАНИЗАЦИЯ.docx&nosw=1"
+                target="_blank"
+                class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+                <div class="d-flex align-items-center gap-3">
+                    <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/docx-icon.svg' %}" alt="">
+                    <div>
+                        <div>Письмо в ведущую организацию (о представлении отзыва)</div>
+                    </div>
+                </div>
+            </a>
+            <a href="https://docs.yandex.ru/docs/view?url=ya-browser%3A%2F%2F4DT1uXEPRrJRXlUFoewruL79AsKhistnbM32UtBE8ePuf_psFC0_nfH5uhJn5SwypiUK9CSKfoxsOW4zpDwqh1NbKhedVQDy0Txbh5U3qct9iAl6yD02cRsETvVgXAHOJw4S6oG7-psYql24MoBpQg%3D%3D%3Fsign%3Dd_POUrIbwY8S0s7_q6rsshR53gBaeFt53iawbkFWS80%3D&name=7_Письмо-О-ПРЕДОСТАВЛЕНИИ-ОТЗЫВА-ОФИЦИАЛЬНЫЙ-ОППОНЕНТ.docx&nosw=1"
+                target="_blank"
+                class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+                <div class="d-flex align-items-center gap-2">
+                    <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/docx-icon.svg' %}" alt="">
+                    <div>
+                        <div>Письмо оппоненту (о представлении отзыва)</div>
+                    </div>
+                </div>
+            </a>
+            <a href="https://docviewer.yandex.ru/?url=ya-browser%3A%2F%2F4DT1uXEPRrJRXlUFoewruHPnp_1xZc0NJ9zJ34KGprJftrjBVXKDkgcEB9iS8yim5HNp0GHA5l8RUXRgTOedhlQLrAIMru_k5-DDcO5In-h1jd_D7j7Oyw_EnvE6mwWiDxzvUmeEQPlgFdchAuIFQA%3D%3D%3Fsign%3DS3AZkFHUXKWYgXQDwghqlw66ehv0CgVvL8V_2BI1YJU%3D&name=10_Рекомендации-к-отзывам-оппонентов.docx"
+                target="_blank"
+                class="mb-3 d-flex align-items-center justify-content-between text-black text-decoration-none px-4 py-3 bg-gray rounded-4 ylw-bg-hov">
+                <div class="d-flex align-items-center gap-3">
+                    <img style="width: 50px;" src="{% static 'bootstrap/img/dis-consil/docx-icon.svg' %}" alt="">
+                    <div>
+                        <div>Рекомендации по оформлению отзыва официального оппонента</div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div style="height: 2px;" class="mb-5 bg-dark-green"></div>
+    <div class="mb-5 d-flex align-items-stretch gap-4">
+        <div class="w-50 px-5 py-5 text-white bg-dark-green rounded-4">
+            <div class="mb-3 text-ylw text-uppercase fw-bold">Не нашли нужный документ?</div>
+            <div class="mb-3 fw-bold fs-4">Обратитесь к учёному секретарю диссертационного совета</div>
+            <div class="w-25 mb-3 border-bottom border-3 border-warning"></div>
+            <div class="mb-3 fw-bold fs-4">Кот Тамара Алексеевна</div>
+            <div>E-mail: tomakot2015@mail.ru</div>
+            <div>Тел.: +7 (978) 888-72-86</div>
+        </div>
+        <div class="w-50 px-5 py-5 d-flex flex-column justify-content-between text-black bg-ylw rounded-4">
+            <div class="mb-3 text-dark-green text-uppercase fw-bold">Правовая база</div>
+            <div class="mb-4 fw-bold fs-4">Нормативно-правовые документы</div>
+            <div class="mb-3">Положения, стандарты и перечни, на основании которых формируется пакет, - на странице "Нормативно-правовые документы".</div>
+            <div class="d-flex justify-content-end">
+                <a style="background-color: #333333;" href="{% url 'dis_consil' 'dis_consil_documents' %}" class="w-50 px-5 py-2 d-inline-flex justify-content-center text-decoration-none rounded-4 text-white position-relative glare dark-green-link-hov overflow-hidden">Перейти</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

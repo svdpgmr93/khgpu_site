@@ -58,6 +58,20 @@ urlpatterns = [
     path('', include('education.urls', namespace='education')),
     # НАУКА
     path('science/grants', grants, name='grants'),
+    path('science/centr-rao', centr_rao, name='centr_rao'),
+    path('science/sci_tech_consil', sci_tech_consil, name='sci_tech_consil'),
+    path('science/uchsovet', uchsovet, name='uchsovet'),
+    path('science/ebs_library', ebs_library, name='ebs_library'),
+    path('science/sci_schools', sci_schools, name='sci_schools'),
+    path('science/dis_consil', dis_consil, name='dis_consil'),
+    path('science/dis_consil/<str:dis_consil_child_page>', dis_consil, name='dis_consil'),
+    path('science/sovet_molodyh_uchenyh', sovet_molodyh_uchenyh, name='sovet_molodyh_uchenyh'),
+    path('science/stud_lab', stud_lab, name='stud_lab'),
+    path('science/quantum', quantum, name='quantum'),
+    path('science/man', man, name='man'),
+    path('science/vestnik_hgpu', vestnik, name='vestnik'),
+    path('science/gos_zadanija', gos_zadanija, name='gos_zadanija'),
+    path('science/gos_zadanija/<str:gos_zadanija_child_page>', gos_zadanija, name='gos_zadanija'),
     # СТУД. ЖИЗНЬ 
     # МЕДИА
     path('media', media, name='media'),
@@ -67,10 +81,10 @@ urlpatterns = [
     path('center-life', center_life, name='center_life'),
     # Студенческая жизнь
     path('studlife/psycho_support', psycho_support, name='psycho_support'),
+    path('studlife/teatr-grani', teatr_grani, name='teatr_grani'),
     # Служебные приложения
     path('ckeditor/', include('ckeditor_uploader.urls')),
     path('test', test, name='test'),
 ]
 if settings.DEBUG:
     urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
-

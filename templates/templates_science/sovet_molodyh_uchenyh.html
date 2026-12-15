@@ -1,0 +1,716 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Cовет молодых ученых ХГПУ{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="py-4">
+        <nav style="--bs-breadcrumb-divider: '>>';" aria-label="breadcrumb">
+            <ol class="breadcrumb fw-medium">
+                <li class="breadcrumb-item">
+                    <a href="{% url 'main' %}">Главная</a>
+                </li>
+                <li class="breadcrumb-item" aria-current="page">
+                    <a href="{% url 'main' %}">Наука</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    <a href="#">Cовет молодых ученых ХГПУ</a>
+                </li>
+            </ol>
+        </nav>
+    </div>
+    <div class="mb-3 text-uppercase text-dark-green fw-bold">Молодая наука ХГПУ</div>
+    <h1 class="mb-3 fw-bold text-black">Совет молодых ученых ХГПУ</h1>
+    <div class="mb-5 d-flex align-items-center justify-content-between gap-4">
+        <div class="w-75 fs-5">Совет молодых ученых ХГПУ объединяет молодых исследователей, аспирантов и докторантов
+            университета. Совет представляет интересы научной молодёжи в научно-образовательной среде, поддерживает
+            научные инициативы, проводит научные мероприятия и помогает молодым исследователям расти
+            профессионально.</div>
+        <div class="w-25 p-2 bg-gray rounded-4 overflow-hidden">
+            <img style="height: 140px;" class="w-100 object-fit-cover"
+                src="{% static 'bootstrap/img/sovet-molodyh-uchenyh/smu-logo.png' %}" alt="">
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-gray">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">О СОВЕТЕ</div>
+        <div class="mb-3 fw-bold text-black fw-bold fs-2">Цели совета</div>
+        <div class="d-flex align-items-center gap-4">
+            <div class="w-50 d-flex flex-column gap-3">
+                <div class="fs-5 border-start border-5 border-warning ps-4">
+                    <span class="fw-bold">Совет молодых учёных ХГПУ</span> выполняет экспертно-консультативные функции
+                    по вопросам молодёжной
+                    политики в научно-образовательной сфере и представляет интересы молодых учёных университета.
+                </div>
+                <img style="height: 130px;" class="object-fit-cover rounded-4 border border-warning"
+                    src="{% static 'bootstrap/img/sovet-molodyh-uchenyh/smu-target.png' %}" alt="">
+            </div>
+            <div class="w-50">
+                <div class="fs-5">
+                    <div class="mb-2 d-flex align-items-start gap-3">
+                        <img style="width: 40px;" src="{% static 'bootstrap/img/uchsovet/checked-icon.svg' %}" alt="">
+                        <div>Содействие профессиональному росту научной молодёжи, молодёжным научным инициативам и
+                            инновационной активности
+                        </div>
+                    </div>
+                    <div class="mb-2 d-flex align-items-start gap-3">
+                        <img style="width: 40px;" src="{% static 'bootstrap/img/uchsovet/checked-icon.svg' %}" alt="">
+                        <div>Объединение усилий молодых учёных в решении актуальных научных задач</div>
+                    </div>
+                    <div class="mb-2 d-flex align-items-start gap-3">
+                        <img style="width: 40px;" src="{% static 'bootstrap/img/uchsovet/checked-icon.svg' %}" alt="">
+                        <div>Информационная поддержка исследований и популяризация научного творчества молодёжи</div>
+                    </div>
+                    <div class="mb-2 d-flex align-items-start gap-3">
+                        <img style="width: 40px;" src="{% static 'bootstrap/img/uchsovet/checked-icon.svg' %}" alt="">
+                        <div>Привлечение молодых учёных и лиц, работающих и обучающихся в ХГПУ, к научной деятельности
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">Организация деятельности</div>
+        <div class="mb-3 fw-bold fs-2">Коллегиальный формат и распределённая команда</div>
+        <div class="mb-4 fs-5">Совет молодых ученых ФГБОУ ВО "Херсонский государственный педагогический университет" –
+            это действующий
+            коллегиальный совещательный орган, который включает в себя молодых учёных, осуществляющих научную
+            деятельность в ХГПУ. В структуру совета входят председатель, заместитель председателя, ответственный
+            секретарь и актив. На уровне институтов работу координируют ответственные за научную работу молодых ученых.
+        </div>
+        <div class="d-flex justify-content-between gap-4">
+            <div class="w-100 d-flex flex-column gap-1 bg-ylw rounded-4 overflow-hidden">
+                <div style="width: 100%; height: 10px;" class="bg-dark-green"></div>
+                <div class="py-4 px-5 text-black">
+                    <div class="mb-2 fw-bold text-white text-uppercase">СОСТАВ</div>
+                    <div class="mb-2 fw-bold fs-5">Кто входит в совет</div>
+                    <div>Молодые ученые, аспиранты, кандидаты наук и докторанты. Кандидатуры выдвигаются учеными
+                        советами институтов и утверждаются ученым советом университета сроком на один год.</div>
+                </div>
+            </div>
+            <div class="w-100 d-flex flex-column gap-1 bg-ylw rounded-4 overflow-hidden">
+                <div style="width: 100%; height: 10px;" class="bg-dark-green"></div>
+                <div class="py-4 px-5 text-black">
+                    <div class="mb-2 fw-bold text-white text-uppercase">Заседания</div>
+                    <div class="mb-2 fw-bold fs-5">Коллегиальное обсуждение</div>
+                    <div>Заседания проходят по мере необходимости, но не реже одного раза в месяц. Решения принимаются
+                        при участии более половины членов и носят рекомендательный характер.</div>
+                </div>
+            </div>
+            <div class="w-100 d-flex flex-column gap-1 bg-ylw rounded-4 overflow-hidden">
+                <div style="width: 100%; height: 10px;" class="bg-dark-green"></div>
+                <div class="py-4 px-5 text-black">
+                    <div class="mb-2 fw-bold text-white text-uppercase">Рабочие группы</div>
+                    <div class="mb-2 fw-bold fs-5">Работа по направлениям</div>
+                    <div>Совет формирует рабочие группы по отдельным направлениям. Председатель организует работу,
+                        заместитель помогает координировать её, секретарь обеспечивает подготовку заседаний и ведёт
+                        протоколы.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-beige">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">Контакты</div>
+        <div class="mb-3 fw-bold fs-2">Руководство совета</div>
+        <div class="mb-4 fs-5">Текущую работу организуют председатель и заместитель председателя совета.</div>
+        <div class="d-flex gap-5">
+            <div class="w-100 d-flex bg-dark-green rounded-4 overflow-hidden">
+                <div style="height: 100%; width: 10px;" class="bg-ylw"></div>
+                <div class="px-4 py-4 d-flex align-items-center gap-4 text-white">
+                    <img src="{% static 'bootstrap\img\sovet-molodyh-uchenyh\levchenko.png' %}"
+                        style="width: 130px; height: 130px;"
+                        class="mb-2 border border-3 border-warning rounded-circle object-fit-cover" alt="...">
+                    <div>
+                        <div class="mb-2 text-ylw text-uppercase fw-bold">Председатель</div>
+                        <div class="mb-2 fw-bold fs-4">ЛЕВЧЕНКО<br>Татьяна Васильевна</div>
+                        <div class="d-flex align-items-center gap-3">
+                            <img style="width: 25px;" src="{% static 'bootstrap/img/icons/envelope-w.svg' %}" alt="">
+                            <span>levchenkotv@hgpurf.ru</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="w-100 d-flex bg-dark-green rounded-4 overflow-hidden">
+                <div style="height: 100%; width: 10px;" class="bg-ylw"></div>
+                <div class="px-4 py-4 d-flex align-items-center gap-4 text-white">
+                    <img src="{% static 'bootstrap\img\sovet-molodyh-uchenyh\zadorognyk.png' %}"
+                        style="width: 130px; height: 130px;"
+                        class="mb-2 border border-3 border-warning rounded-circle object-fit-cover" alt="...">
+                    <div>
+                        <div class="mb-2 text-ylw text-uppercase fw-bold">заместитель председателя</div>
+                        <div class="mb-2 fw-bold fs-4">ЗАДОРОЖНЮК<br>Надежда Владимировна</div>
+                        <div class="d-flex align-items-center gap-3">
+                            <img style="width: 25px;" src="{% static 'bootstrap/img/icons/envelope-w.svg' %}" alt="">
+                            <span>zadorozhnyuknv@hgpurf.ru</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">Чем занимается совет</div>
+        <div class="mb-3 fw-bold fs-2">Направления деятельности</div>
+        <div class="mb-4 fs-5">Совет помогает молодым ученым включаться в исследовательскую и научно-общественную жизнь
+            университета, обмениваться опытом и представлять результаты своей работы.</div>
+        <div class="row row-cols-3 row-sm-cols-1 g-5">
+            <div class="col">
+                <div class="py-4 px-4 d-flex flex-column gap-3 bg-gray rounded-4 h-100">
+                    <div>
+                        <img style="width: 50px;" src="{% static 'bootstrap/img/sovet-molodyh-uchenyh/vector1.svg' %}"
+                            alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Отбор и продвижение достижений</div>
+                    <div>Выдвижение работ молодых исследователей на федеральные и региональные конкурсы.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="py-4 px-4 d-flex flex-column gap-3 bg-gray rounded-4 h-100">
+                    <div>
+                        <img style="width: 50px;" src="{% static 'bootstrap/img/sovet-molodyh-uchenyh/vector2.svg' %}"
+                            alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Научные мероприятия</div>
+                    <div>Конференции, семинары, круглые столы, дискуссии и мастер-классы для молодых исследователей.
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="py-4 px-4 d-flex flex-column gap-3 bg-gray rounded-4 h-100">
+                    <div>
+                        <img style="width: 50px;" src="{% static 'bootstrap/img/sovet-molodyh-uchenyh/vector3.svg' %}"
+                            alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Гранты и конкурсы</div>
+                    <div>Информация о фондах, грантах, конференциях и научных школах для научной молодёжи.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="py-4 px-4 d-flex flex-column gap-3 bg-gray rounded-4 h-100">
+                    <div>
+                        <img style="width: 50px;" src="{% static 'bootstrap/img/sovet-molodyh-uchenyh/vector4.svg' %}"
+                            alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Обмен опытом</div>
+                    <div>Изучение и обобщение опыта советов молодых учёных других вузов и организаций.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="py-4 px-4 d-flex flex-column gap-3 bg-gray rounded-4 h-100">
+                    <div>
+                        <img style="width: 50px;" src="{% static 'bootstrap/img/sovet-molodyh-uchenyh/vector5.svg' %}"
+                            alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Научная преемственность</div>
+                    <div>Поддержка научных направлений университета и наставничества.</div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="py-4 px-4 d-flex flex-column gap-3 bg-gray rounded-4 h-100">
+                    <div>
+                        <img style="width: 50px;" src="{% static 'bootstrap/img/sovet-molodyh-uchenyh/vector6.svg' %}"
+                            alt="">
+                    </div>
+                    <div class="fw-bold fs-5">Представление интересов</div>
+                    <div>Защита интересов молодых учёных в государственных, научных и общественных организациях.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-beige">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">Итоги 2025-2026 учебного года</div>
+        <div class="mb-3 fw-bold fs-2">Достижения и мероприятия</div>
+        <div class="mb-4 fs-5">Фотохроника совета</div>
+        <div class="d-flex align-items-start gap-5">
+            <div class="w-100 d-flex flex-column gap-3">
+                <img class="w-100 object-fit-cover rounded-4"
+                    src="{% static 'bootstrap/img/sovet-molodyh-uchenyh/dostijenia-1.jpg' %}" alt="">
+                <div class="fw-bold fs-5">Медаль "Молодым ученым за успехи в науке" РАО</div>
+                <div>Татьяна Левченко, председатель Совета молодых ученых ХГПУ, аспирант, преподаватель кафедры общей и
+                    социальной психологии, удостоена высокой награды Российской академии образования.</div>
+            </div>
+            <div class="w-100 d-flex flex-column gap-3">
+                <div class="d-flex gap-4">
+                    <img class="w-50 object-fit-cover rounded-4"
+                        src="{% static 'bootstrap/img/sovet-molodyh-uchenyh/dostijenia-2.jpg' %}" alt="">
+                    <div>
+                        <div class="mb-2 fw-bold fs-5">Татьяна Левченко в качестве эксперта на V Конгрессе молодых
+                            ученых в "Сириусе"</div>
+                        <div>Экспертная сессия "Передавая эстафету: диалог лауреатов о будущем педагогической науки"
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex gap-4">
+                    <img class="w-50 object-fit-cover rounded-4"
+                        src="{% static 'bootstrap/img/sovet-molodyh-uchenyh/dostijenia-3.jpg' %}" alt="">
+                    <div>
+                        <div class="mb-2 fw-bold fs-5">Победа в международном конкурсе</div>
+                        <div>Сергей Тимофеев, аспирант ХГПУ по научной специальности 5.2.3 Региональная и отраслевая
+                            экономика, член Совета молодых ученых ХГПУ - победителль IX Международного конкурса
+                            "Инновационные стратегии развития"</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="py-5 bg-gray">
+    <div class="container">
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">планирование</div>
+        <div class="mb-3 fw-bold fs-2">План научных мероприятий совета</div>
+        <div class="mb-4 fs-5">Мероприятия проводятся в рамках Десятилетия науки и технологий в Российской Федерации
+            (2022–2031).</div>
+        <div
+            class="mb-5 d-flex align-items-center align-items-stretch gap-3 rounded-4 overflow-hidden bg-white border overflow-hidden">
+            <div style="width: 15px;" class="bg-ylw"></div>
+            <div class="px-4 py-5 text-black">
+                <div
+                    class="mb-3 px-5 py-2 d-inline-flex align-items-center gap-2 bg-ylw rounded-3 text-uppercase fw-medium">
+                    <img style="width: 35px;" src="{% static 'bootstrap/img/dis-consil/hat-icon.svg' %}" alt="">
+                    <div>Всероссийская конференция</div>
+                </div>
+                <div class="mb-3 fw-bold fs-1">"Молодые учёные в решении актуальных проблем науки"</div>
+                <div class="d-flex align-items-start gap-5">
+                    <div class="d-flex align-items-center gap-2">
+                        <img style="width: 40px;" src="{% static 'bootstrap/img/dis-consil/book-icon.svg' %}" alt="">
+                        <div>
+                            <div class="fw-medium opacity-50">Дата</div>
+                            <div class="fw-medium">21 мая 2027</div>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <img style="width: 40px;" src="{% static 'bootstrap/img/dis-consil/tribune-icon.svg' %}" alt="">
+                        <div>
+                            <div class="fw-medium opacity-50">Формат</div>
+                            <div class="fw-medium">Онлайн</div>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-2 flex-grow-1">
+                        <img style="width: 40px;" src="{% static 'bootstrap/img/dis-consil/calendar-icon.svg' %}"
+                            alt="">
+                        <div>
+                            <div class="fw-medium opacity-50">География</div>
+                            <div class="fw-medium">Более 5 регионов России</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="px-5 py-4 col col-md-4 bg-dark-green">
+                <div class="mb-3 fw-bold fs-1 text-ylw">21.07</div>
+                <div class="mb-4 fw-medium fs-5 text-white">Главное событие совета в 2027 году. Приглашаем молодых
+                    исследователей выступить с докладами.</div>
+                <a href="https://cloud.hgpurf.ru/index.php/s/xZWnnGz9wM6bQpN?openfile=true" target="_blank"
+                    class="py-2 px-4 d-flex justify-content-center text-decoration-none bg-ylw text-black fs-5 rounded-4 position-relative glare overflow-hidden white-link-hov">Информационное
+                    письмо</a>
+            </div>
+        </div>
+        <div class="my-accordion mb-0">
+            <details class="details border-top" name="basic-info-accordion">
+                <summary class="details-title">
+                    <div>
+                        <p class="mb-2 fw-semibold fs-3 text-black">
+                            2026 год: второе полугодие
+                        </p>
+                        <p class="fs-6 opacity-75">
+                            Ответственный координатор: Левченко Т.В.
+                        </p>
+                    </div>
+                    <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon"></i>
+                </summary>
+                <div class="details-content">
+                    <table class="accordion-table">
+                        <tbody>
+                            <tr>
+                                <td class="p-3 fw-bold text-white bg-dark-green">№</td>
+                                <td class="p-3 fw-bold text-white bg-dark-green">
+                                    Вид, статус и название научного мероприятия
+                                </td>
+                                <td class="p-3 fw-bold text-white bg-dark-green">Дата</td>
+                                <td class="p-3 fw-bold text-white bg-dark-green">В рамках каких значимых дат, тематики
+                                    года, десятилетия</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-body-secondary">1</td>
+                                <td class="p-3 bg-body-secondary">
+                                    Внутривузовская научная дискуссия "Наука без кафедры"
+                                </td>
+                                <td class="p-3 bg-body-secondary">23.10.2026</td>
+                                <td class="p-3 bg-body-secondary">В рамках Десятилетия науки и технологий в РФ
+                                    (2022–2031 годы)</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-light-subtle">2</td>
+                                <td class="p-3 bg-light-subtle">
+                                    Межрегиональный круглый стол "Российское казачество как фактор формирования
+                                    гражданской идентичности молодежи"
+                                </td>
+                                <td class="p-3 bg-light-subtle">Неделя Фестиваля наук ХГПУ</td>
+                                <td class="p-3 bg-light-subtle">В рамках Фестиваля науки ХГПУ, Стратегия государственной
+                                    политики РФ в отношении российского казачества на 2021-2030 годы, утвержденной
+                                    Указом Президента РФ от 9 августа 2020 г. № 505</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-body-secondary">3</td>
+                                <td class="p-3 bg-body-secondary">
+                                    Внутривузовский (региональный) конкурс научно-популярных выступлений молодых
+                                    исследователей "180 секунд науки"
+                                </td>
+                                <td class="p-3 bg-body-secondary">Неделя Фестиваля наук ХГПУ</td>
+                                <td class="p-3 bg-body-secondary">В рамках Фестиваля науки ХГПУ, Десятилетия науки и
+                                    технологий в РФ (2022–2031 годы)</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-light-subtle">4</td>
+                                <td class="p-3 bg-light-subtle">
+                                    Внутривузовский конкурс научной фотографии "Наука вокруг нас"
+                                </td>
+                                <td class="p-3 bg-light-subtle">Неделя Фестиваля наук ХГПУ</td>
+                                <td class="p-3 bg-light-subtle">В рамках Фестиваля науки ХГПУ, Десятилетия науки и
+                                    технологий в РФ (2022–2031 годы), Привлечение участников МАН ХГПУ</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-body-secondary">5</td>
+                                <td class="p-3 bg-body-secondary">
+                                    Внутривузовская научно-познавательная интеллектуальная игра "Наука без мифов"
+                                </td>
+                                <td class="p-3 bg-body-secondary">Неделя Фестиваля наук ХГПУ</td>
+                                <td class="p-3 bg-body-secondary">В рамках Фестиваля науки ХГПУ, Десятилетия науки и
+                                    технологий в РФ (2022–2031 годы), в целях популяризации научного знания и развития
+                                    научной грамотности молодежи.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-light-subtle">6</td>
+                                <td class="p-3 bg-light-subtle">
+                                    Внутривузовский научно-просветительский семинар"Научная гостиная "Статья, которая
+                                    изменила мое исследование"
+                                </td>
+                                <td class="p-3 bg-light-subtle">11.12.2026</td>
+                                <td class="p-3 bg-light-subtle">В рамках реализации Концепции развития наставничества в
+                                    РФ на период до 2030 года и Десятилетия науки и технологий в РФ (2022–2031 годы)
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+            <details class="details border-top" name="basic-info-accordion">
+                <summary class="details-title">
+                    <div>
+                        <p class="mb-2 fw-semibold fs-3 text-black">
+                            2027 год: первое полугодие
+                        </p>
+                        <p class="fs-6 opacity-75">
+                            Ответственный координатор: Левченко Т.В.
+                        </p>
+                    </div>
+                    <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon"></i>
+                </summary>
+                <div class="details-content">
+                    <table class="accordion-table">
+                        <tbody>
+                            <tr>
+                                <td class="p-3 fw-bold text-white bg-dark-green">№</td>
+                                <td class="p-3 fw-bold text-white bg-dark-green">
+                                    Вид, статус и название научного мероприятия
+                                </td>
+                                <td class="p-3 fw-bold text-white bg-dark-green">Дата</td>
+                                <td class="p-3 fw-bold text-white bg-dark-green">В рамках каких значимых дат, тематики
+                                    года, десятилетия</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-body-secondary">1</td>
+                                <td class="p-3 bg-body-secondary">
+                                    Всероссийская научно-практическая конференция "Молодые ученые в решении актуальных
+                                    проблем науки"
+                                </td>
+                                <td class="p-3 bg-body-secondary">21.05.2027</td>
+                                <td class="p-3 bg-body-secondary">Десятилетие науки и технологий в РФ (2022-2031),
+                                    Стратегия научно-технологического развития РФ (Указ Президента РФ от 28.02.2024
+                                    №145)</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-light-subtle">2</td>
+                                <td class="p-3 bg-light-subtle">
+                                    Внутривузовская панельная дискуссия "Молодая наука ХГПУ сегодня"
+                                </td>
+                                <td class="p-3 bg-light-subtle">12.02.2027</td>
+                                <td class="p-3 bg-light-subtle">Ко Дню российской науки, В рамках Десятилетия науки и
+                                    технологий в Ф (2022–2031 годы) и Концепции развития наставничества в РФ на период
+                                    до 2030 года.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-body-secondary">3</td>
+                                <td class="p-3 bg-body-secondary">
+                                    Внутривузовский научный семинар "Историко-культурное наследие российского казачества
+                                    в современных гуманитарных исследованиях"
+                                </td>
+                                <td class="p-3 bg-body-secondary">23.04.2027</td>
+                                <td class="p-3 bg-body-secondary">Стратегия государственной политики РФ в отношении
+                                    российского казачества на 2021-2030 годы, утвержденной Указом Президента РФ от 9
+                                    августа 2020 г. № 505</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+            <details class="details border-top border-bottom" name="basic-info-accordion">
+                <summary class="details-title">
+                    <div>
+                        <p class="mb-2 fw-semibold fs-3 text-black">
+                            2027 год: второе полугодие
+                        </p>
+                        <p class="fs-6 opacity-75">
+                            Ответственный координатор: Левченко Т.В.
+                        </p>
+                    </div>
+                    <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon"></i>
+                </summary>
+                <div class="details-content">
+                    <table class="accordion-table">
+                        <tbody>
+                            <tr>
+                                <td class="p-3 fw-bold text-white bg-dark-green">№</td>
+                                <td class="p-3 fw-bold text-white bg-dark-green">
+                                    Вид, статус и название научного мероприятия
+                                </td>
+                                <td class="p-3 fw-bold text-white bg-dark-green">Дата</td>
+                                <td class="p-3 fw-bold text-white bg-dark-green">В рамках каких значимых дат, тематики
+                                    года, десятилетия</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-body-secondary">1</td>
+                                <td class="p-3 bg-body-secondary">
+                                    Региональная панельная дискуссия "Традиции российского казачества в системе
+                                    современного молодёжного и патриотического воспитания"
+                                </td>
+                                <td class="p-3 bg-body-secondary">15.10.2027</td>
+                                <td class="p-3 bg-body-secondary">Стратегия государственной политики РФ в отношении
+                                    российского казачества на 2021-2030 годы, утвержденной Указом Президента РФ от 9
+                                    августа 2020 г. № 505</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-light-subtle">2</td>
+                                <td class="p-3 bg-light-subtle">
+                                    Внутривузовская научно-дискуссионная площадка "Искусственный интеллект в научных
+                                    исследованиях: возможности, ограничения, перспективы"
+                                </td>
+                                <td class="p-3 bg-light-subtle">Неделя Фестиваля наук ХГПУ</td>
+                                <td class="p-3 bg-light-subtle">Неделя Фестиваля науки ХГПУ. В рамках Десятилетия науки
+                                    и технологий в РФ (2022–2031 годы) и реализации Национальной стратегии развития
+                                    искусственного интеллекта на период до 2030 года</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-body-secondary">3</td>
+                                <td class="p-3 bg-body-secondary">
+                                    Внутривузовская научная экспертная сессия "Междисциплинарный взгляд: одна проблема -
+                                    разные науки"
+                                </td>
+                                <td class="p-3 bg-body-secondary">Неделя Фестиваля наук ХГПУ</td>
+                                <td class="p-3 bg-body-secondary">Неделя Фестиваля науки ХГПУ. В рамках Десятилетия
+                                    науки и технологий в РФ (2022–2031 годы), в целях развития междисциплинарного
+                                    взаимодействия и интеграции научных знаний.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-body-secondary">4</td>
+                                <td class="p-3 bg-body-secondary">
+                                    Региональный конкурс научно-популярных видеороликов "Исследование за 60 секунд"
+                                </td>
+                                <td class="p-3 bg-body-secondary">Неделя Фестиваля наук ХГПУ</td>
+                                <td class="p-3 bg-body-secondary">Неделя Фестиваля науки ХГПУ. В рамках Десятилетия
+                                    науки и технологий в РФ (2022–2031 годы), в целях популяризации достижений молодых
+                                    исследователей и развития современных форм научной коммуникации. Привлечение
+                                    участников МАН ХГПУ</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-light-subtle">5</td>
+                                <td class="p-3 bg-light-subtle">
+                                    Внутривузовская междисциплинарная научная викторина "Территория науки"
+                                </td>
+                                <td class="p-3 bg-light-subtle">Неделя Фестиваля наук ХГПУ</td>
+                                <td class="p-3 bg-light-subtle">Неделя Фестиваля науки ХГПУ. В рамках Фестиваля науки
+                                    ХГПУ и Десятилетия науки и технологий в РФ (2022–2031 годы)</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 bg-body-secondary">6</td>
+                                <td class="p-3 bg-body-secondary">
+                                    Внутривузовский научный семинар "Научная гостиная "Как рождается исследование"
+                                </td>
+                                <td class="p-3 bg-body-secondary">17.12.2027</td>
+                                <td class="p-3 bg-body-secondary">В рамках реализации Концепции развития наставничества
+                                    в РФ на период до 2030 года и Десятилетия науки и технологий в РФ (2022–2031 годы).
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+        </div>
+    </div>
+</div>
+<div class="py-5">
+    <div class="container pt-5">
+        <div class="mb-5 row align-items-start">
+            <div class="col-12 col-md-4 col-lg-3 mb-4 mb-md-0">
+                <h6 class="text-warning text-uppercase fw-bold mb-3">Проект ко дню науки</h6>
+                <h2 class="fw-bold text-dark mb-4">Ожидание.<br>Реальность. Наука.</h2>
+                <p class="text-muted">Представители Совета молодых ученых ХГПУ комментируют самые распространенные мифы
+                    о научной деятельности.</p>
+            </div>
+            <div class="col-12 col-md-8 col-lg-9">
+                <div class="row g-4">
+                    <div class="col-12 col-sm-4 d-flex">
+                        <div style="min-height: 400px;"
+                            class="d-flex ratio ratio-16x9 overflow-hidden w-100 rounded-4 position-relative">
+                            <video src="{% static 'bootstrap/img/sovet-molodyh-uchenyh/Левченко Т.mp4' %}"
+                                class="w-100 h-100 object-fit-cover"></video>
+                            <div style="width: 80%; height: 20%; left: 10%; top: 75%;"
+                                class="py-2 px-3 bg-dark-green rounded-3 position-absolute z-1 text-white">
+                                <div style="font-size: 11px; font-weight: 700;">ЛЕВЧЕНКО Татьяна</div>
+                                <div style="font-size: 11px;">Председатель СМУ ХГПУ, аспирант, преподаватель Института
+                                    психологии</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-4 d-flex">
+                        <div style="min-height: 400px;"
+                            class="d-flex ratio ratio-16x9 overflow-hidden w-100 rounded-4 position-relative">
+                            <video src="{% static 'bootstrap/img/sovet-molodyh-uchenyh/Блыщик Н.О.mp4' %}"
+                                class="w-100 h-100 object-fit-cover"></video>
+                            <div style="width: 80%; height: 20%; left: 10%; top: 75%;"
+                                class="py-2 px-3 bg-ylw rounded-3 position-absolute z-1 text-black">
+                                <div style="font-size: 11px; font-weight: 700;">БЛЫЩИК Надежда</div>
+                                <div style="font-size: 11px;">Проректор по информационному обеспечению, старший
+                                    преподаватель ИИТ, аспирант</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-4 d-flex">
+                        <div style="min-height: 400px;"
+                            class="d-flex ratio ratio-16x9 overflow-hidden w-100 rounded-4 position-relative">
+                            <video src="{% static 'bootstrap/img/sovet-molodyh-uchenyh/Задорожнюк Н..mp4' %}"
+                                class="w-100 h-100 object-fit-cover"></video>
+                            <div style="width: 80%; height: 20%; left: 10%; top: 75%;"
+                                class="py-2 px-3 bg-ylw rounded-3 position-absolute z-1 text-black">
+                                <div style="font-size: 11px; font-weight: 700;">ЗАДОРОЖНЮК Надежда</div>
+                                <div style="font-size: 11px;">Заместитель председателя СМУ ХГПУ, аспирант, преподаватель
+                                    Института психологии</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mb-5 px-5 py-5 rounded-4 bg-ylw">
+            <div class="d-flex align-items-center justify-content-between gap-3">
+                <div>
+                    <div class="mb-2 fw-bold text-beige">Присоединяйтесь</div>
+                    <div class="mb-2 fw-bold fs-2 text-black">
+                        Будьте частью научного сообщества ХГПУ
+                    </div>
+                    <div class="text-black fs-5">
+                        Все события и материалы по проектам научного отдела - в канале MAX
+                    </div>
+                </div>
+                <div class="d-flex flex-column gap-3 align-items-center justify-content-center">
+                    <a href="https://max.ru/id910102434287_biz"
+                        class="w-100 px-4 py-2 d-inline-flex justify-content-center gap-2 text-decoration-none text-white fs-5 fw-medium bg-dark-green position-relative glare overflow-hidden rounded-3 white-link-hov">
+                        <img style="width: 30px;" src="{% static 'bootstrap/img/ebs-library/max-icon-ylw-bg.svg' %}"
+                            alt="">Присоединиться
+                    </a>
+                    <a href="https://max.ru/join/NeMsGcybW5rXpp2zYc9JDXVoAo00WYzklZ7gtl0jcaQ"
+                        class="w-100 px-4 py-2 d-inline-flex justify-content-center gap-2 text-decoration-none text-white fs-5 fw-medium bg-dark-green position-relative glare overflow-hidden rounded-3 white-link-hov">
+                        <img style="width: 30px;" src="{% static 'bootstrap/img/icons/VK_Logo_White.png' %}"
+                            alt="">Присоединиться
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="py-5 d-flex gap-3">
+            <div class="w-25 flex-shrink-0">
+                <div class="mb-4 text-ylw fw-bold fs-4">Вопрос - Ответ</div>
+                <div class="fs-5">Ответы на часто задаваемые вопросы о работе совета и членстве в нём. Составлены по
+                    Положению о Совете молодых учёных ХГПУ.</div>
+            </div>
+            <div class="flex-grow-1">
+                <details class="mb-2 details px-4 bg-gray rounded-4 border border-0" name="basic-info-accordion">
+                    <summary class="details-title">
+                        <p class="fw-bold fs-5">Кто может стать членом совета?</p>
+                        <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img style="width: 24px;"
+                                src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}" alt=""></div>
+                    </summary>
+                    <div class="details-content fs-5">
+                        Молодые учёные, аспиранты, кандидаты наук и докторанты университета в возрасте до 35 лет. Для
+                        докторов наук возрастная граница - 40 лет.
+                    </div>
+                </details>
+                <details class="mb-2 details px-4 bg-gray rounded-4 border border-0" name="basic-info-accordion">
+                    <summary class="details-title">
+                        <p class="fw-bold fs-5">Чем совет помогает молодому исследователю?</p>
+                        <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img style="width: 24px;"
+                                src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}" alt=""></div>
+                    </summary>
+                    <div class="details-content fs-5">
+                        Совет рассказывает о грантах, фондах и конкурсах, выдвигает работы молодых учёных на федеральные
+                        и региональные конкурсы, проводит конференции и семинары, помогает с подготовкой и изданием
+                        научных материалов.
+                    </div>
+                </details>
+                <details class="mb-2 details px-4 bg-gray rounded-4 border border-0" name="basic-info-accordion">
+                    <summary class="details-title">
+                        <p class="fw-bold fs-5">Как попасть в состав совета?</p>
+                        <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img style="width: 24px;"
+                                src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}" alt=""></div>
+                    </summary>
+                    <div class="details-content fs-5">
+                        Кандидатуру выдвигает учёный совет вашего института, затем её утверждает учёный совет
+                        университета. Если хотите вступить, обратитесь к координатору совета на институте или к
+                        председателю.
+                    </div>
+                </details>
+                <details class="mb-2 details px-4 bg-gray rounded-4 border border-0" name="basic-info-accordion">
+                    <summary class="details-title">
+                        <p class="fw-bold fs-5">На какой срок избираются члены совета?</p>
+                        <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img style="width: 24px;"
+                                src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}" alt=""></div>
+                    </summary>
+                    <div class="details-content fs-5">
+                        Состав совета утверждается на 1 год. Председатель, заместитель и ответственный секретарь
+                        избираются из числа членов совета простым большинством голосов на тот же срок.
+                    </div>
+                </details>
+                <details class="mb-2 details px-4 bg-gray rounded-4 border border-0" name="basic-info-accordion">
+                    <summary class="details-title">
+                        <p class="fw-bold fs-5">Как часто проходят заседания и что на них решают?</p>
+                        <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img style="width: 24px;"
+                                src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}" alt=""></div>
+                    </summary>
+                    <div class="details-content fs-5">
+                        Заседания проводятся не реже одного раза в месяц. Решения принимаются в форме заключений,
+                        предложений и обращений и носят рекомендательный характер. Если член совета не может прийти, он
+                        может заранее направить своё мнение письменно или по электронной почте - оно будет учтено.
+                    </div>
+                </details>
+            </div>
+        </div>
+        <div class="mb-5 border-top border-warning"></div>
+        <div class="mb-3 text-uppercase text-dark-green fw-bold">документы</div>
+        <ul>
+            <li>
+                <a href="https://cloud.hgpurf.ru/index.php/s/6JrpJCC7tfrieqY?openfile=true"
+                    class="text-decoration-none fs-5 text-black" target="_blank">Положение о Совете молодых ученых ФГБОУ
+                    ВО "Херсонский государственный педагогический университет" (утв.приказом ректора №1/4-О от
+                    01.02.2024)</a>
+            </li>
+        </ul>
+    </div>
+</div>
+{% endblock %}

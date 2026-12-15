@@ -1,0 +1,1120 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}
+Научный журнал "Вестник ХГПУ"
+{% endblock %}
+{% block content %}
+<main class="main">
+    <div class="py-4">
+        <div class="container">
+            <div style="height: 200px;
+                        background-image: url('{% static 'bootstrap\img\vestnik\vestnik-banner.png' %}');
+                        background-repeat: no-repeat;
+                        background-size: cover;
+                        background-position-y: 35%;
+                        position: relative;
+                        overflow: hidden;
+                        border-radius: 15px">
+                <div class="media-banner-overlay position-absolute opacity-25"></div>
+            </div>
+            <div class="py-4">
+                <nav style="--bs-breadcrumb-divider: '»'" aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="/">Главная</a></li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="#">Наука</a>
+                        </li>
+                        <li class="breadcrumb-item" aria-current="page">
+                            <a href="{% url 'sveden' %}">Научный журнал "Вестник ХГПУ"</a>
+                        </li>
+                    </ol>
+                </nav>
+            </div>
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">СЕТЕВОЕ НАУЧНОЕ ИЗДАНИЕ · СЕРИЯ "ПЕДАГОГИКА И
+                ПСИХОЛОГИЯ"</div>
+            <div class="text-black fw-bold fs-2">Научный журнал "Вестник ХГПУ"</div>
+            <div class="mb-4 fw-bold fs-5 text-black opacity-50">Bulletin of the Kherson State Pedagogical University
+            </div>
+            <div class="mb-4 fs-5 text-black">Херсонский государственный педагогический университет является учредителем
+                и издателем научного журнала "Вестник ХГПУ" (серия "Педагогика и психология"). Журнал в свободном
+                доступе: публикует результаты исследований учёных ХГПУ и других образовательных и научных организаций в
+                области педагогики и психологии.</div>
+            <div class="mb-3 row row-cols-md-2 row-cols-lg-4">
+                <div class="col">
+                    <div class="px-5 py-4 h-100 bg-ylw rounded-4 text-black">
+                        <div style="font-size: 52px;" class="fw-bold lh-1">4+</div>
+                        <div>выпуска в год - не менее четырёх номеров ежегодно</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="px-5 py-4 h-100 bg-ylw rounded-4 text-black">
+                        <div style="font-size: 52px;" class="fw-bold lh-1">75%</div>
+                        <div>минимальная оригинальность текста статьи</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="px-5 py-4 h-100 bg-ylw rounded-4 text-black">
+                        <div style="font-size: 52px;" class="fw-bold lh-1">2</div>
+                        <div>языка издания: русский и английский</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="px-5 py-4 h-100 bg-ylw rounded-4 text-black">
+                        <div style="font-size: 52px;" class="fw-bold lh-1">0₽</div>
+                        <div>публикация для авторов бесплатна</div>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex gap-3">
+                <a href=""
+                    class="px-4 py-1 d-inline-flex align-items-center text-white fw-medium text-decoration-none bg-dark-green rounded-4">Размещение
+                    в РИНЦ</a>
+                <a href=""
+                    class="px-4 py-1 d-inline-flex align-items-center fw-medium text-decoration-none text-secondary border border-2 rounded-4">Свидетельство
+                    СМИ Эл № ФС77-91255 от 30.03.2026</a>
+            </div>
+            <div class="py-5">
+                <div class="border-bottom border-warning"></div>
+            </div>
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Площадка для научного диалога и публикаций</div>
+            <div class="mb-3 text-black fw-bold fs-2">О журнале</div>
+            <div class="mb-4 fs-5 text-black">"Вестник ХГПУ" (серия "Педагогика и психология") - рецензируемое научное
+                издание ХГПУ, формирующее площадку для интеграции академических исследований и реального
+                образовательного процесса. Журнал объединяет работы преподавателей, студентов и внешних экспертов,
+                фокусируясь на решениях, применимых в современной школе и вузе. Публикации проходят экспертную оценку и
+                размещаются в открытом доступе - это позволяет быстро транслировать эффективные методики в
+                педагогическую среду и поддерживать непрерывное развитие профессионального сообщества.</div>
+            <div class="mb-4 d-flex bg-gray rounded-4">
+                <div class="col-4 px-5 py-5 bg-dark-green rounded-4 text-white">
+                    <div class="text-uppercase fw-bold">Цель издания</div>
+                    <div class="py-3">
+                        <div class="w-25 border-bottom border-3 border-warning"></div>
+                    </div>
+                    <div class="fs-5">Содействовать повышению качества подготовки специалистов и развитию научных
+                        исследований в
+                        области педагогики и психологии в соответствии со стратегическими направлениями государственной
+                        политики</div>
+                </div>
+                <div class="col px-5 py-4 fs-5">
+                    <div class="mb-3 fw-bold fs-4">
+                        Основные направления работы журнала
+                    </div>
+                    <div class="py-3 d-flex align-items-center gap-3 border-top">
+                        <img style="width: 30px;" src="{% static 'bootstrap/img/vestnik/ylw-checked-icon.svg' %}"
+                            alt="">
+                        <div>Отражает результаты научной и экспериментальной деятельности сотрудников и обучающихся ХГПУ
+                            и учёных других организаций
+                        </div>
+                    </div>
+                    <div class="py-3 d-flex align-items-center gap-3 border-top">
+                        <img style="width: 30px;" src="{% static 'bootstrap/img/vestnik/ylw-checked-icon.svg' %}"
+                            alt="">
+                        <div>Пропагандирует достижения университетской науки</div>
+                    </div>
+                    <div class="py-3 d-flex align-items-center gap-3 border-top">
+                        <img style="width: 30px;" src="{% static 'bootstrap/img/vestnik/ylw-checked-icon.svg' %}"
+                            alt="">
+                        <div>Выявляет научный потенциал для внедрения в образовательную практику</div>
+                    </div>
+                    <div class="py-3 d-flex align-items-center gap-3 border-top">
+                        <img style="width: 30px;" src="{% static 'bootstrap/img/vestnik/ylw-checked-icon.svg' %}"
+                            alt="">
+                        <div>Обеспечивает открытость научных результатов исследовательских коллективов</div>
+                    </div>
+                </div>
+            </div>
+            <div class="px-5 py-4 bg-gray rounded-4">
+                <div class="mb-3 fw-bold fs-4">
+                    Кто может публиковаться
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <div class="pe-4 d-flex align-items-start gap-4 border-end border-2">
+                            <img style="width: 60px;" src="{% static 'bootstrap/img/vestnik/publication-icon1.svg' %}"
+                                alt="">
+                            <div class="fs-5">
+                                Российские и иностранные учёные, преподаватели и научные работники
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="pe-4 d-flex align-items-start gap-4 border-end border-2">
+                            <img style="width: 60px;" src="{% static 'bootstrap/img/vestnik/publication-icon2.svg' %}"
+                                alt="">
+                            <div class="fs-5">
+                                Аспиранты и студенты других высших учебных заведений
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="pe-4 d-flex align-items-start gap-4">
+                            <img style="width: 60px;" src="{% static 'bootstrap/img/vestnik/publication-icon3.svg' %}"
+                                alt="">
+                            <div class="fs-5">
+                                Учёные организаций, ведущие исследования по тематике журнала
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="py-5 bg-gray">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Профиль журнала</div>
+            <div class="mb-3 fw-bold fs-2">Научные специальности</div>
+            <div class="mb-4 fs-5">Журнал принимает статьи по четырём специальностям номенклатуры научных
+                специальностей.</div>
+            <div class="row gap-4">
+                <div class="col d-flex flex-column align-items-start py-4 px-4 bg-ylw rounded-4">
+                    <div class="mb-3 px-3 py-1 d-inline-flex bg-dark-green text-white fw-bold fs-4 rounded-4">5.8.1
+                    </div>
+                    <div class="px-3 py-3 bg-white flex-grow-1 rounded-4">
+                        <div class="mb-3 fw-bold">Общая педагогика, история педагогики и образования</div>
+                        <div>(педагогические науки)</div>
+                    </div>
+                </div>
+                <div class="col d-flex flex-column align-items-start py-4 px-4 bg-ylw rounded-4">
+                    <div class="mb-3 px-3 py-1 d-inline-flex bg-dark-green text-white fw-bold fs-4 rounded-4">5.8.7
+                    </div>
+                    <div class="px-3 py-3 bg-white flex-grow-1 rounded-4">
+                        <div class="mb-3 fw-bold">Методология и технология профессионального образования</div>
+                        <div>(педагогические науки)</div>
+                    </div>
+                </div>
+                <div class="col d-flex flex-column align-items-start py-4 px-4 bg-ylw rounded-4">
+                    <div class="mb-3 px-3 py-1 d-inline-flex bg-dark-green text-white fw-bold fs-4 rounded-4">5.8.3
+                    </div>
+                    <div class="px-3 py-3 bg-white flex-grow-1 rounded-4">
+                        <div class="mb-3 fw-bold">Коррекционная педагогика (сурдопедагогика и тифлопедагогика,
+                            олигофренопедагогика и логопедия)</div>
+                        <div>(педагогические науки)</div>
+                    </div>
+                </div>
+                <div class="col d-flex flex-column align-items-start py-4 px-4 bg-ylw rounded-4">
+                    <div class="mb-3 px-3 py-1 d-inline-flex bg-dark-green text-white fw-bold fs-4 rounded-4">5.3.5
+                    </div>
+                    <div class="px-3 py-3 bg-white flex-grow-1 rounded-4">
+                        <div class="mb-3 fw-bold">Социальная психология, политическая и экономическая психология</div>
+                        <div>(педагогические науки)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="py-5">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Пошаговый алгоритм для авторов</div>
+            <div class="mb-3 fw-bold fs-2">Авторам</div>
+            <div class="mb-4 fs-5">Публикация бесплатна. Статья проходит проверку на заимствования и двустороннее
+                "слепое" рецензирование.</div>
+            <div class="mb-5 row row-cols-3 g-4">
+                <div class="col">
+                    <div class="h-100 px-4 py-4 d-flex flex-column align-items-start gap-3 bg-gray rounded-4">
+                        <div style="width: 42px; height: 42px;" class="num-circle bg-ylw fs-4 fw-bold">1</div>
+                        <div class="fw-bold fs-5">Подготовьте статью</div>
+                        <div>Оформите текст по требованиям журнала. Статья должна быть новой, ранее не опубликованной и
+                            не
+                            находиться на рассмотрении в другом издании.</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 px-4 py-4 d-flex flex-column align-items-start gap-3 bg-gray rounded-4">
+                        <div style="width: 42px; height: 42px;" class="num-circle bg-ylw fs-4 fw-bold">2</div>
+                        <div class="fw-bold fs-5">Отправьте в редакцию</div>
+                        <div>Одним файлом .doc или .docx на <a class="text-decoration-none text-dark-green"
+                                href="mailto:vestnikhgpu@yandex.ru" target="_blank">vestnikhgpu@yandex.ru</a>. Имя файла
+                            – фамилия автора латиницей.
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 px-4 py-4 d-flex flex-column align-items-start gap-3 bg-gray rounded-4">
+                        <div style="width: 42px; height: 42px;" class="num-circle bg-ylw fs-4 fw-bold">3</div>
+                        <div class="fw-bold fs-5">Проверка редакцией</div>
+                        <div>Соответствие требованиям и проверка в системе "Антиплагиат". Оригинальность – не менее 75%.
+                        </div>
+                        <div>
+                            <div class="mb-2 px-3 d-inline-flex bg-white rounded-4 border fw-medium">До 15 рабочих дней
+                            </div>
+                            <div class="px-3 d-inline-flex bg-white rounded-4 border fw-medium">На доработку – не более
+                                3 раз</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 px-4 py-4 d-flex flex-column align-items-start gap-3 bg-gray rounded-4">
+                        <div style="width: 42px; height: 42px;" class="num-circle bg-ylw fs-4 fw-bold">4</div>
+                        <div class="fw-bold fs-5">"Слепое" рецензирование</div>
+                        <div>Эксперты – члены редколлегии и внешние специалисты. Автор не знает рецензента, рецензент –
+                            автора.</div>
+                        <div>
+                            <div class="mb-2 px-3 d-inline-flex bg-white rounded-4 border fw-medium">До 14 календарных
+                                дней</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 px-4 py-4 d-flex flex-column align-items-start gap-3 bg-gray rounded-4">
+                        <div style="width: 42px; height: 42px;" class="num-circle bg-ylw fs-4 fw-bold">5</div>
+                        <div class="fw-bold fs-5">Решение редколлегии</div>
+                        <div>Принять, вернуть на доработку или отказать. Автор получает письменное уведомление и два
+                            анонимных отзыва.</div>
+                        <div>
+                            <div class="mb-2 px-3 d-inline-flex bg-white rounded-4 border fw-medium">Уведомление – за 1
+                                рабочий день</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="h-100 px-4 py-4 d-flex flex-column align-items-start gap-3 bg-gray rounded-4">
+                        <div style="width: 42px; height: 42px;" class="num-circle bg-ylw fs-4 fw-bold">6</div>
+                        <div class="fw-bold fs-5">Договор и выход номера</div>
+                        <div>С автором заключается безвозмездная неисключительная лицензия. Статья публикуется в PDF,
+                            аннотация с переводом – в html.</div>
+                    </div>
+                </div>
+            </div>
+            <div class="mb-4">
+                <div class="px-5 py-3 d-flex align-items-center gap-3 bg-dark-green rounded-top-3 text-white fw-bold">
+                    <div class="d-flex align-items-center gap-3 text-uppercase fs-5">
+                        <img style="width: 42px;" src="{% static 'bootstrap/img/dis-consil/otziv-icon.svg' %}" alt="">
+                        <div>Требования к статье</div>
+                    </div>
+                </div>
+                <table style="table-layout: fixed; width: 100%;">
+                    <tbody>
+                        <tr>
+                            <td class="p-4 border">
+                                <div class="text-uppercase fw-bold opacity-50">Объём</div>
+                                <div class="fw-bold">20 000 – 40 000 знаков с пробелами</div>
+                            </td>
+                            <td class="p-4 border">
+                                <div class="text-uppercase fw-bold opacity-50">Оригинальность</div>
+                                <div class="fw-bold">Не менее 75%</div>
+                            </td>
+                            <td class="p-4 border">
+                                <div class="text-uppercase fw-bold opacity-50">Формат</div>
+                                <div class="fw-bold">Word, A4, Times New Roman 14, интервал 1,5</div>
+                            </td>
+                            <td class="p-4 border">
+                                <div class="text-uppercase fw-bold opacity-50">Поля / абзац</div>
+                                <div class="fw-bold">2 см / 1,25 см</div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 border">
+                                <div class="text-uppercase fw-bold opacity-50">Аннотация</div>
+                                <div class="fw-bold">От 1000 знаков, рус. и англ.</div>
+                            </td>
+                            <td class="p-4 border">
+                                <div class="text-uppercase fw-bold opacity-50">Ключевые слова</div>
+                                <div class="fw-bold">5 – 9, рус. и англ.</div>
+                            </td>
+                            <td class="p-4 border">
+                                <div class="text-uppercase fw-bold opacity-50">Источники</div>
+                                <div class="fw-bold">Не менее 15, ГОСТ Р 7.0.100-2018</div>
+                            </td>
+                            <td class="p-4 border">
+                                <div class="text-uppercase fw-bold opacity-50">Иллюстрации</div>
+                                <div class="fw-bold">Цветные, подписи на рус. и англ.</div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="mb-4">
+                <details class="mb-2 details px-4 bg-gray rounded-4 border border-0" name="basic-info-accordion">
+                    <summary class="details-title">
+                        <p class="fw-bold fs-5">Порядок оформления статьи</p>
+                        <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img style="width: 24px;"
+                                src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}" alt=""></div>
+                    </summary>
+                    <div class="details-content fs-5">
+                        <ol>
+                            <li>Индекс УДК/ББК.</li>
+                            <li>Заглавие прописными буквами по центру, не менее 6 слов.</li>
+                            <li>Инициалы и фамилия автора (авторов).</li>
+                            <li>Аннотация: проблема, цель, материалы и методы, результаты.</li>
+                            <li>Ключевые слова.</li>
+                            <li>Заглавие, авторы, Abstract и Keywords на английском языке.</li>
+                            <li>Основной текст: введение, постановка проблемы и обзор литературы, методология,
+                                результаты и
+                                обсуждение, заключение.</li>
+                            <li>Список источников и References (транслитерация).</li>
+                            <li>Благодарности и финансирование.</li>
+                            <li>Научная специальность по номенклатуре.</li>
+                            <li>Сведения об авторах на русском и английском языках: должность, организация, e-mail,
+                                SPIN-код, ORCID.</li>
+                        </ol>
+                    </div>
+                </details>
+            </div>
+            <div
+                class="mb-4 px-4 py-4 d-flex align-items-start gap-3 bg-beige border border-warning border-2 rounded-4 text-black">
+                <div class="px-3 py-1 d-inline-flex bg-ylw rounded-4 fw-semibold">Важно</div>
+                <div>Статьи, оформленные не по требованиям, и статьи, противоречащие редакционной этике журнала, к
+                    публикации не допускаются. Отклонённые редколлегией статьи авторам не возвращаются – редакция
+                    направляет мотивированный отказ.</div>
+            </div>
+            <div>
+                Полные требования - в блоке <a href="#vestnik_docs"
+                    class="text-decoration-none text-black">"Документы"</a>.
+            </div>
+        </div>
+    </div>
+    <div class="py-5 bg-beige">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Руководство и состав редакционной коллегии</div>
+            <div class="mb-3 fw-bold fs-2">Редакция</div>
+            <div class="mb-4 fs-5">Редакция научного журнала "Вестник ХГПУ" представлена ведущими научными
+                специалистами, обладающими высшей квалификацией в областях педагогики и психологии. Редакционная
+                коллегия обеспечивает строгий отбор материалов в соответствии с научными стандартами и этическими
+                нормами публикационной деятельности. Проводимая экспертиза позволяет не только объективно оценивать
+                научную новизну и практическую значимость работ, но и содействовать авторам в доведении материалов до
+                публикационного уровня.</div>
+            <div class="mb-4 d-flex gap-5">
+                <div class="w-100 d-flex bg-dark-green rounded-4 overflow-hidden">
+                    <div style="width: 10px;" class="bg-ylw"></div>
+                    <div class="px-4 py-4">
+                        <div class="mb-1 d-flex gap-4 text-white">
+                            <img src="{% static 'bootstrap\img\uchsovet\uchsovet-team2.jpg' %}"
+                                style="width: 130px; height: 130px;"
+                                class="mb-2 border border-3 border-warning rounded-circle object-fit-cover" alt="...">
+                            <div>
+                                <div class="mb-1 text-uppercase fw-bold text-ylw">Главный редактор</div>
+                                <div class="mb-1 fw-bold fs-4 lh-1">ШУШАРА<br>Татьяна Викторовна</div>
+                                <div class="mb-1 w-75">Доктор педагогических наук, доцент</div>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-3 text-white">
+                            <div class="d-flex align-items-center gap-2">
+                                <img style="width: 25px;" src="{% static 'bootstrap/img/icons/envelope-w.svg' %}"
+                                    alt="">
+                                <span>shusharatv@hgpurf.ru</span>
+                            </div>
+                            <div class="d-flex align-items-center gap-2">
+                                <img style="width: 25px;" src="{% static 'bootstrap/img/icons/phone-call-white.svg' %}"
+                                    alt="">
+                                <span>+7 (978) 887-69-45</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-100 d-flex bg-ylw rounded-4 overflow-hidden">
+                    <div style="width: 10px;" class="bg-dark-green"></div>
+                    <div class="px-4 py-4">
+                        <div class="mb-1 d-flex gap-4 text-black">
+                            <img src="{% static 'bootstrap\img\sci-schools\blinova.png' %}"
+                                style="width: 130px; height: 130px;"
+                                class="mb-2 border border-3 border-white rounded-circle object-fit-cover" alt="...">
+                            <div>
+                                <div class="mb-1 text-uppercase fw-bold text-dark-green">заместитель главного редактора
+                                </div>
+                                <div class="mb-1 fw-bold fs-4 lh-1">БЛИНОВА<br>Елена Евгеньевна</div>
+                                <div class="mb-1 w-75">Доктор психологических наук, профессор</div>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-3 text-black">
+                            <div class="d-flex align-items-center gap-2">
+                                <img style="width: 25px;" src="{% static 'bootstrap/img/icons/envelope.svg' %}" alt="">
+                                <span>blinovaee@hgpurf.ru</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mb-4">
+                <details class="mb-2 details bg-ylw rounded-4 border border-0" name="basic-info-accordion">
+                    <summary class="px-4 details-title">
+                        <p class="fw-bold fs-5">Редакционная коллегия</p>
+                        <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img style="width: 24px;"
+                                src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}" alt=""></div>
+                    </summary>
+                    <div class="details-content fs-5">
+                        <div style="max-height: 800px; overflow-y: auto;">
+                            <table style="table-layout: auto; width: 100%;">
+                                <tbody class="fs-6">
+                                    <tr>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">1.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">БОГУСЛАВСКИЙ Михаил Викторович</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Доктор педагогических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Член-корреспондент РАО, главный научный сотрудник лаборатории
+                                                сравнительного образования и истории педагогики ФГБНУ "Институт
+                                                стратегии
+                                                развития образования", Москва</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">2.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">МИНЮРОВА Светлана Алигарьевна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Доктор психологических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Член-корреспондент РАО, руководитель центра междисциплинарных
+                                                исследований в сфере наук об образовании Российской академии
+                                                образования,
+                                                Москва</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">3.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">ПИСАРЕВА Светлана Анатольевна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Доктор педагогических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Член-корреспондент РАО Проректор по научной работе ФГБОУ ВО
+                                                "Российский государственный педагогический университет имени А. И.
+                                                Герцена",
+                                                Санкт-Петербург</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">4.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">БЕЛЕНЦОВ Сергей Иванович</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Доктор педагогических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Заведующий кафедрой педагогики и образовательных технологий
+                                                ФГБОУ
+                                                ВО "Херсонский государственный педагогический университет", Скадовск
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">5.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">БОЯЗИТОВА Ирина Валерьевна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Доктор психологических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Профессор кафедры психологии ГБОУ ВО Республики Крым "Крымский
+                                                инженерно-педагогический университет имени Февзи Якубова", Симферополь
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">6.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">ВАСЯГИНА Наталия Николаевна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Доктор психологических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Заведующий кафедрой психологии образования ФГБОУ ВО "Уральский
+                                                государственный педагогический университет", Екатеринбург</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">7.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">ВАКУЛЕНКО Валентина Николаевна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Доктор педагогических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Профессор кафедры культурологи ФГБОУ ВО "ХГПУ", Скадовск</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">8.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">ДОЛЖЕНКО Алевтина Ивановна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Доктор педагогических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Профессор кафедры специальной педагогики и психологии ФГАОУ ВО
+                                                "Севастопольский государственный университет", Севастополь</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">9.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">ДЬЯКОВ Сергей Иванович</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Доктор психологических наук, доцент</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Профессор кафедры общей и социальной психологии ФГБОУ ВО
+                                                "ХГПУ",
+                                                Скадовск</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">10.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">ЗОБКОВ Александр Валерьевич</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Доктор психологических наук, доцент</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Профессор кафедры общей и педагогической психологии ФГБОУ ВО
+                                                "Владимирский государственный университет имени А. Г. и Н. Г.
+                                                Столетовых",
+                                                Владимир</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">11.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">КОНСТАНТИНОВ Всеволод Валентинович</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Доктор психологических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Заведующий кафедрой общей психологии ФГБОУ ВО "Пензенский
+                                                государственный университет", Пенза</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">12.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">МАЗНИЧЕНКО Марина Александровна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Доктор педагогических наук, доцент</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Ведущий научный сотрудник НИИ "Социально-экономическое
+                                                развитие
+                                                регионов", профессор кафедры педагогического и психолого-педагогического
+                                                образования ФГБОУ ВО "Сочинский государственный университет", Сочи</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">13.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">НИЯЗОВА Амина Абтрахмановна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Доктор педагогических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Заведующий кафедрой педагогического и специального образования
+                                                БУ
+                                                "Сургутский государственный педагогический университет", Сургут</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">14.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">РЕДЬКИНА Людмила Ивановна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Доктор педагогических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Профессор кафедры педагогики и образовательных технологий
+                                                ФГБОУ ВО
+                                                "Херсонский государственный педагогический университет", Скадовск</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">15.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">САФРОНОВА Елена Михайловна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Доктор педагогических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Профессор кафедры специальной педагогики и психологии ФГБОУ ВО
+                                                "Волгоградский государственный социально-педагогический университет",
+                                                Волгоград</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">16.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">СУРТАЕВА Надежда Николаевна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Доктор педагогических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Профессор кафедры теории и методики воспитания и социальной
+                                                работы
+                                                института педагогики ФГБОУ ВО "Российский государственный педагогический
+                                                университет имени А. И. Герцена", Санкт-Петербург</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">17.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">ЧУМАК Лариса Владимировна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Доктор педагогических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Профессор кафедры педагогики и образовательных технологий
+                                                ФГБОУ ВО
+                                                "Херсонский государственный педагогический университет", Скадовск</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">18.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">ШЕБАНОВА Виталия Игоревна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Доктор психологических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Профессор кафедры прикладной психологии и развития личности
+                                                ФГБОУ
+                                                ВО "Херсонский государственный педагогический университет", Скадовск
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">19.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">ЯКСА Наталья Владимировна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Доктор педагогических наук, профессор</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Заведующий кафедрой педагогики и психологии ГБОУ ДПО РК
+                                                "Крымский
+                                                республиканский институт постдипломного педагогического образования",
+                                                Симферополь</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">20.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">АНИСИМОВА Людмила Сергеевна </div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Кандидат педагогических наук</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Помощник проректора по научной и инновационной деятельности,
+                                                доцент кафедры специального образования ФГБОУ ВО "ХГПУ", Скадовск</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">21.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">АНДРУСЕВА Ирина Владимировна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Кандидат педагогических наук, доцент</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Заведующий кафедрой педагогического и специального образования
+                                                ГБОУ ВО РК "Крымский инженерно-педагогический университет имени Февзи
+                                                Якубова", Симферополь</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">22.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">БЕЗНОСЮК Екатерина Владимировна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Кандидат педагогических наук</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Ученый секретарь, доцент кафедры специального образования
+                                                ФГБОУ ВО
+                                                "Херсонский государственный педагогический университет", Скадовск</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">23.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">ВИШНЕВСКИЙ Владимир Анатольевич</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Кандидат педагогических наук, доцент</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Заведующий кафедрой специального образования ФГБОУ ВО
+                                                "Херсонский
+                                                государственный педагогический университет", Скадовск</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">24.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">ИБРАГИМОВА Алие Рустемовна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Кандидат педагогических наук</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Доцент кафедры специального (дефектологического) образования
+                                                ГБОУ
+                                                ВО РК "Крымский инженерно-педагогический университет имени Февзи
+                                                Якубова",
+                                                Симферополь</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">25.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">КОСТЫЛЕВА Екатерина Владимировна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Кандидат педагогических наук</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Доцент кафедры педагогики и психологии ГБОУ ДПО РК "Крымский
+                                                республиканский институт постдипломного педагогического образования",
+                                                Симферополь</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">26.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">КОТ Тамара Алексеевна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Кандидат педагогических наук, доцент</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Доцент кафедры педагогики и образовательных технологий ФГБОУ
+                                                ВО
+                                                "Херсонский государственный педагогический университет", Скадовск</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">27.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">ОЛЕЙНИК Нармина Оруджовна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Кандидат психологических наук</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Заведующий кафедрой общей и социальной психологии ФГБОУ ВО
+                                                "Херсонский государственный педагогический университет", Скадовск</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">28.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">УСАТЕНКО Оксана Николаевна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Кандидат психологических наук, доцент</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Доцент кафедры общей и социальной психологии ФГБОУ ВО
+                                                "Херсонский
+                                                государственный педагогический университет", Скадовск</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">29.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">ШЕВЦОВА Яна Викторовна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Кандидат психологических наук</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-gray">
+                                            <div class="">Директор Института педагогического и специального образования
+                                                ФГБОУ ВО "Херсонский государственный педагогический университет",
+                                                Скадовск
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">30.</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">ЯКУБОВА Фериде Рустемовна</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Кандидат педагогических наук</div>
+                                        </td>
+                                        <td class="p-3 border border-white bg-light-gray">
+                                            <div class="">Доцент кафедры специального (дефектологического) образования
+                                                ГБОУ
+                                                ВО РК "Крымский инженерно-педагогический университет имени Февзи
+                                                Якубова",
+                                                Симферополь</div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </div>
+    <div class="py-5">
+        <div class="container">
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">Этические нормы</div>
+            <div class="mb-3 fw-bold fs-2">Рецензирование и этика</div>
+            <div class="mb-4 fs-5">Рецензенты - квалифицированные специалисты с публикациями по теме за последние три
+                года.
+                Рецензии хранятся в редакции 5 лет.</div>
+            <div class="mb-3 row">
+                <div class="col">
+                    <div class="p-4 bg-gray rounded-4 fs-5 h-100">
+                        <div class="fw-bold fs-4">Авторы</div>
+                        <div class="py-2 d-flex align-items-start gap-3">
+                            <img style="width: 30px;" src="{% static 'bootstrap/img/vestnik/ylw-checked-icon.svg' %}"
+                                alt="">
+                            <div>Публикуют результаты честно, без фальсификации и искажений.</div>
+                        </div>
+                        <div class="py-2 d-flex align-items-start gap-3">
+                            <img style="width: 30px;" src="{% static 'bootstrap/img/vestnik/ylw-checked-icon.svg' %}"
+                                alt="">
+                            <div>Ссылаются на источники и указывают финансирование.</div>
+                        </div>
+                        <div class="py-2 d-flex align-items-start gap-3">
+                            <img style="width: 30px;" src="{% static 'bootstrap/img/vestnik/ylw-checked-icon.svg' %}"
+                                alt="">
+                            <div>Подают работу одновременно только в один журнал.</div>
+                        </div>
+                        <div class="py-2 d-flex align-items-start gap-3">
+                            <img style="width: 30px;" src="{% static 'bootstrap/img/vestnik/ylw-checked-icon.svg' %}"
+                                alt="">
+                            <div>Включают в число авторов только тех, кто внёс значимый вклад.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-4 bg-gray rounded-4 fs-5 h-100">
+                        <div class="fw-bold fs-4">Рецензенты</div>
+                        <div class="py-2 d-flex align-items-start gap-3">
+                            <img style="width: 30px;" src="{% static 'bootstrap/img/vestnik/ylw-checked-icon.svg' %}"
+                                alt="">
+                            <div>Сохраняют конфиденциальность рукописи.</div>
+                        </div>
+                        <div class="py-2 d-flex align-items-start gap-3">
+                            <img style="width: 30px;" src="{% static 'bootstrap/img/vestnik/ylw-checked-icon.svg' %}"
+                                alt="">
+                            <div>Дают объективную, аргументированную оценку без личной критики.</div>
+                        </div>
+                        <div class="py-2 d-flex align-items-start gap-3">
+                            <img style="width: 30px;" src="{% static 'bootstrap/img/vestnik/ylw-checked-icon.svg' %}"
+                                alt="">
+                            <div>Отказываются от рецензии при конфликте интересов или нехватке квалификации.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mb-5">
+                Подробнее - в "Положении о сетевом издании" (приложения 2 и 7), блок <a href="#vestnik_docs"
+                    class="text-decoration-none text-black">"Документы"</a>.
+            </div>
+            <div class="p-5 bg-ylw rounded-4">
+                <div class="mb-3 text-uppercase text-dark-green fw-bold">Текущий выпуск и архив журнала</div>
+                <div class="mb-3 fw-bold fs-2">Выпуски журнала</div>
+                <div class="mb-4 fs-5">Ниже представлен текущий выпуск журнала. Получить доступ к архиву можно, перейдя
+                    на страницу профиля журнала на eLIBRARY.RU.</div>
+                <div class="d-flex rounded-4 bg-white overflow-hidden">
+                    <img class="w-25 object-fit-cover" src="{% static 'bootstrap/img/vestnik/vestnik.jpg' %}" alt="">
+                    <div class="p-5">
+                        <div class="mb-2 fw-bold fs-5 opacity-75">ТЕКУЩИЙ ВЫПУСК</div>
+                        <div class="mb-2 fw-bold fs-4">№ 1 (1), 2026</div>
+                        <div class="mb-2 fs-5">В номере представлены результаты теоретических и прикладных исследований
+                            по
+                            ключевым направлениям педагогики и психологии. Для расширенного поиска по архиву и
+                            цитирования рекомендуем использовать профиль журнала на платформе eLIBRARY.RU.</div>
+                        <div class="d-flex align-items-center gap-3">
+                            <a href="https://upgrade2025.tilda.ws/nauka/sno-kvantum#contaky-sno"
+                                class="px-5 py-3 d-inline-flex align-items-center gap-2 text-decoration-none text-black fw-semibold bg-ylw position-relative glare overflow-hidden rounded-3 dark-green-link-hov">
+                                <img style="width: 21px;" src="{% static 'bootstrap/img/vestnik/open-book-icon.svg' %}"
+                                    alt=""><span>Открыть выпуск</span></a>
+                            <a href="#quantum-contacts"
+                                class="px-5 py-3 d-inline-flex text-decoration-none text-dark-green fw-semibold border border-dark-green rounded-3 dark-green-link-hov">Профиль
+                                на eLIBRARY.RU</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="py-5 d-flex gap-3">
+                <div class="w-25 flex-shrink-0">
+                    <div class="mb-4 text-ylw fw-bold fs-4">Вопрос - Ответ</div>
+                    <div class="fs-5">Ответы на частые вопросы авторов о подаче и рассмотрении статей.</div>
+                </div>
+                <div class="flex-grow-1">
+                    <details class="mb-2 details px-4 bg-gray rounded-4 border border-0" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <p class="fw-bold fs-5">Сколько стоит публикация?</p>
+                            <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img
+                                    style="width: 24px;" src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}"
+                                    alt=""></div>
+                        </summary>
+                        <div class="details-content fs-5">
+                            Ничего: публикация в журнале бесплатна. Издание финансируется из внебюджетных средств
+                            университета, грантов и других источников, не запрещённых законом.
+                        </div>
+                    </details>
+                    <details class="mb-2 details px-4 bg-gray rounded-4 border border-0" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <p class="fw-bold fs-5">Как быстро рассмотрят статью?</p>
+                            <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img
+                                    style="width: 24px;" src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}"
+                                    alt=""></div>
+                        </summary>
+                        <div class="details-content fs-5">
+                            Проверка редакцией - до 15 рабочих дней, рецензент присылает заключение в течение 14
+                            календарных дней. Решение редколлегии сообщают автору письменно в течение одного рабочего
+                            дня.
+                        </div>
+                    </details>
+                    <details class="mb-2 details px-4 bg-gray rounded-4 border border-0" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <p class="fw-bold fs-5">Какая оригинальность текста нужна?</p>
+                            <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img
+                                    style="width: 24px;" src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}"
+                                    alt=""></div>
+                        </summary>
+                        <div class="details-content fs-5">
+                            Не менее 75%. Проверка идёт в системе "Антиплагиат" ХГПУ. Программы и макросы, скрывающие
+                            плагиат, запрещены - при нарушении редакция вправе отказать в публикации.
+                        </div>
+                    </details>
+                    <details class="mb-2 details px-4 bg-gray rounded-4 border border-0" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <p class="fw-bold fs-5">Можно ли повторно подать статью?</p>
+                            <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img
+                                    style="width: 24px;" src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}"
+                                    alt=""></div>
+                        </summary>
+                        <div class="details-content fs-5">
+                            Если статья не прошла формальную проверку, её возвращают на доработку, после чего автор
+                            может подать её снова - не более 3 раз. Статьи с отрицательным заключением рецензентов к
+                            повторному рассмотрению не принимаются.
+                        </div>
+                    </details>
+                    <details class="mb-2 details px-4 bg-gray rounded-4 border border-0" name="basic-info-accordion">
+                        <summary class="details-title">
+                            <p class="fw-bold fs-5">Можно ли отправить статью ещё в другой журнал?</p>
+                            <div class="px-2 py-2 bg-dark-green rounded-circle my-accordion-icon"><img
+                                    style="width: 24px;" src="{% static 'bootstrap/img/icons/arrow_down_thin.svg' %}"
+                                    alt=""></div>
+                        </summary>
+                        <div class="details-content fs-5">
+                            Нет. Работа должна рассматриваться только в одном журнале одновременно и ранее не
+                            публиковаться.
+                        </div>
+                    </details>
+                </div>
+            </div>
+            <div class="mb-5 px-5 py-5 rounded-4 bg-ylw">
+                <div class="d-flex align-items-end justify-content-between gap-3">
+                    <div>
+                        <div class="mb-2 fw-bold text-beige">ПОДДЕРЖКА</div>
+                        <div class="mb-2 fw-bold fs-2 text-black">
+                            Остались вопросы по публикации?
+                        </div>
+                        <div class="text-black fs-5">Обратитесь в редакцию - поможем с оформлением статьи и подачей
+                            материалов.</div>
+                    </div>
+                    <div class="py-4 px-5 bg-white rounded-4">
+                        <div class="mb-3 fw-bold text-uppercase opacity-75">Электронная почта</div>
+                        <div class="d-flex gap-3 text-black fs-5">
+                            <div class="d-flex align-items-center gap-2">
+                                <img style="width: 35px;" src="{% static 'bootstrap/img/icons/envelope.svg' %}" alt="">
+                                <span>vestnikhgpu@yandex.ru</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mb-3 text-uppercase text-dark-green fw-bold">документы</div>
+            <ul>
+                <li>
+                    <a href="https://cloud.hgpurf.ru/index.php/s/BqnJn6iacw9KnGn"
+                        class="text-decoration-none fs-5 text-black" target="_blank">Положение о сетевом издании
+                        "Вестник Херсонского государственного педагогического университета" (утв. приказом ректора №
+                        10(38) от 30.04.2026)</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</main>
+{% endblock %}
