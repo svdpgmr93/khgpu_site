@@ -113,3 +113,12 @@ def grants(requests):
 
 def contacts(requests):
     return render(requests, 'contacts.html')
+
+def practice(requests):
+    return render(requests, 'templates_education/practice.html')
+
+def asp_doc(requests):
+    return render(requests, 'templates_science/asp-and-doc.html')
+
+def asp(requests):
+    return render(requests, 'templates_science/asp.html')

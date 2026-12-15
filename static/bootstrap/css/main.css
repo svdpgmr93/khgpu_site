@@ -172,6 +172,7 @@ main.main {
 }
 .orange-bg{
     background-color:#ffbf31 ;
+    color:#000
 }
 
 .red-bg{
@@ -227,6 +228,15 @@ main.main {
 .violet-border{
     border-color:#5c1e80 ;
 }
+
+.dark-blue-border{
+    border-color:#123f4c ;
+}
+
+.dark-blue-color{
+    color:#123f4c ;
+}
+
 
 .instruction-section {
     color:#000000;
@@ -304,6 +314,10 @@ main.main {
 
 .text-black {
     color: #000000;
+}
+
+.text-gray {
+    color: #948e8e;
 }
 
 .text-yellow {

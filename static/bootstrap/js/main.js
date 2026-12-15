@@ -37,6 +37,9 @@ const univerMenu = document.getElementById("#univer-menu");
 const menuLinkEdu = document.getElementById("#m-link-education");
 const eduMenu = document.getElementById("#edu-menu");
 
+const menuLinkSci = document.getElementById("#m-link-science");
+const sciMenu = document.getElementById("#sci-menu");
+
 function menuOpen() {
   univerMenu.classList.toggle("d-none");
 }
@@ -45,11 +48,18 @@ function menuOpenEdu() {
   eduMenu.classList.toggle("d-none");
 }
 
+function menuOpenSci() {
+  sciMenu.classList.toggle("d-none");
+}
+
 menuLink.addEventListener("click", menuOpen);
 univerMenu.addEventListener("mouseleave", menuOpen);
 
 menuLinkEdu.addEventListener("click", menuOpenEdu);
 eduMenu.addEventListener("mouseleave", menuOpenEdu);
+
+menuLinkSci.addEventListener("click", menuOpenSci);
+sciMenu.addEventListener("mouseleave", menuOpenSci);
 
 // jquery for counter
 

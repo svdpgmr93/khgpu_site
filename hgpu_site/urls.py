@@ -55,9 +55,12 @@ urlpatterns = [
     # ОБРАЗОВАНИЕ
     path('gup', gup, name='gup'),
     path('career', career, name='career'),
+    path('practice', practice, name='practice'),
     path('', include('education.urls', namespace='education')),
     # НАУКА
     path('science/grants', grants, name='grants'),
+    path('science/asp-and-doc', asp_doc, name='asp_doc'),
+    path('science/asp-and-doc/asp', asp, name='asp'),
     # СТУД. ЖИЗНЬ 
     # МЕДИА
     path('media', media, name='media'),

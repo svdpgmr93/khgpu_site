@@ -26,6 +26,7 @@
     <link rel="icon" href="{% static 'bootstrap/img/hgpu-yellow.webp' %}" type="image/png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.carousel.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.theme.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
     <title>{% block title %}Base Template{% endblock %}</title>
   </head>
   <body>
@@ -190,7 +191,7 @@
                 <li class="d-flex align-items-center header-menu-item" id="#m-link-education">
                   <a href="#">Образование</a>
                 </li>
-                <li class="d-flex align-items-center header-menu-item">
+                <li class="d-flex align-items-center header-menu-item" id="#m-link-science">
                   <a href="#">Наука</a>
                 </li>
                 <li class="d-flex align-items-center header-menu-item">
@@ -203,10 +204,7 @@
             </div>
             <!-- CUSTOM DROP MENU START -->
             <!--University menu-->
-            <div
-              class="container-xxl rounded-bottom-3 py-5 gap-5 custom-drop-menu d-none position-absolute top-100 start-0 z-3"
-              id="#univer-menu"
-            >
+            <div class="container-xxl rounded-bottom-3 py-5 gap-5 custom-drop-menu d-none position-absolute top-100 start-0 z-3" id="#univer-menu">
               <div class="row rounded mb-5 mx-3 gap-4">
                 <div class="col-5 rounded">
                   <div class="row rounded py-3">
@@ -311,9 +309,7 @@
               </div>
             </div>
             <!--Education menu-->
-              <div
-              class="container-xxl rounded-bottom-3 py-5 gap-5 custom-drop-menu d-none position-absolute top-100 start-0 z-1"
-              id="#edu-menu">
+              <div class="container-xxl rounded-bottom-3 py-5 gap-5 custom-drop-menu d-none position-absolute top-100 start-0 z-1" id="#edu-menu">
                 <div class="row rounded mb-5 mx-3 gap-4">
                   <div class="col-6 rounded">
                     <div class="row rounded py-3">
@@ -331,7 +327,61 @@
                       </div>
                       <div class="col-6 rounded">
                         <a href="#"><p>Дополнительное профессиональное образование</p></a>
-                        <p>Практика</p>
+                        <a href="{%url 'practice'%}"><p>Практика</p></a>
+                        <a href="{%url 'paid_edu'%}"><p>Оплата обучения</p></a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col rounded gap-5">
+                    <div class="row rounded hgpu-card mb-3 py-3">
+                      <div class="col justify-content-center align-items-center">
+                        <img
+                          src="{% static 'bootstrap\img\hgpu.png' %}"
+                          alt=""
+                          class="opacity-25"
+                        />
+                      </div>
+                      <div class="col">
+                        <p class="h5">
+                          ХГПУ: <br />
+                          вчера, сегодня, завтра
+                        </p>
+                        <a href="#">
+                          <div class="row">
+                            <div class="col"><p>Перейти</p></div>
+                            <div class="col">
+                              <i
+                                class="fa-solid fa-circle-arrow-right fa-xl"
+                                style="color: #ffba55"
+                              ></i>
+                            </div>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>            
+              </div>
+            <!--Science menu-->
+              <div class="container-xxl rounded-bottom-3 py-5 gap-5 custom-drop-menu d-none position-absolute top-100 start-0 z-1" id="#sci-menu">
+                <div class="row rounded mb-5 mx-3 gap-4">
+                  <div class="col-6 rounded">
+                    <div class="row rounded py-3">
+                      <div class="col-3 fw-bold fs-5">Наука</div>
+                      <div class="col-9">
+                        <hr class="border border-indigo border-1 opacity-50" />
+                      </div>
+                    </div>
+                    <div class="row rounded">
+                      <div class="col-6 rounded">
+                        <a href="{%url 'education'%}"><p>Образовательные программы</p></a>
+                        <p>Расписание</p>
+                        <a href="{%url 'gup'%}"><p>График учебного процесса</p></a>
+                        <a href="{%url 'vacant'%}"><p>Перевод и восстановление</p></a>
+                      </div>
+                      <div class="col-6 rounded">
+                        <a href="#"><p>Дополнительное профессиональное образование</p></a>
+                        <a href="{%url 'practice'%}"><p>Практика</p></a>
                         <a href="{%url 'paid_edu'%}"><p>Оплата обучения</p></a>
                       </div>
                     </div>
