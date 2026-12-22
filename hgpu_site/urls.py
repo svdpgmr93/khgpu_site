@@ -58,7 +58,7 @@ urlpatterns = [
     path('practice', practice, name='practice'),
     path('', include('education.urls', namespace='education')),
     # НАУКА
-    path('science/grants', grants, name='grants'),
+    path('science/grants', grants, name='sci_grants'),
     path('science/centr-rao', centr_rao, name='centr_rao'),
     path('science/sci_tech_consil', sci_tech_consil, name='sci_tech_consil'),
     path('science/uchsovet', uchsovet, name='uchsovet'),

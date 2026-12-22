@@ -111,7 +111,7 @@ def rector_page(requests):
 def center_life(requests):
     return render(requests, 'center-life.html')
 
-def grants(requests):
+def sci_grants(requests):
     return render(requests, 'templates_science/grants.html')
 
 def centr_rao(requests):
