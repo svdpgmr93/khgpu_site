@@ -5,15 +5,15 @@
     <div class="py-4">
       <nav style="--bs-breadcrumb-divider: '>>'" aria-label="breadcrumb">
         <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="#">Главная</a></li>
+          <li class="breadcrumb-item"><a href="{%url 'main'%}">Главная</a></li>
           <li class="breadcrumb-item" aria-current="page">
-            <a href="">Университет</a>
+            <a href="{%url 'main'%}">Университет</a>
           </li>
           <li class="breadcrumb-item active" aria-current="page">
-            <a href="">Сведения об образовательной организации</a>
+            <a href="{%url 'sveden'%}">Сведения об образовательной организации</a>
           </li>
           <li class="breadcrumb-item active" aria-current="page">
-            <a href="">Преподавательский состав</a>
+            <a href="{%url 'employees'%}">Преподавательский состав</a>
           </li>
         </ol>
       </nav>
@@ -31,27 +31,727 @@
           <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon"></i>
         </summary>
         <div class="details-content">
-          <table class="accordion-table">
+          <table class="accordion-table table-bordered table-bd mb-5"itemprop="rucovodstvoZam">
             <tbody>
               <tr>
-                <td class="p-3">№</td>
-                <td class="p-3 w-100">
-                  Адрес места осуществления образовательной деятельности
+                <td class="p-3">Код,шифр</td>
+                <td class="p-3">
+                  Наименование направления подготовки, специальности,
+                  наименование группы научных специальностей
                 </td>
+                <td class="p-3">
+                  Образовательная программа, направленность, профиль, 
+                  шифр и наименование научной специальности
+                </td>
+                <td class="p-3 text-center">Ссылка на страницу о<br>персональном составе<br>педагогических работников<br> образовательной программы</td>
               </tr>
               <tr>
-                <td class="p-3">1.</td>
-                <td class="p-3 w-100">
-                  275722, Херсонская область, Скадовский м.о., г. Скадовск, ул.
-                  Покровская, д. 7а
-                </td>
+                <td class="p-3">05.03.06</td>
+                <td class="p-3">Экология и природопользование</td>
+                <td class="p-3">Геоэкология</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/WH43HX77yfQoffZ">Перейти</a></td>
               </tr>
               <tr>
-                <td class="p-3">2.</td>
-                <td class="p-3 w-100">
-                  273003, Херсонская область, г.о. Херсонский, г. Херсон, ул.
-                  Университетская, д. 27
+                <td class="p-3">06.03.01</td>
+                <td class="p-3">Биология</td>
+                <td class="p-3">Биоэкология</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/fKdEq4Lnmm657Yi">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">09.03.04</td>
+                <td class="p-3">Программная инженерия</td>
+                <td class="p-3">Программно-информационные системы</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/KqTJgjnjZrKB5RT">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">37.03.01</td>
+                <td class="p-3">Психология</td>
+                <td class="p-3">Психологическая диагностика и развитие личности</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/NqBDgtRaNGptx8C">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">37.03.01</td>
+                <td class="p-3">Психология</td>
+                <td class="p-3">Социальная психология развития</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/HHYn2kZ2e8Xnp9F">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">38.03.02</td>
+                <td class="p-3">Менеджмент</td>
+                <td class="p-3">Управление бизнесом</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/yCkPk35diNwHfiw">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">38.03.04</td>
+                <td class="p-3">Государственное и муниципальное управление</td>
+                <td class="p-3">Государственное и муниципальное управление</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/9ZqMb5QPMHwLXbX">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">39.03.03</td>
+                <td class="p-3">Организация работы с молодёжью</td>
+                <td class="p-3">Управление в системе молодёжной политики</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/xw9pXSiJ7M64YTC">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">40.03.01</td>
+                <td class="p-3">Юриспруденция</td>
+                <td class="p-3">Юриспруденция</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/YjNcCtzRT8gWrkj">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">42.03.02</td>
+                <td class="p-3">Журналистика</td>
+                <td class="p-3">Журналистика</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/R7jHdrLM7kqdrKF">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">42.03.04</td>
+                <td class="p-3">Телевидение</td>
+                <td class="p-3">Режиссура телевизионных и мультимедийных проектов</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/PG6fWZjgmgMXKin">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">43.03.01</td>
+                <td class="p-3">Сервис</td>
+                <td class="p-3">Менеджмент, маркетинг и дизайн в сервисе</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/PTHe8P7834itjRz">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">43.03.02</td>
+                <td class="p-3">Туризм</td>
+                <td class="p-3">Технология и организация услуг на предприятиях индустрии туризма</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/7XYzM9jHpgL6MfF">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">43.03.03</td>
+                <td class="p-3">Гостиничное дело</td>
+                <td class="p-3">Гостинично-ресторанный бизнес</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/mo3DbemgGcrT5PL">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">43.03.03</td>
+                <td class="p-3">Гостиничное дело</td>
+                <td class="p-3">Гостиничный бизнес</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/4dDPtEP2DKHoRo5">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">43.03.03</td>
+                <td class="p-3">Гостиничное дело</td>
+                <td class="p-3">Ресторанный бизнес</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/z8tmTY4fPnrEYsT">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">43.03.03</td>
+                <td class="p-3">Гостиничное дело</td>
+                <td class="p-3">Гостинично-рестораная деятельность</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/zHNZKjTnLkZWozP">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">География</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/6k2FeDKPjL2CpL9">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">История</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/fWsQJSdeb89WCgf">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Изобразительное искусство</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/zadtCfm4Gac74Fd">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Иностранный язык (английский)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/NKKAbqeRyTKQo63">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Иностранный язык (испанский)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/gmzGJaPY9MdDNWH">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Иностранный язык (немецкий)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/Kemq2HEf9QcJocC">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Музыкальное образование (в области эстрадно-джазового искусства)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/MTcTQKJEZz8XJJ9">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Начальное образование</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/4tq97dYbyAkwca9">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Физическая культура</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/rZdM49caDTaHnEA">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Художественное образование (в области театрального искусства)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/m9zBzSB2FEKPQLQ">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Художественное образование (в области хореографии)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/235wxBRoazLnnFL">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.02</td>
+                <td class="p-3">Психолого-педагогическое образование</td>
+                <td class="p-3">Психология и педагогика дошкольного образования</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/gTPfgaqZmMDrnN6">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.02</td>
+                <td class="p-3">Психолого-педагогическое образование</td>
+                <td class="p-3">Психолого-педагогическое сопровождение образовательного процесса</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/jQpRFtdKPk7yGfn">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.03</td>
+                <td class="p-3">Специальное (дефектологическое) образование</td>
+                <td class="p-3">Логопедия</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/EYEK8MaXE6gscWN">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.03</td>
+                <td class="p-3">Специальное (дефектологическое) образование</td>
+                <td class="p-3">Образование лиц с интеллектуальными нарушениями (Олигофренопедагогика)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/eTcQeAZA62omL6e">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Биология и Экология</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/ExXGN3tPZGiokKa">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Безопасность жизнедеятельности и дополнительное образование в области туризма</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/JTpQt8tAw2NF2ak">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Дошкольное образование и Дополнительное образование (раннее школьное развитие)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/9YMWw5xCAbbrPqE">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Изобразительное искусство и Дополнительное образование</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/ozMw6WdxAMMEqds">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Иностранный язык (английский) и Иностранный язык (немецкий)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/bSZae5EE7TLEy3D">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Иностранный язык (немецкий) и Иностранный язык (английский)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/PBrK7rTJJwBQZHL">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Иностранный язык (английский) и Иностранный язык (турецкий)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/7azKo5YR6MfeDj4">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Иностранный язык (испанский) и Иностранный язык (английский)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/oSqP7HEg37YR7tR">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Математика и Информатика</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/etcWmydJw78cosp">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Математика и Экономика</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/2FGqDGZDoKi3JMM">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Начальное образование и Информатика</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/c8ww7yopYqqwHCr">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Русский язык и Иностранный язык (английский)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/4qtHwqxz26qGNPx">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Русский язык и Иностранный язык (китайский)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/XHxLm3ksGFaFPNT">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Русский язык и Литература</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/mjCBr5Da59AkMBq">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Физика и Информатика</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/45cD8J7fFgYbyo7">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Физическая культура и Дополнительное образование (спортивная подготовка)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/bExfbaczGtGwn4M">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Химия и Экология</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/ZTGS2LZSkcKrnFi">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.03.05</td>
+                <td class="p-3">Педагогическое образование (с двумя профилями подготовки)</td>
+                <td class="p-3">Экономика и управление в сфере образования</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/yPcqwrZpEQJ6XoS">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">45.03.02</td>
+                <td class="p-3">Лингвистика</td>
+                <td class="p-3">Перевод и переводоведение (английский язык)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/APPitbBi7ZLGNyX">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">45.03.02</td>
+                <td class="p-3">Лингвистика</td>
+                <td class="p-3">Перевод и переводоведение (немецкий язык)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/nF8MMD75W3YPwLj">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">49.03.01</td>
+                <td class="p-3">Физическая культура</td>
+                <td class="p-3">Физкультурно-оздоровительная деятельность</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/a7b7gg3CXgaYKDd">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">49.03.02</td>
+                <td class="p-3">Физическая культура для лиц в отклонении в состоянии здоровья (адаптивная физическая культура)</td>
+                <td class="p-3">Адаптивное физическое воспитание</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/2gyyqyY7fjgYCAf">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">49.03.04</td>
+                <td class="p-3">Спорт</td>
+                <td class="p-3">Тренерско-преподавательская деятельность</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/KemLSfZGPyHgx99">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">51.03.01</td>
+                <td class="p-3">Культурология</td>
+                <td class="p-3">Культурология</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/ckszbzxieWdCTMS">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">51.03.05</td>
+                <td class="p-3">Режиссура театрализованных представлений и праздников</td>
+                <td class="p-3">Театрализованные представления и праздники</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/FmFYiJPJmaaGbdR">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">52.03.01</td>
+                <td class="p-3">Хореографическое искусство</td>
+                <td class="p-3">Искусство балетмейстера</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/oWxerw8o5PYr8DY">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">52.03.01</td>
+                <td class="p-3">Хореографическое искусство</td>
+                <td class="p-3">Педагогика хореографии</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/2Ebt4YYFCBs4y8f">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">53.03.01</td>
+                <td class="p-3">Музыкальное искусство эстрады</td>
+                <td class="p-3">Эстрадно-джазовое пение</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/37tSRM6TbQey6k8">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">54.03.01</td>
+                <td class="p-3">Дизайн</td>
+                <td class="p-3">Дизайн</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/8GaN9ofEo5KTmbg">Перейти</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <details class="details yelow-divider" name="basic-info-accordion">
+        <summary class="details-title">
+          <p class="fw-semibold fs-4">Специалитет</p>
+          <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon"></i>
+        </summary>
+        <div class="details-content">
+          <table class="accordion-table table-bordered table-bd mb-5"itemprop="rucovodstvoZam">
+            <tbody>
+              <tr>
+                <td class="p-3">Код,шифр</td>
+                <td class="p-3">
+                  Наименование направления подготовки, специальности,
+                  наименование группы научных специальностей
                 </td>
+                <td class="p-3">
+                  Образовательная программа, направленность, профиль, 
+                  шифр и наименование научной специальности
+                </td>
+                <td class="p-3 text-center">Ссылка на страницу о<br>персональном составе<br>педагогических работников<br> образовательной программы</td>
+              </tr>
+              <tr>
+                <td class="p-3">33.05.01</td>
+                <td class="p-3">Фармация</td>
+                <td class="p-3">Фармация</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/5g2it8PDf77X8jb">Перейти</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+     <details class="details yelow-divider" name="basic-info-accordion">
+        <summary class="details-title">
+          <p class="fw-semibold fs-4">Магистратура</p>
+          <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon"></i>
+        </summary>
+        <div class="details-content">
+          <table class="accordion-table table-bordered table-bd mb-5"itemprop="rucovodstvoZam">
+            <tbody>
+              <tr>
+                <td class="p-3">Код,шифр</td>
+                <td class="p-3">
+                  Наименование направления подготовки, специальности,
+                  наименование группы научных специальностей
+                </td>
+                <td class="p-3">
+                  Образовательная программа, направленность, профиль, 
+                  шифр и наименование научной специальности
+                </td>
+                <td class="p-3 text-center">Ссылка на страницу о<br>персональном составе<br>педагогических работников<br> образовательной программы</td>
+              </tr>
+              <tr>
+                <td class="p-3">05.04.06</td>
+                <td class="p-3">Экология и природопользование</td>
+                <td class="p-3">Технологии оценивания экологических рисков</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/SNqw8d2WckAxcCN">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">06.04.01</td>
+                <td class="p-3">Биология</td>
+                <td class="p-3">Экология</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/5zXbsn6zkwAz5Ex">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">09.04.04</td>
+                <td class="p-3">Программная инженерия</td>
+                <td class="p-3">Разработка программно-информационных систем</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/7xWoJWFd9Gw78jg">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">37.04.01</td>
+                <td class="p-3">Психология</td>
+                <td class="p-3">Психологическое консультирование</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/gbBLqH2Nr9bTX6Q">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">38.04.02</td>
+                <td class="p-3">Менеджмент</td>
+                <td class="p-3">Управление проектом</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/qsNHLtaDz3d3zeC">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">38.04.04</td>
+                <td class="p-3">Государственное и муниципальное управление</td>
+                <td class="p-3">Организация государственной гражданской службы (муниципальной службы)</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/wfn7ex2GANAkJDS">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">39.04.03</td>
+                <td class="p-3">Организация работы с молодёжью</td>
+                <td class="p-3">Государственная молодёжная политика</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/BSQq8aRZTQEmjzz">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">40.04.01</td>
+                <td class="p-3">Юриспруденция</td>
+                <td class="p-3">Правозащитная и правоохранительная деятельность в Российской Федерации</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/iwyjripm9HMPPyp">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">42.04.02</td>
+                <td class="p-3">Журналистика</td>
+                <td class="p-3">Медиаобразование в сфере межнациональных отношений</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/cWnP9t2bgZNy8GC">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">43.04.01</td>
+                <td class="p-3">Сервис</td>
+                <td class="p-3">Управление процессами обслуживания</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/x73xPWpaYXepzYN">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">43.04.02</td>
+                <td class="p-3">Туризм</td>
+                <td class="p-3">Управление в индустрии туризма</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/YmCd8p3fYC3wtW7">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">43.04.03</td>
+                <td class="p-3">Гостиничное дело</td>
+                <td class="p-3">Инновационные технологии управления гостиничным бизнесом</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/ZnMd3DLoTP5s8km">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Биолого-экологическое образование</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/2eCHWgrdmgjXYdb">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Изобразительное искусство</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/a9GpTeb9T7SBgdK">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Инновационная начальная школа</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/ARrScmQQxPsttNR">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Историческое образование</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/5BYbGdW2ApMmgct">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">История</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/DoqWYcyG44psMH2">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Историческое образование в высшей школе</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/YcJmwXCYskyLK97">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Менеджмент в образовании</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/wrS4taMQCMTXJC3">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Музыкальная культура и искусство</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/trZeKxzHNPDfQGJ">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Педагогика дополнительного образования</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/kdk3YALeK4DCeew">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Педагогика хореографии</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/BbEA6L8cJnAtW2i">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Русский язык и литература в цифровой образовательной среде</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/ELECRc7fXgcJCo2">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Русский язык как иностранный</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/fmDt2gajEGjjaW2">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Театральное образование</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/LSnA42KQwCB2XXT">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Теория спорта и технологии спортивной подготовки</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/4QZACCkgBF7HgoQ">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Технологии географического образования</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/FXWDQtTbTaZHCDb">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Хореографическое искусство и образование</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/ZLStSbNMXRMKQ86">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Инновационные технологии подготовки учителя в образовательной области "Математика и информатика"</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/CEc7PG4C6jqYx5Q">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Современные технологии иноязычного образования</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/ZBZHmS25Pmfjwom">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Современные технологии биологического и химического образования</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/mJfQwXGxfNq7DkK">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.01</td>
+                <td class="p-3">Педагогическое образование</td>
+                <td class="p-3">Теория физической культуры и технологии физического воспитания</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/BaCw5aqiwJET9H6">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.02</td>
+                <td class="p-3">Психолого-педагогическое образование</td>
+                <td class="p-3">Образование детей старшего дошкольного возраста</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/SBFGPRFqCLDLExx">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">44.04.03</td>
+                <td class="p-3">Специальное (дефектологическое) образование</td>
+                <td class="p-3">Теоретическая и прикладная логопедия</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/TwWSC4Fjo9Q7jDj">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">45.04.02</td>
+                <td class="p-3">Лингвистика</td>
+                <td class="p-3">Теория и практика перевода</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/6QJPsPByZmL3CEK">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">47.04.01</td>
+                <td class="p-3">Философия</td>
+                <td class="p-3">Социальная философия</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/HM6FLH6C3YCzZWt">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">51.04.01</td>
+                <td class="p-3">Культурология</td>
+                <td class="p-3">Кросскультурные исследования и управление проектами в сфере культуры</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/RXjxix2iB8KyRJ7">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">54.04.01</td>
+                <td class="p-3">Дизайн</td>
+                <td class="p-3">Дизайн мультимедиа</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/AY2LZsTZeBnftzW">Перейти</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <details class="details yelow-divider" name="basic-info-accordion">
+        <summary class="details-title">
+          <p class="fw-semibold fs-4">Подготовка кадров высшей квалификации (аспирантура)</p>
+          <i class="fa-solid fa-angle-down fa-2xl my-accordion-icon"></i>
+        </summary>
+        <div class="details-content">
+          <table class="accordion-table table-bordered table-bd mb-5"itemprop="rucovodstvoZam">
+            <tbody>
+              <tr>
+                <td class="p-3">Код,шифр</td>
+                <td class="p-3">
+                  Наименование направления подготовки, специальности,
+                  наименование группы научных специальностей
+                </td>
+                <td class="p-3">
+                  Образовательная программа, направленность, профиль, 
+                  шифр и наименование научной специальности
+                </td>
+                <td class="p-3 text-center">Ссылка на страницу о<br>персональном составе<br>педагогических работников<br> образовательной программы</td>
+              </tr>
+              <tr>
+                <td class="p-3">5.2</td>
+                <td class="p-3">Экономика</td>
+                <td class="p-3">5.2.3 Региональная и отраслевая экономика</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/g7pojmnSsBR82nM">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">5.2</td>
+                <td class="p-3">Экономика</td>
+                <td class="p-3">5.2.6 Менеджмент</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/PYtmbra9sogQ9p5">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">5.3</td>
+                <td class="p-3">Психология</td>
+                <td class="p-3">5.3.5 Социальная психология, политическая и экономическая психология</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/NFCGeS3kaE2tkfc">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">5.8</td>
+                <td class="p-3">Педагогика</td>
+                <td class="p-3">5.8.1 Общая педагогика, история педагогики и образования</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/eXBSi9gpoFKjG2e">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">5.8</td>
+                <td class="p-3">Педагогика</td>
+                <td class="p-3">5.8.7 Методология и технология профессионального образования</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/NFkkzr4XDrkdH6Q">Перейти</a></td>
+              </tr>
+              <tr>
+                <td class="p-3">5.9</td>
+                <td class="p-3">Педагогика</td>
+                <td class="p-3">5.9.1 Русская литература и литературы народов Российской Федерации</td>
+                <td class="p-3 text-center"><a href="https://cloud.hgpurf.ru/index.php/s/bR4s5HeCPFkrzmf">Перейти</a></td>
               </tr>
             </tbody>
           </table>
